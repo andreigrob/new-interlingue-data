@@ -299,7 +299,7 @@ adjustabil,adj,ad- just -a -bil,ad- (prefix) just (base) -a (suffix) -bil (suffi
 adjustament,noun,ad- just -a -ment,ad- (prefix) just (base) -a (suffix) -ment (suffix),just,adjustar,derived from,16,just; ínjust; justar; justici; justmen; adjustar; justesse; justicie; injustice; ínjustitá; adjustabil; justificar
 adjustar,verb,ad- just -ar,ad- (prefix) just (base) -ar (suffix),just,justar,prefix removed,16,just; ínjust; justar; justici; justmen; justesse; justicie; injustice; ínjustitá; adjustabil; justificar; ínjusticie
 adjutanto,noun,ad- jut -ant -o,ad- (prefix) jut (base) -ant (suffix) -o (suffix),jut,,,1,jute
-adlátere,adv,ad- lát -er -e,ad- (prefix) lát (base) -er (suffix) -e (suffix),lat,látere,prefix removed,18,lat; dilat; latin; latent; látere; oblate; dilatar; prelato; delation; delatoro; latinism; latinist
+adlátere,adv,ad- lát -er -e,ad- (prefix) lát (base) -er (suffix) -e (suffix),lat,látere,prefix removed,18,lat; dilat; latine; latent; látere; oblate; dilatar; prelato; delation; delatoro; latinism; latinist
 admaxim,adj,ad- maxim,ad- (prefix) maxim (base),maxim,maxim,prefix removed,2,maxim; maximal
 adminim,adj,ad- minim,ad- (prefix) minim (base),minim,minim,prefix removed,3,minim; minimal; minimisar
 administrar,verb,ad- ministr -ar,ad- (prefix) ministr (base) -ar (suffix),ministr,ministrar,prefix removed,9,ministro; ministrar; ministrante; ministration; administrativ; prim-ministre; administration; maladministrar; administratoro
@@ -4219,8 +4219,8 @@ cope,noun,cop -e,cop (base) -e (suffix),cop,cop,suffix removed,11,cop; copi; cop
 copec,noun,copec,copec (base),copec,,,0,
 copette,noun,cop -ett -e,cop (base) -ett (suffix) -e (suffix),cop,cop,suffix removed,11,cop; cope; copi; copul; copule; copist; copular; copulero; epicopal; copulativ; copulation
 copi,base,cop -i,cop (base) -i (suffix),cop,cop,suffix removed,11,cop; cope; copul; copule; copist; copette; copular; copulero; epicopal; copulativ; copulation
-copiar,verb,co- pi -ar,co- (prefix) pi (base) -ar (suffix),pi,copie,suffix removed,15,pie; pian; piar; copie; piani; piane; pietá; ínpie; expiar; pianin; pianist; pianmen
-copie,noun,co- pi -e,co- (prefix) pi (base) -e (suffix),pi,copiar,derived from,15,pie; pian; piar; piani; piane; pietá; ínpie; copiar; expiar; pianin; pianist; pianmen
+copiar,verb,co- pi -ar,co- (prefix) pi (base) -ar (suffix),pi,copie,suffix removed,15,pie; pian; piar; copie; piani; piane; pietá; ínpie; expiar; pianine; pianist; pianmen
+copie,noun,co- pi -e,co- (prefix) pi (base) -e (suffix),pi,copiar,derived from,15,pie; pian; piar; piani; piane; pietá; ínpie; copiar; expiar; pianine; pianist; pianmen
 copist,noun,cop -ist,cop (base) -ist (suffix),cop,cop,suffix removed,11,cop; cope; copi; copul; copule; copette; copular; copulero; epicopal; copulativ; copulation
 copul,base,cop -ul,cop (base) -ul (suffix),cop,cop,suffix removed,11,cop; cope; copi; copule; copist; copette; copular; copulero; epicopal; copulativ; copulation
 copular,verb,cop -ul -ar,cop (base) -ul (suffix) -ar (suffix),cop,copul,suffix removed,11,cop; cope; copi; copul; copule; copist; copette; copulero; epicopal; copulativ; copulation
@@ -5037,8 +5037,8 @@ dejuné,noun,de- juné,de- (prefix) juné (base),june,june'ar,prefix removed,2,j
 dejune'ar,verb,de- june' -ar,de- (prefix) june' (base) -ar (suffix),june,june'ar,prefix removed,2,dejuné; june'ar
 del,contraction,del,del (base),del,,,2,deliere; índelicati
 delater,verb,de- lat -er,de- (prefix) lat (base) -er (suffix),lat²,,,1,relater
-delation,noun,de- lat -i -on,de- (prefix) lat (base) -i (suffix) -on (suffix),lat,delater,derived from,18,lat; dilat; latin; latent; látere; oblate; dilatar; prelato; adlátere; delatoro; latinism; latinist
-delatoro,noun,de- lat -or -o,de- (prefix) lat (base) -or (suffix) -o (suffix),lat,delater,derived from,18,lat; dilat; latin; latent; látere; oblate; dilatar; prelato; adlátere; delation; latinism; latinist
+delation,noun,de- lat -i -on,de- (prefix) lat (base) -i (suffix) -on (suffix),lat,delater,derived from,18,lat; dilat; latine; latent; látere; oblate; dilatar; prelato; adlátere; delatoro; latinism; latinist
+delatoro,noun,de- lat -or -o,de- (prefix) lat (base) -or (suffix) -o (suffix),lat,delater,derived from,18,lat; dilat; latine; latent; látere; oblate; dilatar; prelato; adlátere; delation; latinism; latinist
 delect,base,de- lect,de- (prefix) lect (base),lect,lecter,prefix removed,33,lecter; electer; electiv; lection; lectoro; collecte; delectar; dialecte; election; electoro; selecter; selectiv
 delectabil,adj,de- lect -a -bil,de- (prefix) lect (base) -a (suffix) -bil (suffix),lect,delectar,derived from,33,delect; lecter; electer; electiv; lection; lectoro; collecte; delectar; dialecte; election; electoro; selecter
 delectar,verb,de- lect -ar,de- (prefix) lect (base) -ar (suffix),lect,delect,suffix removed,33,delect; lecter; electer; electiv; lection; lectoro; collecte; dialecte; election; electoro; selecter; selectiv
@@ -5510,7 +5510,7 @@ devastar,verb,de- vast -ar,de- (prefix) vast (base) -ar (suffix),vast,vastar,pre
 devastation,noun,de- vast -at -i -on,de- (prefix) vast (base) -at (suffix) -i (suffix) -on (suffix),vast,devastar,derived from,6,vast; vastar; vastitá; devastar; vastissim; devastativ
 devastativ,adj,de- vast -at -iv,de- (prefix) vast (base) -at (suffix) -iv (suffix),vast,devastar,derived from,6,vast; vastar; vastitá; devastar; vastissim; devastation
 deve,noun,dev -e,dev (base) -e (suffix),dev,devi,suffix removed,3,devi; devo; dever
-develar,verb,de- vel -ar,de- (prefix) vel (base) -ar (suffix),vel,velar,prefix removed,10,vel; velar; velin; velage; velure; revelar; velation; revelativ; revelation; revelatoro
+develar,verb,de- vel -ar,de- (prefix) vel (base) -ar (suffix),vel,velar,prefix removed,10,vel; velar; veline; velage; velure; revelar; velation; revelativ; revelation; revelatoro
 developp,base,de- velopp,de- (prefix) velopp (base),velopp,veloppe,prefix removed,9,veloppe; veloppar; inveloppe; developpar; inveloppar; veloppation; developpament; developpatoro; inveloppament
 developpament,noun,de- velopp -a -ment,de- (prefix) velopp (base) -a (suffix) -ment (suffix),velopp,developpar,derived from,9,veloppe; developp; veloppar; inveloppe; developpar; inveloppar; veloppation; developpatoro; inveloppament
 developpar,verb,de- velopp -ar,de- (prefix) velopp (base) -ar (suffix),velopp,developp,suffix removed,9,veloppe; developp; veloppar; inveloppe; inveloppar; veloppation; developpament; developpatoro; inveloppament
@@ -5635,9 +5635,9 @@ digresser,verb,di- gress -er,di- (prefix) gress (base) -er (suffix),gress,gresse
 digression,noun,di- gress -i -on,di- (prefix) gress (base) -i (suffix) -on (suffix),gress,digresser,derived from,22,egress; ingress; regress; congress; gression; progress; aggresser; aggressiv; digresser; digressiv; regresser; regressiv
 digressiv,adj,di- gress -iv,di- (prefix) gress (base) -iv (suffix),gress,digresser,derived from,22,egress; ingress; regress; congress; gression; progress; aggresser; aggressiv; digresser; regresser; regressiv; aggression
 dilacerar,verb,di- lacer -ar,di- (prefix) lacer (base) -ar (suffix),lacer,lacerar,prefix removed,4,lacerar; laceron; lacerate; dislacerar
-dilat,base,di- lat,di- (prefix) lat (base),lat,lat,prefix removed,18,lat; latin; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism; latinist
-dilatar,verb,di- lat -ar,di- (prefix) lat (base) -ar (suffix),lat,dilat,suffix removed,18,lat; dilat; latin; latent; látere; oblate; prelato; adlátere; delation; delatoro; latinism; latinist
-dilatation,noun,di- lat -at -i -on,di- (prefix) lat (base) -at (suffix) -i (suffix) -on (suffix),lat,dilatar,derived from,18,lat; dilat; latin; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism
+dilat,base,di- lat,di- (prefix) lat (base),lat,lat,prefix removed,18,lat; latine; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism; latinist
+dilatar,verb,di- lat -ar,di- (prefix) lat (base) -ar (suffix),lat,dilat,suffix removed,18,lat; dilat; latine; latent; látere; oblate; prelato; adlátere; delation; delatoro; latinism; latinist
+dilatation,noun,di- lat -at -i -on,di- (prefix) lat (base) -at (suffix) -i (suffix) -on (suffix),lat,dilatar,derived from,18,lat; dilat; latine; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism
 dilemme,noun,dilemm -e,dilemm (base) -e (suffix),dilemm,,,0,
 dilettantism,noun,di- lett -ant -ism,di- (prefix) lett (base) -ant (suffix) -ism (suffix),lett,dilettanto,suffix removed,11,lette; lettiere; dilettanto; lette-frame; lette-wagone; covri'-lette; lette-linage; infanto-lette; lette-chambre; wagone-lettette; lette-covritura
 dilettanto,noun,di- lett -ant -o,di- (prefix) lett (base) -ant (suffix) -o (suffix),lett,,,11,lette; lettiere; lette-frame; lette-wagone; covri'-lette; dilettantism; lette-linage; infanto-lette; lette-chambre; wagone-lettette; lette-covritura
@@ -6875,8 +6875,8 @@ experiti,adj,ex- per -it -i,ex- (prefix) per (base) -it (suffix) -i (suffix),per
 expert,adj,expert,expert (base),expert,experir,derived from,2,experto; ínexpert
 expertise,noun,ex- per- tis -e,ex- (prefix) per- (prefix) tis (base) -e (suffix),tis,experir,derived from,1,tis
 experto,noun,expert -o,expert (base) -o (suffix),expert,experir,derived from,2,expert; ínexpert
-expiar,verb,ex- pi -ar,ex- (prefix) pi (base) -ar (suffix),pi,piar,prefix removed,15,pie; pian; piar; copie; piani; piane; pietá; ínpie; copiar; pianin; pianist; pianmen
-expiation,noun,ex- pi -at -i -on,ex- (prefix) pi (base) -at (suffix) -i (suffix) -on (suffix),pi,expiar,derived from,15,pie; pian; piar; copie; piani; piane; pietá; ínpie; copiar; expiar; pianin; pianist
+expiar,verb,ex- pi -ar,ex- (prefix) pi (base) -ar (suffix),pi,piar,prefix removed,15,pie; pian; piar; copie; piani; piane; pietá; ínpie; copiar; pianine; pianist; pianmen
+expiation,noun,ex- pi -at -i -on,ex- (prefix) pi (base) -at (suffix) -i (suffix) -on (suffix),pi,expiar,derived from,15,pie; pian; piar; copie; piani; piane; pietá; ínpie; copiar; expiar; pianine; pianist
 ex'piatoro,noun,ex'- spi -at -or -o,ex'- (prefix) spi (base) -at (suffix) -or (suffix) -o (suffix),spi,,,2,spiar; spion
 ex'pir,base,ex'- spir,ex'- (prefix) spir (base),spir,spire,prefix removed,28,spire; a'spir; inspir; spirar; inspire; spirade; spirale; spírite; a'spirar; ex'pirar; inspirar; respirar
 ex'pirar,verb,ex'- spir -ar,ex'- (prefix) spir (base) -ar (suffix),spir,spirar,prefix removed,28,spire; a'spir; ex'pir; inspir; spirar; inspire; spirade; spirale; spírite; a'spirar; inspirar; respirar
@@ -7300,9 +7300,9 @@ fiacre,noun,fiacr -e,fiacr (base) -e (suffix),fiacr,,,0,
 fiasc,noun,fiasc,fiasc (base),fiasc,,,0,
 fibl,base,fibl,fibl (base),fibl,,,1,fiblar
 fiblar,verb,fibl -ar,fibl (base) -ar (suffix),fibl,fibl,suffix removed,1,fibl
-fibre,noun,fibr -e,fibr (base) -e (suffix),fibr,,,2,fibrin; fibrosi
-fibrin,noun,fibr -in,fibr (base) -in (suffix),fibr,fibre,suffix removed,2,fibre; fibrosi
-fibrosi,adj,fibr -os -i,fibr (base) -os (suffix) -i (suffix),fibr,fibre,suffix removed,2,fibre; fibrin
+fibre,noun,fibr -e,fibr (base) -e (suffix),fibr,,,2,fibrine; fibrosi
+fibrine,noun,fibr -in -e,fibr (base) -in (suffix) -e (suffix),fibr,fibre,suffix removed,2,fibre; fibrosi
+fibrosi,adj,fibr -os -i,fibr (base) -os (suffix) -i (suffix),fibr,fibre,suffix removed,2,fibre; fibrine
 fibul,adj,fibul,fibul (base),fibul,,,1,fibule
 fibule,noun,fibul -e,fibul (base) -e (suffix),fibul,fibul,suffix removed,1,fibul
 ficar,verb,fic -ar,fic (base) -ar (suffix),fic,,,17,officie; officia; deficite; efficaci; fication; official; officine; sufficer; unificar; beneficie; codificar; sufficent
@@ -9351,7 +9351,7 @@ inertie,noun,inert -ie,inert (base) -ie (suffix),inert,inert,suffix removed,1,in
 ínexpensiv,adj,ín- ex- pens -iv,ín- (prefix) ex- (prefix) pens (base) -iv (suffix),pens,expensiv,prefix removed,26,pense; pensar; pensiv; expense; pensade; pensive; pensosi; dispense; expenser; expensiv; pensativ; suspense
 ínexperientie,noun,ín- ex- per -i- enti -e,ín- (prefix) ex- (prefix) per (base) -i- (linking) enti (base) -e (suffix),enti,experientie,prefix removed,9,entiar; patientie; salientie; sapientie; dormientie; obedientie; provenientie; ínconvenientie; dés'obedientie
 ínexpert,adj,ín- expert,ín- (prefix) expert (base),expert,expert,prefix removed,2,expert; experto
-ínexpiabil,adj,ín- ex- pi -a -bil,ín- (prefix) ex- (prefix) pi (base) -a (suffix) -bil (suffix),pi,,,15,pie; pian; piar; copie; piani; piane; pietá; ínpie; copiar; expiar; pianin; pianist
+ínexpiabil,adj,ín- ex- pi -a -bil,ín- (prefix) ex- (prefix) pi (base) -a (suffix) -bil (suffix),pi,,,15,pie; pian; piar; copie; piani; piane; pietá; ínpie; copiar; expiar; pianine; pianist
 ínexplicabil,adj,ínexpl -ic -a -bil,ínexpl (base) -ic (suffix) -a (suffix) -bil (suffix),inexpl,,,1,ínexplicati
 ínexplicati,adj,ínexpl -ic -at -i,ínexpl (base) -ic (suffix) -at (suffix) -i (suffix),inexpl,,,1,ínexplicabil
 ínexpressibil,adj,ín- ex- press -i -bil,ín- (prefix) ex- (prefix) press (base) -i (suffix) -bil (suffix),press,,,43,press; oppress; presser; repress; pression; pressura; depresser; depressiv; expresser; expressiv; impresser; impressiv
@@ -9625,7 +9625,7 @@ inpecuniosi,adj,in- pecuni -os -i,in- (prefix) pecuni (base) -os (suffix) -i (su
 ínpersonal,adj,ín- per- son -al,ín- (prefix) per- (prefix) son (base) -al (suffix),son,personal,prefix removed,27,sone; reson; sonar; bisono; sonate; sonori; sonosi; trisone; resonar; sonorar; sonuore; consonar
 ínperturbabil,adj,ín- per- turb -a -bil,ín- (prefix) per- (prefix) turb (base) -a (suffix) -bil (suffix),turb,,,17,turbe; turban; turbar; turbul; turbane; turbine; túrbular; disturbar; perturbar; turbation; turbulant; disturbant
 inpestar,verb,in- pest -ar,in- (prefix) pest (base) -ar (suffix),pest,pestar,prefix removed,4,peste; pestar; pestilent; pestilentie
-ínpie,noun,ín- pi -e,ín- (prefix) pi (base) -e (suffix),pi,pie,prefix removed,15,pie; pian; piar; copie; piani; piane; pietá; copiar; expiar; pianin; pianist; pianmen
+ínpie,noun,ín- pi -e,ín- (prefix) pi (base) -e (suffix),pi,pie,prefix removed,15,pie; pian; piar; copie; piani; piane; pietá; copiar; expiar; pianine; pianist; pianmen
 inplantar,verb,in- plant -ar,in- (prefix) plant (base) -ar (suffix),plant,plantar,prefix removed,14,plant; plante; implante; plantar; plantage; te-plante; plantation; plantatoro; supplantar; transplant; plantaniere; plantatoria
 inplongear,verb,in- plonge -ar,in- (prefix) plonge (base) -ar (suffix),plonge,plongear,prefix removed,3,plonge; plongear; plongeade
 ínpolitesse,noun,ín- polit -ess -e,ín- (prefix) polit (base) -ess (suffix) -e (suffix),polit,ínpoliti,suffix removed,8,politic; politico; politesse; politicia; political; Tripolitania; políticastro; tripolitanian
@@ -10527,15 +10527,15 @@ lasse',verb,lass -e',lass (base) -e' (suffix),lass,lassar,derived from,4,lassi; 
 lasse,noun,lass -e,lass (base) -e (suffix),lass,lassi,suffix removed,4,lassi; lasse'; lassitá; poslassar
 lassi,adj,lass -i,lass (base) -i (suffix),lass,lassar,derived from,4,lasse; lasse'; lassitá; poslassar
 lassitá,noun,lass -itá,lass (base) -itá (suffix),lass,lassar,derived from,4,lassi; lasse; lasse'; poslassar
-lat,base,lat,lat (base),lat,,,18,dilat; latin; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism; latinist
-latent,adj,lat -ent,lat (base) -ent (suffix),lat,lat,suffix removed,18,lat; dilat; latin; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism; latinist
+lat,base,lat,lat (base),lat,,,18,dilat; latine; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism; latinist
+latent,adj,lat -ent,lat (base) -ent (suffix),lat,lat,suffix removed,18,lat; dilat; latine; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism; latinist
 lateral,adj,later -al,later (base) -al (suffix),later,látere,suffix removed,6,bilateral; unilateral; equilateral; omnilateral; multilateral; unilateralitá
-látere,noun,lát -er -e,lát (base) -er (suffix) -e (suffix),lat,lat,suffix removed,18,lat; dilat; latin; latent; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism; latinist
+látere,noun,lát -er -e,lát (base) -er (suffix) -e (suffix),lat,lat,suffix removed,18,lat; dilat; latine; latent; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism; latinist
 laterne,noun,latern -e,latern (base) -e (suffix),latern,,,0,
-latin,noun,lat -in,lat (base) -in (suffix),lat,lat,suffix removed,18,lat; dilat; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism; latinist
-latinisar,verb,latin -is -ar,latin (base) -is (suffix) -ar (suffix),latin,latin,suffix removed,0,
-latinism,noun,lat -in -ism,lat (base) -in (suffix) -ism (suffix),lat,latinisar,derived from,18,lat; dilat; latin; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinist
-latinist,noun,lat -in -ist,lat (base) -in (suffix) -ist (suffix),lat,latinisar,derived from,18,lat; dilat; latin; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism
+latine,noun,lat -in -e,lat (base) -in (suffix) -e (suffix),lat,lat,suffix removed,18,lat; dilat; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism; latinist
+latinisar,verb,latin -is -ar,latin (base) -is (suffix) -ar (suffix),latin,latine,suffix removed,0,
+latinism,noun,lat -in -ism,lat (base) -in (suffix) -ism (suffix),lat,latinisar,derived from,18,lat; dilat; latine; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinist
+latinist,noun,lat -in -ist,lat (base) -in (suffix) -ist (suffix),lat,latinisar,derived from,18,lat; dilat; latine; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism
 latitudinal,adj,latitudin -al,latitudin (base) -al (suffix),latitudin,latitúdine,suffix removed,0,
 latitúdine,noun,latitúd -in -e,latitúd (base) -in (suffix) -e (suffix),latitud,,,0,
 latrine,noun,latrin -e,latrin (base) -e (suffix),latrin,,,1,latrine-fosse
@@ -11076,7 +11076,7 @@ magasinage,noun,magasin -age,magasin (base) -age (suffix),magasin,magasine,suffi
 magasinar,verb,magasin -ar,magasin (base) -ar (suffix),magasin,magasine,suffix removed,4,magasine; magasinage; magasinero; inmagasinar
 magasine,noun,magasin -e,magasin (base) -e (suffix),magasin,magasinar,suffix removed,4,magasinar; magasinage; magasinero; inmagasinar
 magasinero,noun,magasin -er -o,magasin (base) -er (suffix) -o (suffix),magasin,magasine,suffix removed,4,magasine; magasinar; magasinage; inmagasinar
-magazin,noun,magaz -in,magaz (base) -in (suffix),magaz,,,0,
+magazine,noun,magaz -in -e,magaz (base) -in (suffix) -e (suffix),magaz,,,0,
 magentism,noun,mag -ent -ism,mag (base) -ent (suffix) -ism (suffix),mag,mago,suffix removed,5,mago; magic; magie; magos; magico
 magic,adj,mag -ic,mag (base) -ic (suffix),mag,mago,suffix removed,5,mago; magie; magos; magico; magentism
 magico,noun,mag -ic -o,mag (base) -ic (suffix) -o (suffix),mag,magic,suffix removed,5,mago; magic; magie; magos; magentism
@@ -12632,8 +12632,8 @@ nuce-cracktator,noun,nuc -e + crackt -at -or,nuc (base) -e (suffix) crackt (base
 nucette,noun,nuc -ett -e,nuc (base) -ett (suffix) -e (suffix),nuc,nuce,suffix removed,4,nuce; nucal; nuce-; nuce-cracktator
 nuciere,noun,nuc -iere,nuc (base) -iere (suffix),nuc²,,,0,
 nucle,noun,nucl -e,nucl (base) -e (suffix),nucl,,,1,enucl
-nucle'ari,adj,nucle' -ari,nucle' (base) -ari (suffix),nucle,,,1,nuclein
-nuclein,noun,nucle -in,nucle (base) -in (suffix),nucle,,,1,nucle'ari
+nucle'ari,adj,nucle' -ari,nucle' (base) -ari (suffix),nucle,,,1,nucleine
+nucleine,noun,nucle -in -e,nucle (base) -in (suffix) -e (suffix),nucle,,,1,nucle'ari
 nud,adj,nud,nud (base),nud,,,8,denud; nudar; nuditá; denudar; nudipedi; denudation; nudicapati; nudipedati
 nudar,verb,nud -ar,nud (base) -ar (suffix),nud,nud,suffix removed,8,nud; denud; nuditá; denudar; nudipedi; denudation; nudicapati; nudipedati
 nudicapati,adj,nud -i- cap -at -i,nud (base) -i- (linking) cap (base) -at (suffix) -i (suffix),nud,,,8,nud; denud; nudar; nuditá; denudar; nudipedi; denudation; nudipedati
@@ -12699,7 +12699,7 @@ objectiv,adj,ob- ject -iv,ob- (prefix) ject (base) -iv (suffix),ject,objecter,de
 objective,noun,ob- ject -iv -e,ob- (prefix) ject (base) -iv (suffix) -e (suffix),ject,objecter,derived from,40,abject; object; jecter; ejecter; objecte; subject; ejection; injecter; injector; objecter; objectiv; projecte
 objectivitá,noun,ob- ject -iv -itá,ob- (prefix) ject (base) -iv (suffix) -itá (suffix),ject,objecter,derived from,40,abject; object; jecter; ejecter; objecte; subject; ejection; injecter; injector; objecter; objectiv; projecte
 oblastie,noun,oblast -ie,oblast (base) -ie (suffix),oblast,,,0,
-oblate,noun,ob- lat -e,ob- (prefix) lat (base) -e (suffix),lat,,,18,lat; dilat; latin; latent; látere; dilatar; prelato; adlátere; delation; delatoro; latinism; latinist
+oblate,noun,ob- lat -e,ob- (prefix) lat (base) -e (suffix),lat,,,18,lat; dilat; latine; latent; látere; dilatar; prelato; adlátere; delation; delatoro; latinism; latinist
 oblation,noun,ob- la -t -i -on,ob- (prefix) la (base) -t (suffix) -i (suffix) -on (suffix),la,oblate,suffix removed,12,la; laic; lair; laur; labil; láico; laicos; relativ; ablative; labilitá; superlativ; superlative
 oblig,noun,ob- lig,ob- (prefix) lig (base),lig,obligar,derived from,25,lig; ligar; religi; alligar; deligar; ligativ; obligar; deligati; diligent; ligament; ligatura; négliger
 obligantie,noun,ob- lig -ant -ie,ob- (prefix) lig (base) -ant (suffix) -ie (suffix),lig,obligar,derived from,25,lig; ligar; oblig; religi; alligar; deligar; ligativ; obligar; deligati; diligent; ligament; ligatura
@@ -13932,14 +13932,14 @@ physiologo,noun,physiolog -o,physiolog (base) -o (suffix),physiolog,,,2,physiolo
 physionomie,noun,physionom -ie,physionom (base) -ie (suffix),physionom,,,0,
 piaffade,noun,piaff -ad -e,piaff (base) -ad (suffix) -e (suffix),piaff,piaffar,derived from,1,piaffar
 piaffar,verb,piaff -ar,piaff (base) -ar (suffix),piaff,,,1,piaffade
-pian,adv,pi -an,pi (base) -an (suffix),pi,pie,suffix removed,15,pie; piar; copie; piani; piane; pietá; ínpie; copiar; expiar; pianin; pianist; pianmen
-piane,noun,pi -an -e,pi (base) -an (suffix) -e (suffix),pi,pian,suffix removed,15,pie; pian; piar; copie; piani; pietá; ínpie; copiar; expiar; pianin; pianist; pianmen
-piani,adj,pi -an -i,pi (base) -an (suffix) -i (suffix),pi,pian,suffix removed,15,pie; pian; piar; copie; piane; pietá; ínpie; copiar; expiar; pianin; pianist; pianmen
-pianin,noun,pi -an -in,pi (base) -an (suffix) -in (suffix),pi,pian,suffix removed,15,pie; pian; piar; copie; piani; piane; pietá; ínpie; copiar; expiar; pianist; pianmen
-pianissim,adj,pi -an -iss -im,pi (base) -an (suffix) -iss (suffix) -im (suffix),pi,pian,suffix removed,15,pie; pian; piar; copie; piani; piane; pietá; ínpie; copiar; expiar; pianin; pianist
-pianist,noun,pi -an -ist,pi (base) -an (suffix) -ist (suffix),pi,pian,suffix removed,15,pie; pian; piar; copie; piani; piane; pietá; ínpie; copiar; expiar; pianin; pianmen
-pianmen,adv,pi -an -men,pi (base) -an (suffix) -men (suffix),pi,pian,suffix removed,15,pie; pian; piar; copie; piani; piane; pietá; ínpie; copiar; expiar; pianin; pianist
-piar,verb,pi -ar,pi (base) -ar (suffix),pi,pie,suffix removed,15,pie; pian; copie; piani; piane; pietá; ínpie; copiar; expiar; pianin; pianist; pianmen
+pian,adv,pi -an,pi (base) -an (suffix),pi,pie,suffix removed,15,pie; piar; copie; piani; piane; pietá; ínpie; copiar; expiar; pianine; pianist; pianmen
+piane,noun,pi -an -e,pi (base) -an (suffix) -e (suffix),pi,pian,suffix removed,15,pie; pian; piar; copie; piani; pietá; ínpie; copiar; expiar; pianine; pianist; pianmen
+piani,adj,pi -an -i,pi (base) -an (suffix) -i (suffix),pi,pian,suffix removed,15,pie; pian; piar; copie; piane; pietá; ínpie; copiar; expiar; pianine; pianist; pianmen
+pianine,noun,pi -an -in -e,pi (base) -an (suffix) -in (suffix) -e (suffix),pi,pian,suffix removed,15,pie; pian; piar; copie; piani; piane; pietá; ínpie; copiar; expiar; pianist; pianmen
+pianissim,adj,pi -an -iss -im,pi (base) -an (suffix) -iss (suffix) -im (suffix),pi,pian,suffix removed,15,pie; pian; piar; copie; piani; piane; pietá; ínpie; copiar; expiar; pianine; pianist
+pianist,noun,pi -an -ist,pi (base) -an (suffix) -ist (suffix),pi,pian,suffix removed,15,pie; pian; piar; copie; piani; piane; pietá; ínpie; copiar; expiar; pianine; pianmen
+pianmen,adv,pi -an -men,pi (base) -an (suffix) -men (suffix),pi,pian,suffix removed,15,pie; pian; piar; copie; piani; piane; pietá; ínpie; copiar; expiar; pianine; pianist
+piar,verb,pi -ar,pi (base) -ar (suffix),pi,pie,suffix removed,15,pie; pian; copie; piani; piane; pietá; ínpie; copiar; expiar; pianine; pianist; pianmen
 pic-arme,noun,pic + arm -e,pic (base) arm (base) -e (suffix),pic,,,4,picatura; trapicar; suspicion; corne-picar
 picant,adj,pic -ant,pic (base) -ant (suffix),pic²,,,4,pice; pico; picia; picar
 picar,verb,pic -ar,pic (base) -ar (suffix),pic²,,,4,pice; pico; picia; picant
@@ -13958,10 +13958,10 @@ pictoro,noun,pict -or -o,pict (base) -or (suffix) -o (suffix),pict,picter,derive
 pictura,noun,pict -ura,pict (base) -ura (suffix),pict,picter,derived from,6,pict; picter; pictero; pictoro; pictachar; ole-pictura
 pictural,adj,pictur -al,pictur (base) -al (suffix),pictur,picter,derived from,1,picturesc
 picturesc,adj,pictur -esc,pictur (base) -esc (suffix),pictur,picter,derived from,1,pictural
-pie,noun,pi -e,pi (base) -e (suffix),pi,piar,suffix removed,15,pian; piar; copie; piani; piane; pietá; ínpie; copiar; expiar; pianin; pianist; pianmen
+pie,noun,pi -e,pi (base) -e (suffix),pi,piar,suffix removed,15,pian; piar; copie; piani; piane; pietá; ínpie; copiar; expiar; pianine; pianist; pianmen
 Piemonte,proper,Piemont -e,Piemont (base) -e (suffix),piemont,,,1,piemonten
 piemonten,adj,piemont -e -n,piemont (base) -e (suffix) -n (suffix),piemont,Piemonte,suffix removed,1,Piemonte
-pietá,noun,pi -etá,pi (base) -etá (suffix),pi,pie,suffix removed,15,pie; pian; piar; copie; piani; piane; ínpie; copiar; expiar; pianin; pianist; pianmen
+pietá,noun,pi -etá,pi (base) -etá (suffix),pi,pie,suffix removed,15,pie; pian; piar; copie; piani; piane; ínpie; copiar; expiar; pianine; pianist; pianmen
 pietism,noun,piet -ism,piet (base) -ism (suffix),piet,pietá,suffix removed,0,
 pigméic,adj,pigmé -ic,pigmé (base) -ic (suffix),pigme,pigmé'o,suffix removed,1,pigmé'o
 pigment,noun,pig -ment,pig (base) -ment (suffix),pig,pigo,suffix removed,2,pigo; pigmentar
@@ -14603,7 +14603,7 @@ prejudicament,noun,prejud -ic -a -ment,prejud (base) -ic (suffix) -a (suffix) -m
 prejudicar,verb,prejud -ic -ar,prejud (base) -ic (suffix) -ar (suffix),prejud,,,2,prejudicie; prejudicament
 prejudiciar,verb,pre- judici -ar,pre- (prefix) judici (base) -ar (suffix),judici,prejudicie,suffix removed,4,judiciar; judiciari; judiciosi; judiciario
 prejudicie,noun,prejud -ic -ie,prejud (base) -ic (suffix) -ie (suffix),prejud,prejudiciar,derived from,2,prejudicar; prejudicament
-prelato,noun,pre- lat -o,pre- (prefix) lat (base) -o (suffix),lat,,,18,lat; dilat; latin; latent; látere; oblate; dilatar; adlátere; delation; delatoro; latinism; latinist
+prelato,noun,pre- lat -o,pre- (prefix) lat (base) -o (suffix),lat,,,18,lat; dilat; latine; latent; látere; oblate; dilatar; adlátere; delation; delatoro; latinism; latinist
 preliminari,adj,pre- lim -in -ari,pre- (prefix) lim (base) -in (suffix) -ari (suffix),lim,,,13,lime; límar; límit; límite; sublím; límitar; liminar; eliminar; limalj'e; sublímar; delimitar; sublimitá
 preliminarie,noun,pre- lim -in -ari -e,pre- (prefix) lim (base) -in (suffix) -ari (suffix) -e (suffix),lim,,,13,lime; límar; límit; límite; sublím; límitar; liminar; eliminar; limalj'e; sublímar; delimitar; sublimitá
 prelude,noun,pre- lud -e,pre- (prefix) lud (base) -e (suffix),lud,preluder,derived from,13,lude; luder; eluder; ludaci; alluder; illuder; ludette; dama-lude; interlude; preluder; lude-corte; lude-terrene
@@ -15839,7 +15839,7 @@ rele-via,noun,rel -e + vi -a,rel (base) -e (suffix) vi (base) -a (suffix),rel,re
 relaborar,verb,relab -or -ar,relab (base) -or (suffix) -ar (suffix),relab,,,0,
 relage,noun,re- lag -e,re- (prefix) lag (base) -e (suffix),lag,lage,prefix removed,1,lage
 relater,verb,re- lat -er,re- (prefix) lat (base) -er (suffix),lat²,,,1,delater
-relation,noun,re- lat -i -on,re- (prefix) lat (base) -i (suffix) -on (suffix),lat,relater,derived from,18,lat; dilat; latin; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism
+relation,noun,re- lat -i -on,re- (prefix) lat (base) -i (suffix) -on (suffix),lat,relater,derived from,18,lat; dilat; latine; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism
 relativ,adj,re- la -t -iv,re- (prefix) la (base) -t (suffix) -iv (suffix),la,relater,derived from,12,la; laic; lair; laur; labil; láico; laicos; ablative; labilitá; oblation; superlativ; superlative
 relax,base,re- lax,re- (prefix) lax (base),lax,lax,prefix removed,8,lax; laxar; allaxar; laxativ; relaxar; laxation; laxative; relaxion
 relaxar,verb,re- lax -ar,re- (prefix) lax (base) -ar (suffix),lax,relax,suffix removed,8,lax; laxar; relax; allaxar; laxativ; laxation; laxative; relaxion
@@ -16183,10 +16183,10 @@ revanchar,verb,re- vanch -ar,re- (prefix) vanch (base) -ar (suffix),vanch,revanc
 revanche,noun,re- vanch -e,re- (prefix) vanch (base) -e (suffix),vanch,revanchar,derived from,2,vanchar; revanchar
 revar,verb,rev -ar,rev (base) -ar (suffix),rev,reva,suffix removed,8,reva; reve; revi; rever; revide; derevar; revider; revidentie
 reve,noun,rev -e,rev (base) -e (suffix),rev,reva,suffix removed,8,reva; revi; revar; rever; revide; derevar; revider; revidentie
-revelar,verb,re- vel -ar,re- (prefix) vel (base) -ar (suffix),vel,velar,prefix removed,10,vel; velar; velin; velage; velure; develar; velation; revelativ; revelation; revelatoro
-revelation,noun,re- vel -at -i -on,re- (prefix) vel (base) -at (suffix) -i (suffix) -on (suffix),vel,revelar,derived from,10,vel; velar; velin; velage; velure; develar; revelar; velation; revelativ; revelatoro
-revelativ,adj,re- vel -at -iv,re- (prefix) vel (base) -at (suffix) -iv (suffix),vel,revelar,derived from,10,vel; velar; velin; velage; velure; develar; revelar; velation; revelation; revelatoro
-revelatoro,noun,re- vel -at -or -o,re- (prefix) vel (base) -at (suffix) -or (suffix) -o (suffix),vel,revelar,derived from,10,vel; velar; velin; velage; velure; develar; revelar; velation; revelativ; revelation
+revelar,verb,re- vel -ar,re- (prefix) vel (base) -ar (suffix),vel,velar,prefix removed,10,vel; velar; veline; velage; velure; develar; velation; revelativ; revelation; revelatoro
+revelation,noun,re- vel -at -i -on,re- (prefix) vel (base) -at (suffix) -i (suffix) -on (suffix),vel,revelar,derived from,10,vel; velar; veline; velage; velure; develar; revelar; velation; revelativ; revelatoro
+revelativ,adj,re- vel -at -iv,re- (prefix) vel (base) -at (suffix) -iv (suffix),vel,revelar,derived from,10,vel; velar; veline; velage; velure; develar; revelar; velation; revelation; revelatoro
+revelatoro,noun,re- vel -at -or -o,re- (prefix) vel (base) -at (suffix) -or (suffix) -o (suffix),vel,revelar,derived from,10,vel; velar; veline; velage; velure; develar; revelar; velation; revelativ; revelation
 revelj'e,noun,re- velj' -e,re- (prefix) velj' (base) -e (suffix),veli,,,0,
 revenditoro,noun,re- vend -it -or -o,re- (prefix) vend (base) -it (suffix) -or (suffix) -o (suffix),vend,venditoro,prefix removed,9,vende; vendir; vendíde; vendette; vendibil; vendition; venditoro; pisce-venditoro; tabace-venditoro
 reveníde,noun,re- ven -íd -e,re- (prefix) ven (base) -íd (suffix) -e (suffix),ven,revenir,derived from,34,ven; venal; venar; Vénere; evenir; veníde; venosi; devenir; revenir; aven-supe; bonvenir; convener
@@ -19251,9 +19251,9 @@ transite,noun,trans -it -e,trans (base) -it (suffix) -e (suffix),trans,transir,d
 transition,noun,trans -it -i -on,trans (base) -it (suffix) -i (suffix) -on (suffix),trans,transir,derived from,7,trans; transe; transir; transite; transitiv; transitori; íntransitiv
 transitiv,adj,trans -it -iv,trans (base) -it (suffix) -iv (suffix),trans,transir,derived from,7,trans; transe; transir; transite; transition; transitori; íntransitiv
 transitori,adj,trans -it -or -i,trans (base) -it (suffix) -or (suffix) -i (suffix),trans,transir,derived from,7,trans; transe; transir; transite; transitiv; transition; íntransitiv
-translat,base,trans- lat,trans- (prefix) lat (base),lat,lat,prefix removed,18,lat; dilat; latin; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism
-translater,verb,trans- lat -er,trans- (prefix) lat (base) -er (suffix),lat,translat,suffix removed,18,lat; dilat; latin; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism
-translation,noun,trans- lat -i -on,trans- (prefix) lat (base) -i (suffix) -on (suffix),lat,translater,derived from,18,lat; dilat; latin; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism
+translat,base,trans- lat,trans- (prefix) lat (base),lat,lat,prefix removed,18,lat; dilat; latine; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism
+translater,verb,trans- lat -er,trans- (prefix) lat (base) -er (suffix),lat,translat,suffix removed,18,lat; dilat; latine; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism
+translation,noun,trans- lat -i -on,trans- (prefix) lat (base) -i (suffix) -on (suffix),lat,translater,derived from,18,lat; dilat; latine; latent; látere; oblate; dilatar; prelato; adlátere; delation; delatoro; latinism
 translocar,verb,trans- loc -ar,trans- (prefix) loc (base) -ar (suffix),loc,locar,prefix removed,17,loce; local; locar; locale; omniloc; collocar; dislocar; localitá; mislocar; elocution; localisar; allocution
 translocation,noun,trans- loc -at -i -on,trans- (prefix) loc (base) -at (suffix) -i (suffix) -on (suffix),loc,translocar,derived from,17,loce; local; locar; locale; omniloc; collocar; dislocar; localitá; mislocar; elocution; localisar; allocution
 translucidi,adj,trans- luc -id -i,trans- (prefix) luc (base) -id (suffix) -i (suffix),luc,lucidi,prefix removed,14,luce; lucer; lucent; lucidi; lucidar; elucidar; lucement; luciditá; tralucent; lucette'ar; tralucentie; traffic-luce
@@ -19923,11 +19923,11 @@ vehement,noun,veh -em -ent,veh (base) -em (suffix) -ent (suffix),veh,,,3,vehicul
 vehementie,noun,veh -em -ent -ie,veh (base) -em (suffix) -ent (suffix) -ie (suffix),veh,vehement,suffix removed,3,vehicul; vehement; vehícular
 vehicul,adj,veh -ic -ul,veh (base) -ic (suffix) -ul (suffix),veh,,,3,vehement; vehícular; vehementie
 vehícular,verb,veh -íc -ul -ar,veh (base) -íc (suffix) -ul (suffix) -ar (suffix),veh,vehicul,suffix removed,3,vehicul; vehement; vehementie
-vel,noun,vel,vel (base),vel,,,10,velar; velin; velage; velure; develar; revelar; velation; revelativ; revelation; revelatoro
-velage,noun,vel -age,vel (base) -age (suffix),vel,vel,suffix removed,10,vel; velar; velin; velure; develar; revelar; velation; revelativ; revelation; revelatoro
-velar,verb,vel -ar,vel (base) -ar (suffix),vel,vel,suffix removed,10,vel; velin; velage; velure; develar; revelar; velation; revelativ; revelation; revelatoro
-velation,noun,vel -at -i -on,vel (base) -at (suffix) -i (suffix) -on (suffix),vel,velar,suffix removed,10,vel; velar; velin; velage; velure; develar; revelar; revelativ; revelation; revelatoro
-velin,noun,vel -in,vel (base) -in (suffix),vel,vel,suffix removed,10,vel; velar; velage; velure; develar; revelar; velation; revelativ; revelation; revelatoro
+vel,noun,vel,vel (base),vel,,,10,velar; veline; velage; velure; develar; revelar; velation; revelativ; revelation; revelatoro
+velage,noun,vel -age,vel (base) -age (suffix),vel,vel,suffix removed,10,vel; velar; veline; velure; develar; revelar; velation; revelativ; revelation; revelatoro
+velar,verb,vel -ar,vel (base) -ar (suffix),vel,vel,suffix removed,10,vel; veline; velage; velure; develar; revelar; velation; revelativ; revelation; revelatoro
+velation,noun,vel -at -i -on,vel (base) -at (suffix) -i (suffix) -on (suffix),vel,velar,suffix removed,10,vel; velar; veline; velage; velure; develar; revelar; revelativ; revelation; revelatoro
+veline,noun,vel -in -e,vel (base) -in (suffix) -e (suffix),vel,vel,suffix removed,10,vel; velar; velage; velure; develar; revelar; velation; revelativ; revelation; revelatoro
 velle',adj,vell -e',vell (base) -e' (suffix),vell,veller,derived from,5,velle; veller; vellosi; avellane; manivelle
 velle,noun,vell -e,vell (base) -e (suffix),vell,veller,suffix removed,5,velle'; veller; vellosi; avellane; manivelle
 veller,verb,vell -er,vell (base) -er (suffix),vell,velle,suffix removed,5,velle; velle'; vellosi; avellane; manivelle
@@ -19938,7 +19938,7 @@ velocitá,noun,veloc -itá,veloc (base) -itá (suffix),veloc,veloci,suffix remov
 veloppar,verb,velopp -ar,velopp (base) -ar (suffix),velopp,veloppe,suffix removed,9,veloppe; developp; inveloppe; developpar; inveloppar; veloppation; developpament; developpatoro; inveloppament
 veloppation,noun,velopp -at -i -on,velopp (base) -at (suffix) -i (suffix) -on (suffix),velopp,veloppar,derived from,9,veloppe; developp; veloppar; inveloppe; developpar; inveloppar; developpament; developpatoro; inveloppament
 veloppe,noun,velopp -e,velopp (base) -e (suffix),velopp,veloppar,derived from,9,developp; veloppar; inveloppe; developpar; inveloppar; veloppation; developpament; developpatoro; inveloppament
-velure,noun,vel -ur -e,vel (base) -ur (suffix) -e (suffix),vel,veluri,suffix removed,10,vel; velar; velin; velage; develar; revelar; velation; revelativ; revelation; revelatoro
+velure,noun,vel -ur -e,vel (base) -ur (suffix) -e (suffix),vel,veluri,suffix removed,10,vel; velar; veline; velage; develar; revelar; velation; revelativ; revelation; revelatoro
 veluri,adj,velur -i,velur (base) -i (suffix),velur,velure,suffix removed,0,
 ven,base,ven,ven (base),ven,,,34,venal; venar; Vénere; evenir; veníde; venosi; devenir; revenir; aven-supe; bonvenir; convener; convenir
 venal,adj,ven -al,ven (base) -al (suffix),ven,ven,suffix removed,34,ven; venar; Vénere; evenir; veníde; venosi; devenir; revenir; aven-supe; bonvenir; convener; convenir

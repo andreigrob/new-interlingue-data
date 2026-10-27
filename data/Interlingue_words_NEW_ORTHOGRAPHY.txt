@@ -7421,7 +7421,7 @@ fiasc
 fibl
 fiblar
 fibre
-fibrin
+fibrine
 fibrosi
 fibul
 fibule
@@ -10253,7 +10253,7 @@ lat
 latent
 lateral
 laterne
-latin
+latine
 latinisar
 latinism
 latinist
@@ -10783,7 +10783,7 @@ magasinage
 magasinar
 magasine
 magasinero
-magazin
+magazine
 magentism
 magic
 magico
@@ -12260,7 +12260,7 @@ nucette
 nuciere
 nucle
 nucle'ari
-nuclein
+nucleine
 nud
 nudar
 nudicapati
@@ -13553,7 +13553,7 @@ piaffar
 pian
 piane
 piani
-pianin
+pianine
 pianissim
 pianist
 pianmen
@@ -19485,7 +19485,7 @@ vel
 velage
 velar
 velation
-velin
+veline
 velle
 velle'
 veller
