@@ -5306,3 +5306,7 @@ Parallel to 2.435: since a consonant ending marks a male noun, an adjective that
 ### 2.439 -im is an adjective suffix (B4)
 
 -im counts as an adjective suffix under 2.438, so adjectives in -im stay bare: prim, ultim, penultim, intim, proxim, legitim, maritim, unanim, magnanim, sublím, and the comparison words optim, pessim, maxim, minim. The 15 such adjectives given -i in 2.438 are restored. Grammar 3.4 (suffix list), the examples in 7.2 and the prefix list updated.
+
+### 2.440 One-syllable adjectives need no -i (B4)
+
+An adjective of one syllable does not require -i under 2.438: bon, grand, blanc, long, old, nov, yun, rich, fort stay bare in the word list, -i remaining possible (boni, grandi). The exception is an adjective derived from a proper noun, which keeps -i: briti, serbi, swedi, swissi, turki, grequi, russi. 67 adjectives return to their bare form, and the bare duplicates curv, fier, gris, strab and vil merged in 2.438 are restored beside curvi, fieri, grisi, strabi, vili. myop counts two syllables (my-op) and keeps myopi. The greetings return to bon die, bon matine, bon véspere, bon nocte. Grammar 3.1, 3.3 and examples updated; Grammatical Words updated.

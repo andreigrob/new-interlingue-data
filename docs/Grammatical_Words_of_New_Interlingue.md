@@ -207,8 +207,8 @@ Also: ní, "nor", and ní…ní, "neither…nor" (12.3): ní el ní ella veni'.
 | --- | --- | --- |
 | a | to (infinitive marker) | 2.7 |
 | que | that (subjunctive marker) | 2.11 |
-| boni die / boni matine | good day / good morning | 12.1 |
-| boni véspere / boni nocte | good evening / good night | 12.1 |
+| bon die / bon matine | good day / good morning | 12.1 |
+| bon véspere / bon nocte | good evening / good night | 12.1 |
 | salute / adío | hello / goodbye | 12.1 |
 | til revidentie | see you again | 12.1 |
 | mersí / plessa' | thank you / please | 12.1 |

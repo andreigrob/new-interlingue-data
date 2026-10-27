@@ -1,4 +1,3 @@
-key	old	new	pos	gloss
 a'stricti (2.438)	a'strict	a'stricti	adj	
 abrupti (2.438)	abrupt	abrupti	adj	
 absoluti (2.438)	absolut	absoluti	adj	
@@ -12,34 +11,22 @@ adepti (2.438)	adept	adepti	adj
 affini (2.438)	affin	affini	adj	merged into existing affini
 agresti (2.438)	agrest	agresti	adj	
 alerti (2.438)	alert	alerti	adj	
-alti (2.438)	alt	alti	adj	
 angusti (2.438)	angust	angusti	adj	
-apti (2.438)	apt	apti	adj	
 astuti (2.438)	astut	astuti	adj	
 avversi (2.438)	avvers	avversi	adj	merged into existing avversi
 bancrotti (2.438)	bancrott	bancrotti	adj	
 bancrupti (2.438)	bancrupt	bancrupti	adj	
 barbuti (2.438)	barbut	barbuti	adj	
-blanqui (2.438)	blanc	blanqui	adj	
-blondi (2.438)	blond	blondi	adj	
-boni (2.438)	bon	boni	adj	
 bossuti (2.438)	bossut	bossuti	adj	
 branchiformi (2.438)	branchiform	branchiformi	adj	
-bravi (2.438)	brav	bravi	adj	
 briti (2.438)	brit	briti	adj	
-bruni (2.438)	brun	bruni	adj	
 caduqui (2.438)	caduc	caduqui	adj	
 capilluti (2.438)	capillut	capilluti	adj	
 carnuti (2.438)	carnut	carnuti	adj	
-cauti (2.438)	caut	cauti	adj	
 celesti (2.438)	celest	celesti	adj	
 celibi (2.438)	celib	celibi	adj	merged into existing celibi
-certi (2.438)	cert	certi	adj	
-chasti (2.438)	chast	chasti	adj	
-ciequi (2.438)	ciec	ciequi	adj	
 cielesti (2.438)	cielest	cielesti	adj	
 circumspecti (2.438)	circumspect	circumspecti	adj	
-cisi (2.438)	cis	cisi	adj	
 commodi (2.438)	commod	commodi	adj	
 communi (2.438)	commun	communi	adj	
 compacti (2.438)	compact	compacti	adj	
@@ -52,11 +39,7 @@ coquetti (2.438)	coquett	coquetti	adj
 correcti (2.438)	correct	correcti	adj	
 corrupti (2.438)	corrupt	corrupti	adj	
 cosmopoliti (2.438)	cosmopolit	cosmopoliti	adj	
-crudi (2.438)	crud	crudi	adj	
-crueli (2.438)	cruel	crueli	adj	
 cuneiformi (2.438)	cuneiform	cuneiformi	adj	
-curti (2.438)	curt	curti	adj	
-curvi (2.438)	curv	curvi	adj	merged into existing curvi
 de'soli (2.438)	de'sol	de'soli	adj	
 defuncti (2.438)	defunct	defuncti	adj	
 desfrisqui (2.438)	desfrisc	desfrisqui	adj	
@@ -67,7 +50,6 @@ directi (2.438)	direct	directi	adj
 distincti (2.438)	distinct	distincti	adj	
 distinj'ti (2.438)	distinj't	distinj'ti	adj	
 diversi (2.438)	divers	diversi	adj	merged into existing diversi
-docti (2.438)	doct	docti	adj	
 dés'acuti (2.438)	dés'acut	dés'acuti	adj	
 désbelli (2.438)	désbell	désbelli	adj	
 déshonesti (2.438)	déshonest	déshonesti	adj	
@@ -83,26 +65,13 @@ externi (2.438)	extern	externi	adj
 extinj'ti (2.438)	extinj't	extinj'ti	adj	
 extrani (2.438)	extran	extrani	adj	
 extremi (2.438)	extrem	extremi	adj	
-falsi (2.438)	fals	falsi	adj	
 fecundi (2.438)	fecund	fecundi	adj	
 fideli (2.438)	fidel	fideli	adj	
-fieri (2.438)	fier	fieri	adj	merged into existing fieri
-fixi (2.438)	fix	fixi	adj	
-flotti (2.438)	flott	flotti	adj	
-forti (2.438)	fort	forti	adj	
-franqui (2.438)	franc	franqui	adj	
 fraterni (2.438)	fratern	fraterni	adj	
-frisqui (2.438)	frisc	frisqui	adj	
 frivoli (2.438)	frivol	frivoli	adj	merged into existing frivoli
 funesti (2.438)	funest	funesti	adj	
-furbi (2.438)	furb	furbi	adj	
 fíliciformi (2.438)	fíliciform	fíliciformi	adj	
-glatti (2.438)	glatt	glatti	adj	
-glauqui (2.438)	glauc	glauqui	adj	
-grandi (2.438)	grand	grandi	adj	
-gravi (2.438)	grav	gravi	adj	
 grequi (2.438)	grec	grequi	adj	
-grisi (2.438)	gris	grisi	adj	merged into existing grisi
 guanciuti (2.438)	guanciut	guanciuti	adj	
 heterogeni (2.438)	heterogen	heterogeni	adj	
 homogeni (2.438)	homogen	homogeni	adj	
@@ -118,36 +87,25 @@ intensi (2.438)	intens	intensi	adj
 interni (2.438)	intern	interni	adj	
 inversi (2.438)	invers	inversi	adj	merged into existing inversi
 júveni (2.438)	júven	júveni	adj	
-largui (2.438)	larg	largui	adj	
-laxi (2.438)	lax	laxi	adj	
-lenti (2.438)	lent	lenti	adj	
 linsiformi (2.438)	linsiform	linsiformi	adj	
-longui (2.438)	long	longui	adj	
 lontani (2.438)	lontan	lontani	adj	
 luniformi (2.438)	luniform	luniformi	adj	
-mali (2.438)	mal	mali	adj	
 malsani (2.438)	malsan	malsani	adj	
 manifesti (2.438)	manifest	manifesti	adj	
 miaperti (2.438)	miapert	miaperti	adj	
-mildi (2.438)	mild	mildi	adj	
 moderni (2.438)	modern	moderni	adj	
 modesti (2.438)	modest	modesti	adj	
 molesti (2.438)	molest	molesti	adj	
 monegasqui (2.438)	monegasc	monegasqui	adj	
 monotoni (2.438)	monoton	monotoni	adj	
-morti (2.438)	mort	morti	adj	
 mossuti (2.438)	mossut	mossuti	adj	
 multiformi (2.438)	multiform	multiformi	adj	
 mustachuti (2.438)	mustachut	mustachuti	adj	
-muti (2.438)	mut	muti	adj	
 myopi (2.438)	myop	myopi	adj	
-novi (2.438)	nov	novi	adj	
-nudi (2.438)	nud	nudi	adj	
 oblongui (2.438)	oblong	oblongui	adj	
 obsceni (2.438)	obscen	obsceni	adj	
 obtusi (2.438)	obtus	obtusi	adj	merged into existing obtusi
 oculti (2.438)	ocult	oculti	adj	
-oldi (2.438)	old	oldi	adj	
 omniloqui (2.438)	omniloc	omniloqui	adj	
 orthodoxi (2.438)	orthodox	orthodoxi	adj	
 oxytoni (2.438)	oxyton	oxytoni	adj	
@@ -156,82 +114,51 @@ paralleli (2.438)	parallel	paralleli	adj
 paterni (2.438)	patern	paterni	adj	
 perplexi (2.438)	perplex	perplexi	adj	
 perversi (2.438)	pervers	perversi	adj	merged into existing perversi
-pleni (2.438)	plen	pleni	adj	
-plumpi (2.438)	plump	plumpi	adj	
 polaqui (2.438)	polac	polaqui	adj	
 polyglotti (2.438)	polyglott	polyglotti	adj	
 precisi (2.438)	precis	precisi	adj	merged into existing precisi
 profani (2.438)	profan	profani	adj	
 profundi (2.438)	profund	profundi	adj	
 prolixi (2.438)	prolix	prolixi	adj	
-prompti (2.438)	prompt	prompti	adj	
-prudi (2.438)	prud	prudi	adj	
 quadriformi (2.438)	quadriform	quadriformi	adj	
-quitti (2.438)	quitt	quitti	adj	
-rauqui (2.438)	rauc	rauqui	adj	
 reciproqui (2.438)	reciproc	reciproqui	adj	
-recti (2.438)	rect	recti	adj	
 resoluti (2.438)	resolut	resoluti	adj	
-richi (2.438)	rich	richi	adj	
 robusti (2.438)	robust	robusti	adj	
-rondi (2.438)	rond	rondi	adj	
-rossi (2.438)	ross	rossi	adj	
-rudi (2.438)	rud	rudi	adj	
 russi (2.438)	russ	russi	adj	
 sacro'santi (2.438)	sacro'sant	sacro'santi	adj	
 sagittiformi (2.438)	sagittiform	sagittiformi	adj	
 salopi (2.438)	salop	salopi	adj	
-salvi (2.438)	salv	salvi	adj	
-sani (2.438)	san	sani	adj	
-santi (2.438)	sant	santi	adj	
-scarpi (2.438)	scarp	scarpi	adj	
 secondi (2.438)	second	secondi	adj	
 secundi (2.438)	secund	secundi	adj	
 sentimentalachi (2.438)	sentimentalach	sentimentalachi	adj	
 serbi (2.438)	serb	serbi	adj	
 sereni (2.438)	seren	sereni	adj	
-sicqui (2.438)	sicc	sicqui	adj	
 slovaki (2.438)	slovak	slovaki	adj	
-spessi (2.438)	spess	spessi	adj	
 stelluti (2.438)	stellut	stelluti	adj	
-strabi (2.438)	strab	strabi	adj	merged into existing strabi
-stretti (2.438)	strett	stretti	adj	
-stricti (2.438)	strict	stricti	adj	
-stulti (2.438)	stult	stulti	adj	
 stupendi (2.438)	stupend	stupendi	adj	
 subalterni (2.438)	subaltern	subalterni	adj	
 subjecti (2.438)	subject	subjecti	adj	
 superbi (2.438)	superb	superbi	adj	
 superpleni (2.438)	superplen	superpleni	adj	
 supremi (2.438)	suprem	supremi	adj	
-surdi (2.438)	surd	surdi	adj	
 surdimuti (2.438)	surdimut	surdimuti	adj	
 suspecti (2.438)	suspect	suspecti	adj	
-svelti (2.438)	svelt	svelti	adj	
 swedi (2.438)	swed	swedi	adj	
 swissi (2.438)	swiss	swissi	adj	
 synónymi (2.438)	synónym	synónymi	adj	
 taciturni (2.438)	taciturn	taciturni	adj	
-tersi (2.438)	ters	tersi	adj	
 timendi (2.438)	timend	timendi	adj	
 tonduti (2.438)	tondut	tonduti	adj	
 tricorni (2.438)	tricorn	tricorni	adj	
-tristi (2.438)	trist	tristi	adj	
 tubiformi (2.438)	tubiform	tubiformi	adj	
 turki (2.438)	turk	turki	adj	
 ultramoderni (2.438)	ultramodern	ultramoderni	adj	
 unguentuti (2.438)	unguentut	unguentuti	adj	
 univoqui (2.438)	univoc	univoqui	adj	
-vagui (2.438)	vag	vagui	adj	
-vani (2.438)	van	vani	adj	
-vasti (2.438)	vast	vasti	adj	
 velluti (2.438)	vellut	velluti	adj	
 ventruti (2.438)	ventrut	ventruti	adj	
-vili (2.438)	vil	vili	adj	merged into existing vili
 vulgarachi (2.438)	vulgarach	vulgarachi	adj	
-yelbi (2.438)	yelb	yelbi	adj	
 yugoslavi (2.438)	yugoslav	yugoslavi	adj	
-yuni (2.438)	yun	yuni	adj	
 ámorphi (2.438)	ámorph	ámorphi	adj	
 ánodyni (2.438)	ánodyn	ánodyni	adj	
 ánonymi (2.438)	ánonym	ánonymi	adj	
