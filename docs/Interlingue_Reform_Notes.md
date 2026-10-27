@@ -5258,3 +5258,7 @@ Unlike Interlingua §48 (Io irea a pede un millia; Que ille attende un minuta), 
 ### 2.427 Absolute constructions: con + noun phrase, first in the clause (A74)
 
 Unlike Interlingua §48 (Su spada tirate, ille se precipitava …), an absolute construction always takes con, with the participle as an -i descriptor after the noun (2.6), and opens the clause like an adverbial prepositional phrase (10.3): Con su spade tirati, el partit; Con li libre cludeti, el sortit. A bare absolute noun phrase is not used. Grammar 10.3a (new) and Appendix A.8 updated.
+
+### 2.428 Comparing adverbs: superlative without li (A75)
+
+Adverbs compare like adjectives (plu/minu … quam, tam … quam), but unlike Interlingua §50 (le plus interessantemente) the superlative takes no li, which belongs to noun phrases (6.2): el scri' max interessantmen; minim clarmen. The absolute form is -issim + -men (bellissimmen). Grammar 12.13 and Appendix A.4 updated.

@@ -11,4 +11,4 @@ Data and documents for New Interlingue, a reform of Interlingue (Occidental) ort
 
 See `WORKFLOW.md` for how rulings are applied and how the files fit together.
 
-State: up to Reform Notes §2.427 (Comparison item A74).
+State: up to Reform Notes §2.428 (Comparison item A75).
