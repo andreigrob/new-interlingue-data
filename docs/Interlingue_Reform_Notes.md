@@ -5282,3 +5282,7 @@ max and minim are hyphenated to their adjective everywhere, not only inside a no
 ### 2.433 né before whichever verb it negates (A78)
 
 As in Interlingua §53 (Io pote non visitar le), an infinitive can be negated: né stands directly before the verb it negates, at any level, and its position shows the scope: yo né posse' visitar-lo ("I cannot visit him"); yo posse' né visitar-lo ("I can choose not to visit him"). Grammar 12.3 and Grammatical Words updated.
+
+### 2.434 3rd-singular pronoun follows the noun's ending (B4)
+
+Unlike Interlingua §58, where the pronoun follows sex, a 3rd-singular pronoun for an animal or a person of unknown sex follows the ending of its noun: -o → el / -lo / ello, -a → ella / -la / ella, -e or bare → it / -le / elle: li cavallo … el; li cane … it; li person … it. No new pronoun is coined; the "any gender" row keeps only su. Grammar 9.1 and Appendix A.7 updated.

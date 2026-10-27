@@ -342,6 +342,8 @@ Seven words were left untouched entirely and flagged rather than corrected eithe
 | 3rd pl things | iles | -les | elles | lore |
 | reflexive (3rd) | — | se | se | — |
 
+For an animal or a person of unknown sex, the 3rd-singular pronoun follows the ending of the noun it stands for: a noun in -o takes el / -lo / ello, a noun in -a takes ella / -la / ella, and a noun in -e or with no ending takes it / -le / elle. li cavallo … el; li cavalla … ella; li cane … it; li vacce … it; li person … it; li medico … el. The "any gender" row therefore has only the genitive su.
+
 The impersonal il ("it", as in il pluvia', il ha') has only the nominative.
 
 The indefinite on ("one, people") also has only the nominative, with se as its reflexive and su as its genitive.
@@ -804,6 +806,7 @@ Interlingua derives on the Latin supine stem: -or, -orio, -ion, -ura and -ive fo
 | he | ille / le / ille | el / -lo / ello |
 | she | illa / la / illa | ella / -la / ella |
 | it | illo / lo / illo | it / -le / elle |
+| animal, unknown sex | ille or illo, by sex | by the noun's ending: -o el, -a ella, -e or bare it (9.1) |
 | we | nos / nos / nos | noi / nos / nos |
 | you (pl.) | vos / vos / vos | voi / vos / vos; respectful vu / ve / ve |
 | they (any) | illes / les / illes (male or mixed) | ili / ils / ils |
