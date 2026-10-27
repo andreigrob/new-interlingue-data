@@ -166,7 +166,7 @@ The perfect passive combines ha' directly with et (2.4): ha' et parlat ("it has 
 
 **4.1 Manner adverbs: -men.** An adverb of manner is formed from an adjective's radical with -men, attached to the bare radical regardless of whatever ending the adjective itself takes: rapid -> rapidmen ("quickly"). In a series every adverb carries its own -men: clarmen e francmen, never clar- e francmen, which would read as a compound (C1). There are no irregular adverbs: "well, badly, better, worse" are bonmen, malmen, meliormen, pejormen (plu bonmen is also possible). No adverb ends in -o, which marks a male person (5.3a): degree adverbs are simplex bare radicals (mult, tant, just, cert), an -issim adverb takes -men (bellissimmen), and an exclamation uses the -men form or the adjective (Clarmen! Exacti!). Every other adverb -- of time, place, degree, and so on (ho-die "today," ci "here," tre "very") -- is a simplex word with no derivational marking, unchanged from standard Interlingue.
 
-**4.2 An adjective after a verb never expresses manner.** Anything that says how the action is done is the -men adverb (4.1) or the -nt gerund (11.7): el parla' calmmen ("he speaks calmly"); li rive curre' murmurant ("the river runs murmuring"). After esser or another linking verb (devenir, semblar, restar) an adjective is the predicate as usual. After any other verb an adjective describes the subject or the object, never the manner: li sol luce' clari ("the sun shines, bright"); el arrivat felici ("he arrived happy"); el lassa'-le aperti ("he leaves it open"). The bare radical is never a manner adverb as in Interlingua (labora fort): the adverb is fortmen.
+**4.2 An adjective after a verb never expresses manner.** Anything that says how the action is done is the -men adverb (4.1) or the -nt gerund (11.7): el parla' calmmen ("he speaks calmly"); li rive curre' murmurant ("the river runs murmuring"). After esser or another linking verb (devenir, semblar, restar) an adjective is the predicate as usual. After any other verb an adjective describes the subject or the object, never the manner: li sol luce' clari ("the sun shines, bright"); el arrivat felici ("he arrived happy"). Such an adjective stands after the verb and before the object, like an adverbial prepositional phrase (10.2): el lassa' aperti li porte ("he leaves the door open"), whereas el lassa' li porte aperti is "he leaves the open door" (7.1). A single accusative pronoun still stands right after the verb (10.2): el lassa'-le aperti ("he leaves it open"). The bare radical is never a manner adverb as in Interlingua (labora fort): the adverb is fortmen.
 
 ## 5. Nouns
 
@@ -729,7 +729,7 @@ This appendix maps each area of the grammar onto Interlingua (IALA, Gode and Bla
 | position | before or after the noun | after the noun (7.1) |
 | superlative | -issime | -iss-im |
 | manner adverb | -mente | -men |
-| adjective after a verb | may express manner (curre murmurante, brilla clar) | never manner: describes the subject or object; manner is -men or -nt (4.2) |
+| adjective after a verb | may express manner (curre murmurante, brilla clar) | never manner: describes the subject or object, placed after the verb and before the object; manner is -men or -nt (4.2) |
 | adverb + adjective | apart | hyphenated: tre-boni (7.4) |
 
 ### A.5 Verbs (2)
