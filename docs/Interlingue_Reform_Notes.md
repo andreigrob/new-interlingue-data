@@ -5246,3 +5246,7 @@ No ellipsis as in Interlingua §46: clarmen e francmen, not clar- e francmen, wh
 ### 2.424 No adverbs in -o (A71)
 
 Unlike Interlingua §47 (certo, multo, bellissimo, ¡Claro!), no adverb ends in -o, the male-person ending: degree adverbs are simplex radicals (mult, tant, just, cert), -issim adverbs take -men (bellissimmen), and exclamations use the -men form or the adjective (Clarmen! Exacti!). Grammar 4.1 updated.
+
+### 2.425 Adjectives after a verb describe, never express manner (A72)
+
+Unlike Interlingua §47(a), §51 (Le rivo curre murmurante; Le sol brilla clar e belle), manner is always the -men adverb or the -nt gerund: el parla' calmmen; li rive curre' murmurant. After a verb other than esser or a linking verb, an adjective describes the subject or object, never the manner: li sol luce' clari; el arrivat felici; el lassa'-le aperti. The bare radical is not a manner adverb (labora' fortmen, not labora' fort). Grammar 4.2 (new) and Appendix A.4 updated.
