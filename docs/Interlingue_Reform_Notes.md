@@ -5270,3 +5270,7 @@ Unlike Interlingua §52, where an adverb precedes what it modifies, the verb inc
 ### 2.430 An adverb modifying an adverb is hyphenated (A76)
 
 As with an adjective (7.4), an adverb that modifies another adverb is joined to it with a hyphen: el parla' tre-rapidmen; plu-bonmen; max-interessantmen. This replaces the spaced forms in 2.423 (plu bonmen) and 2.428 (max interessantmen, plu clarmen). Grammar 4.1, 7.4, 10.6, 12.13 and Appendix A.4 updated.
+
+### 2.431 No hyphen after plu, minu, tam (A76)
+
+The comparison words that can take quam (plu, minu, tam) are never hyphenated to the adjective or adverb they modify, with or without quam and inside a noun phrase too: plu rich, tam fort, plu bonmen, plu clarmen quam yo, li pupillo plu studiosi. Other adverbs keep the hyphen of 7.4 and 2.430: tre-rapidmen, max-interessantmen, li pupillo max-studiosi. This restores plu bonmen (2.423). Grammar 4.1, 7.4 and 12.13 updated.
