@@ -5250,3 +5250,7 @@ Unlike Interlingua §47 (certo, multo, bellissimo, ¡Claro!), no adverb ends in 
 ### 2.425 Adjectives after a verb describe, never express manner (A72)
 
 Unlike Interlingua §47(a), §51 (Le rivo curre murmurante; Le sol brilla clar e belle), manner is always the -men adverb or the -nt gerund: el parla' calmmen; li rive curre' murmurant. After a verb other than esser or a linking verb, an adjective describes the subject or object, never the manner: li sol luce' clari; el arrivat felici. It stands after the verb and before the object, like an adverbial PP (10.2): el lassa' aperti li porte ("leaves the door open") vs el lassa' li porte aperti ("leaves the open door", 7.1); a single accusative pronoun still comes first (el lassa'-le aperti). The bare radical is not a manner adverb (labora' fortmen, not labora' fort). Grammar 4.2 (new) and Appendix A.4 updated.
+
+### 2.426 Duration and distance always take a preposition (A73)
+
+Unlike Interlingua §48 (Io irea a pede un millia; Que ille attende un minuta), a length of time or a distance is always a prepositional phrase, so that a bare noun phrase after the verb is always the object (10.1, 10.2): el attende' pro un minute (not el attende' un minute, "he awaits a minute"); yo marchat pro tri kilometres; el dormit durant un hore. Grammar 10.2a (new) and Appendix A.8 updated.

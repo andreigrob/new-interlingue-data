@@ -354,6 +354,8 @@ The indefinite on ("one, people") also has only the nominative, with se as its r
 
 **10.2 An adverbial prepositional phrase precedes the direct object.** Any prepositional phrase used adverbially -- the ad-marked dative (9.2), or one marking place, time, manner, instrument, or the like -- comes before the direct object rather than after it: el da' ad me li libre ("he gives the book to me"), not el da' li libre ad me. The direct object is accordingly the last element of the clause, not the first thing after the verb. The exception is a direct object that is a single accusative pronoun: it stands right after the verb, before the dative or any other phrase: el da'-le ad me ("he gives it to me"); yo presenta' te al patro ("I introduce you to the father"); noi monstra' ils ad vos ("we show them to you"). Two or more accusative pronouns joined by e follow the ordinary order and come last: el presenta' al patro te e me.
 
+**10.2a Duration and distance always take a preposition.** A bare noun phrase after the verb is always the direct object (10.1), so a length of time or a distance is a prepositional phrase in the adverbial positions of 10.2-10.4: el attende' pro un minute ("he waits for a minute"), not el attende' un minute, which is "he awaits a minute"; yo marchat pro tri kilometres ("I walked three kilometres"); el dormit durant un hore ("he slept during an hour").
+
 **10.3 An adverbial prepositional phrase may also open the clause, before the subject, with a different semantic force than the post-verbal position.** Besides the post-verbal position of 10.2, an adverbial prepositional phrase may instead stand at the very start of the clause, before the subject: ad me, el da' li libre (roughly "to me, he gives the book," the recipient framed as the point of the clause) beside el da' ad me li libre (10.2's plain "he gives the book to me"). These are the only two positions where a prepositional phrase reads as adverbial, modifying the verb or the clause as a whole; between the subject and the verb, or after the direct object, the same kind of phrase is instead read as adjectival, modifying the adjacent noun phrase rather than the clause (10.5).
 
 **10.4 In an intransitive clause, the two adverbial positions are before the subject or after the verb.** With no direct object for the post-verbal slot of 10.2 to precede, that slot simply falls at the end of the clause instead; the clause-initial position of 10.3 remains available exactly as before.
@@ -815,6 +817,7 @@ After a preposition New Interlingue follows Interlingua: object form for the 1st
 | stacked descriptors | free | each narrows the set before it (7.3) |
 | clause | SVO; object pronouns before or after the verb | SVO; adverbial prepositional phrase before the object or clause-initial (10.2, 10.3) |
 | "to" | a | ad (8.1); a marks the infinitive |
+| duration, distance | bare noun phrase allowed (attende un minuta) | always a preposition: attende' pro un minute (10.2a) |
 
 ### A.9 Summary
 
