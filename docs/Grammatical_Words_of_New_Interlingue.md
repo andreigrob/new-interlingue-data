@@ -197,7 +197,7 @@ Also: ní, "nor", and ní…ní, "neither…nor" (12.3): ní el ní ella veni'.
 | tam | as, so | 12.13 |
 | yes | yes | 12.2 |
 | nó | no (as an answer) | 12.2 |
-| né | not | 12.3 |
+| né | not (before the verb it negates, at any level) | 12.3 |
 | néc | not at all | 12.3 |
 | nón- | non-, not (prefix) | 11.6 |
 

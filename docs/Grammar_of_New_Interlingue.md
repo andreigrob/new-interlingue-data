@@ -620,7 +620,7 @@ plessa' and pardona' are the present forms of plessar and pardonar (2.2), used a
 
 **12.2 Yes and no.** "Yes" is yes, since si also means "if". "No" is nó, accented like every negation (1.8).
 
-**12.3 Negation.** né stands directly before the verb, or before the first auxiliary: yo né save', yo né ha' videt. Like every negation it carries the accent (1.8). nó is only the answer word (12.2). The stronger "not at all, in no case" is néc: yo néc velle' facer it. "Nor" is ní, and "neither…nor" is ní…ní: ní el ní ella veni' ("neither he nor she comes"); yo né vole' ní posse' ("I don't want to, nor can I").
+**12.3 Negation.** né stands directly before the verb, or before the first auxiliary: yo né save', yo né ha' videt. It negates the verb it directly precedes, at any level, so its position shows what is negated: yo né posse' visitar-lo ("I cannot visit him"); yo posse' né visitar-lo ("I can choose not to visit him"); yo decidet né visitar-lo ("I decided not to visit him"). Like every negation it carries the accent (1.8). nó is only the answer word (12.2). The stronger "not at all, in no case" is néc: yo néc velle' facer it. "Nor" is ní, and "neither…nor" is ní…ní: ní el ní ella veni' ("neither he nor she comes"); yo né vole' ní posse' ("I don't want to, nor can I").
 
 **12.4 Yes/no questions.** Every question has the same word order as the statement it asks about (10.1), and every question is written between ¿ and ?. A yes/no question still opens with esque, which is required, and the statement order follows unchanged: ¿Esque vu esse' li senj'or Bosco? Neither inversion nor intonation makes a question; esque or a question word (12.5) does.
 

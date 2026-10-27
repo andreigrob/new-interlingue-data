@@ -5278,3 +5278,7 @@ The comparison words that can take quam (plu, minu, tam) are never hyphenated to
 ### 2.432 max and minim hyphenated outside a noun phrase too (A76)
 
 max and minim are hyphenated to their adjective everywhere, not only inside a noun phrase: Paulo esse' li max-studiosi; li max-alt de omni; li max-bon. plu, minu and tam stay apart (2.431). Grammar 12.13 updated.
+
+### 2.433 né before whichever verb it negates (A78)
+
+As in Interlingua §53 (Io pote non visitar le), an infinitive can be negated: né stands directly before the verb it negates, at any level, and its position shows the scope: yo né posse' visitar-lo ("I cannot visit him"); yo posse' né visitar-lo ("I can choose not to visit him"). Grammar 12.3 and Grammatical Words updated.
