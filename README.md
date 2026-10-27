@@ -1,16 +1,14 @@
-# New Interlingue — word list and morpheme data
+# New Interlingue
 
-Data for New Interlingue, a reform of Interlingue (Occidental) orthography, vocabulary and grammar.
+Data and documents for New Interlingue, a reform of Interlingue (Occidental) orthography, vocabulary and grammar.
 
-## Files (`data/`)
-
-| File | Contents |
+| Folder | Contents |
 |---|---|
-| `Interlingue_words_NEW_ORTHOGRAPHY.txt` | Every headword in the new orthography, one per line, sorted. |
-| `Interlingue_words_CHANGES_old_to_new.tsv` | Dictionary word → new-orthography form, for every word whose spelling changed. |
-| `morphemes_by_word.csv` | Per headword: part of speech, segmentation (`prefix-`, `base`, `-suffix`, `-linking-`, `+` compound join), typed morphemes, main base, related word, and the base's family. |
-| `morpheme_index.csv` | Per morpheme: type, gloss, number of words and the words that use it. |
+| `data/` | The word list in the new orthography, old-to-new changes, and morpheme segmentations. |
+| `docs/` | Markdown exports of the Grammar, the Reform Notes (decision log), the Grammatical Words list and the Interlingua Comparison. |
+| `changes/` | Per-ruling change files listing exactly which words a ruling changed. |
+| `tools/` | Scripts (`build_pdf.py` builds the "Interlingue (Occidental): Grammar and Dictionaries" PDF). |
 
-The rules behind the spellings and segmentations are in the *Grammar of New Interlingue* and the *Interlingue Reform Notes*.
+See `WORKFLOW.md` for how rulings are applied and how the files fit together.
 
-Last ruling included: Notes §2.424 (A71, no adverbs in -o).
+State: up to Reform Notes §2.424 (Comparison item A71).
