@@ -364,6 +364,8 @@ The indefinite on ("one, people") also has only the nominative, with se as its r
 
 **10.5 A prepositional phrase between the subject and the verb, or after the object, is read as an adjectival modifier of that noun phrase, not as an adverbial.** Placed immediately after the subject, a prepositional phrase attaches to the subject as a modifier rather than to the clause; placed immediately after the object -- at the very end of the clause, following 10.2's position -- it attaches to the object the same way. In both cases it functions like an adjective on the noun phrase, not like an adverb on the verb: position alone disambiguates, the same kind of prepositional phrase reading as adverbial in the two positions of 10.2/10.3 and as adjectival in these other two.
 
+**10.6 A single-word adverb has three positions: after the verb, first, or last in the clause.** An adverb that modifies the verb or the whole clause stands after the verb and before the object, as in 10.2; first in the clause, as in 10.3; or at the end of the clause: el da' rapidmen li libre; ho-die el da' li libre; el da' li libre ho-die. Unlike a prepositional phrase (10.5), an adverb after the object is still adverbial, since an adverb cannot describe a noun. It never stands between the subject and the verb. A degree adverb directly precedes the word it modifies: el parla' tre rapidmen; inside a noun phrase it is hyphenated (7.4): li libre tre-boni.
+
 ### 11. Morpheme catalog
 
 **11.1 Bound combining-form roots.** Full morphological segmentation of the corpus (Reform Notes 2.82 onward) surfaces a further tier below the prefixes and suffixes catalogued above: root-position elements drawn directly from a source language, never independently attested as their own New Interlingue headword. These differ from the ordinary case (1.17, 2.79-81) where the root itself is already a free New Interlingue word (armar, usar, union, ant) -- here, nothing but the affixes on either side is native; the root exists only bound, inside this specific word, licensed by a real cognate's own transparent structure. Catalogued so far:
@@ -819,6 +821,7 @@ After a preposition New Interlingue follows Interlingua: object form for the 1st
 | possessive, demonstrative | before the noun, no article (mi libro, iste libro); a possessive may also follow the noun, with the article (le libro mie) | after the noun, article kept (li authoro mi, li authoro ti) |
 | stacked descriptors | free | each narrows the set before it (7.3) |
 | clause | SVO; object pronouns before or after the verb | SVO; adverbial prepositional phrase before the object or clause-initial (10.2, 10.3) |
+| adverb | before what it modifies, the verb included; sentence adverb first or last | after the verb, first or last in the clause, never before the verb (10.6); degree adverb before its word |
 | "to" | a | ad (8.1); a marks the infinitive |
 | absolute construction | bare noun phrase or con (Su spada tirate, ille …) | con + noun phrase + -i participle, first in the clause: Con su spade tirati, el … (10.3a) |
 | duration, distance | bare noun phrase allowed (attende un minuta) | always a preposition: attende' pro un minute (10.2a) |
