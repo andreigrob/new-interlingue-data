@@ -5263,6 +5263,6 @@ Unlike Interlingua §48 (Su spada tirate, ille se precipitava …), an absolute 
 
 Adverbs compare like adjectives (plu/minu … quam, tam … quam), but unlike Interlingua §50 (le plus interessantemente) the superlative takes no li, which belongs to noun phrases (6.2): el scri' max interessantmen; minim clarmen. The absolute form is -issim + -men (bellissimmen). Grammar 12.13 and Appendix A.4 updated.
 
-### 2.429 Adverb position: after the verb, first or last (A76)
+### 2.429 Adverb position: first, before or after the verb, or last (A76)
 
-Unlike Interlingua §52, where an adverb precedes what it modifies, the verb included, a single-word adverb modifying the verb or clause stands after the verb and before the object (as 10.2), first in the clause (as 10.3), or at the end of the clause: el da' rapidmen li libre; ho-die el da' li libre; el da' li libre ho-die. At the end it stays adverbial, unlike a prepositional phrase there (10.5). It never stands between subject and verb. A degree adverb directly precedes its word (tre rapidmen), hyphenated inside a noun phrase (7.4). Grammar 10.6 (new) and Appendix A.8 updated.
+Unlike Interlingua §52, where an adverb precedes what it modifies, the verb included, a single-word adverb modifying the verb or clause stands first in the clause (as 10.3), between subject and verb, after the verb and before the object (as 10.2), or at the end of the clause: ho-die el da' li libre; el sempre da' li libre; el da' rapidmen li libre; el da' li libre ho-die. Before the verb and at the end it stays adverbial, unlike a prepositional phrase there (10.5). A degree adverb directly precedes its word (tre rapidmen), hyphenated inside a noun phrase (7.4). Grammar 10.6 (new) and Appendix A.8 updated.
