@@ -5305,4 +5305,4 @@ Parallel to 2.435: since a consonant ending marks a male noun, an adjective that
 
 ### 2.439 -im is an adjective suffix (B4)
 
--im counts as an adjective suffix under 2.438, so adjectives in -im stay bare: prim, ultim, penultim, intim, proxim, legitim, maritim, unanim, magnanim, sublím, and the comparison words optim, pessim, maxim, minim. The 15 such adjectives given -i in 2.438 are restored. Grammar 3.4 (suffix list) and the examples in 6.2 and 11 updated.
+-im counts as an adjective suffix under 2.438, so adjectives in -im stay bare: prim, ultim, penultim, intim, proxim, legitim, maritim, unanim, magnanim, sublím, and the comparison words optim, pessim, maxim, minim. The 15 such adjectives given -i in 2.438 are restored. Grammar 3.4 (suffix list), the examples in 7.2 and the prefix list updated.
