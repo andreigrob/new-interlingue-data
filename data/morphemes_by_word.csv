@@ -841,8 +841,8 @@ annuncie,noun,an- nunci -e,an- (prefix) nunci (base) -e (suffix),nunci,annunciar
 anode,noun,a- nod -e,a- (prefix) nod (base) -e (suffix),nod,node,prefix removed,5,node; nodar; nodati; nodosi; nodette
 ánodyni,adj,ánodyn -i,ánodyn (base) -i (suffix),anodyn,,,0,
 ánomalie,noun,ánom -al -ie,ánom (base) -al (suffix) -ie (suffix),anom,,,0,
-anonimi,adj,anonim -i,anonim (base) -i (suffix),anonim,,,1,anonime
-anonime,noun,anonim -e,anonim (base) -e (suffix),anonim,anonimi,suffix removed,1,anonimi
+anonim,adj,anonim,anonim (base),anonim,,,1,anonime
+anonime,noun,anonim -e,anonim (base) -e (suffix),anonim,anonim,suffix removed,1,anonim
 anónimitá,noun,a- nón- imit -á,a- (prefix) nón- (prefix) imit (base) -á (suffix),imit,,,4,imitachar; imitation; imitatoro; ínimitabil
 ánonymi,adj,án- onym -i,án- (prefix) onym (base) -i (suffix),onym,,,1,ánonymitá
 ánonymitá,noun,án- onym -itá,án- (prefix) onym (base) -itá (suffix),onym,ánonymi,suffix removed,1,ánonymi
@@ -874,7 +874,7 @@ anteparole,noun,ante- parol -e,ante- (prefix) parol (base) -e (suffix),parol,par
 anteque,noun,antequ -e,antequ (base) -e (suffix),antequ,,,0,
 antere,noun,ant -er -e,ant (base) -er (suffix) -e (suffix),ant,ant,suffix removed,9,ant; anti; antie; anti-; antism; diante; ante'an; antologie; e'ant-avie
 anteriori,adj,anteri -or -i,anteri (base) -or (suffix) -i (suffix),anteri,,,0,
-anteultimi,adj,ante- ultim -i,ante- (prefix) ultim (base) -i (suffix),ultim,ultimi,prefix removed,3,ultimi; penultimi; ultimmen
+anteultim,adj,ante- ultim,ante- (prefix) ultim (base),ultim,ultim,prefix removed,3,ultim; penultim; ultimmen
 antej',adj,antej',antej' (base),antey,,,2,antej'an; antej'er
 antej'an,adj,antej' -an,antej' (base) -an (suffix),antey,antej'er,derived from,2,antej'; antej'er
 antej'er,verb,antej' -er,antej' (base) -er (suffix),antey,antej',suffix removed,2,antej'; antej'an
@@ -1019,9 +1019,9 @@ approfundar,verb,ap- pro- fund -ar,ap- (prefix) pro- (prefix) fund (base) -ar (s
 appropriar,verb,ap- pro- pri -ar,ap- (prefix) pro- (prefix) pri (base) -ar (suffix),pri,propriar,prefix removed,12,pri; priar; prior; priori; prioritá; propriar; proprietá; expropriar; appropriate; appropriation; expropriation; mis'apropriar
 appropriate,noun,ap- pro- pri -at -e,ap- (prefix) pro- (prefix) pri (base) -at (suffix) -e (suffix),pri,appropriar,derived from,12,pri; priar; prior; priori; prioritá; propriar; proprietá; appropriar; expropriar; appropriation; expropriation; mis'apropriar
 appropriation,noun,ap- pro- pri -at -i -on,ap- (prefix) pro- (prefix) pri (base) -at (suffix) -i (suffix) -on (suffix),pri,appropriar,derived from,12,pri; priar; prior; priori; prioritá; propriar; proprietá; appropriar; expropriar; appropriate; expropriation; mis'apropriar
-approximar,verb,ap- proxim -ar,ap- (prefix) proxim (base) -ar (suffix),proxim,proximar,prefix removed,7,proximi; proximo; proximar; proximitá; approximativ; approximation; aproximativmen
-approximation,noun,ap- proxim -at -i -on,ap- (prefix) proxim (base) -at (suffix) -i (suffix) -on (suffix),proxim,approximar,derived from,7,proximi; proximo; proximar; proximitá; approximar; approximativ; aproximativmen
-approximativ,adj,ap- proxim -at -iv,ap- (prefix) proxim (base) -at (suffix) -iv (suffix),proxim,approximar,derived from,7,proximi; proximo; proximar; proximitá; approximar; approximation; aproximativmen
+approximar,verb,ap- proxim -ar,ap- (prefix) proxim (base) -ar (suffix),proxim,proximar,prefix removed,7,proxim; proximo; proximar; proximitá; approximativ; approximation; aproximativmen
+approximation,noun,ap- proxim -at -i -on,ap- (prefix) proxim (base) -at (suffix) -i (suffix) -on (suffix),proxim,approximar,derived from,7,proxim; proximo; proximar; proximitá; approximar; approximativ; aproximativmen
+approximativ,adj,ap- proxim -at -iv,ap- (prefix) proxim (base) -at (suffix) -iv (suffix),proxim,approximar,derived from,7,proxim; proximo; proximar; proximitá; approximar; approximation; aproximativmen
 appuntar,verb,ap- punt -ar,ap- (prefix) punt (base) -ar (suffix),punt,puntar,prefix removed,6,punte; puntar; puntale; lace-punte; puntilj'ati; turre-punte
 appurar,verb,ap- pur -ar,ap- (prefix) pur (base) -ar (suffix),pur,purar,prefix removed,17,puri; puré; purar; ínpuri; depurar; purific; suppure; inpuritá; puritano; suppurar; depurativ; purificar
 apre,noun,apr -e,apr (base) -e (suffix),apr,,,3,aprile; apritá; aprilar
@@ -1033,7 +1033,7 @@ aprilar,verb,apr -il -ar,apr (base) -il (suffix) -ar (suffix),apr,aprile,suffix 
 apritá,noun,apr -itá,apr (base) -itá (suffix),apr,apre,suffix removed,3,apre; aprile; aprilar
 aprobativ,adj,a- prob -at -iv,a- (prefix) prob (base) -at (suffix) -iv (suffix),prob,approbar,derived from,8,approbar; probabil; ínprobabil; approbation; probabilitá; ínprobalitá; dés'approbar; dés'approbation
 apropó,noun,aprop -ó,aprop (base) -ó (suffix),aprop,,,0,
-aproximativmen,adv,a- proxim -at -iv -men,a- (prefix) proxim (base) -at (suffix) -iv (suffix) -men (suffix),proxim,,,7,proximi; proximo; proximar; proximitá; approximar; approximativ; approximation
+aproximativmen,adv,a- proxim -at -iv -men,a- (prefix) proxim (base) -at (suffix) -iv (suffix) -men (suffix),proxim,,,7,proxim; proximo; proximar; proximitá; approximar; approximativ; approximation
 apside,noun,aps -id -e,aps (base) -id (suffix) -e (suffix),aps,,,0,
 apti,adj,apt -i,apt (base) -i (suffix),apt,,,8,ínapti; aptar; aptitá; aptmen; adaptar; ínaptitá; adaptation; anabaptist
 aptar,verb,apt -ar,apt (base) -ar (suffix),apt,apti,suffix removed,8,apti; ínapti; aptitá; aptmen; adaptar; ínaptitá; adaptation; anabaptist
@@ -5054,7 +5054,7 @@ delicte,noun,delict -e,delict (base) -e (suffix),delict,,,0,
 deliere,noun,del -iere,del (base) -iere (suffix),del,del,suffix removed,2,del; índelicati
 deligar,verb,de- lig -ar,de- (prefix) lig (base) -ar (suffix),lig,ligar,prefix removed,25,lig; ligar; oblig; religi; alligar; ligativ; obligar; deligati; diligent; ligament; ligatura; négliger
 deligati,adj,de- lig -at -i,de- (prefix) lig (base) -at (suffix) -i (suffix),lig,deligar,derived from,25,lig; ligar; oblig; religi; alligar; deligar; ligativ; obligar; diligent; ligament; ligatura; négliger
-delimitar,verb,de- lim -it -ar,de- (prefix) lim (base) -it (suffix) -ar (suffix),lim,límitar,prefix removed,13,lime; límar; límit; límite; sublími; límitar; liminar; eliminar; limalj'e; sublímar; sublimitá; preliminari
+delimitar,verb,de- lim -it -ar,de- (prefix) lim (base) -it (suffix) -ar (suffix),lim,límitar,prefix removed,13,lime; límar; límit; límite; sublím; límitar; liminar; eliminar; limalj'e; sublímar; sublimitá; preliminari
 delimitation,noun,de- limit -at -i -on,de- (prefix) limit (base) -at (suffix) -i (suffix) -on (suffix),limit,delimitar,derived from,6,limitati; limitativ; limitation; ínlimitati; delimitativ; ínlimitabil
 delimitativ,adj,de- limit -at -iv,de- (prefix) limit (base) -at (suffix) -iv (suffix),limit,delimitar,suffix removed,6,limitati; limitativ; limitation; ínlimitati; ínlimitabil; delimitation
 deline'ar,verb,de- line' -ar,de- (prefix) line' (base) -ar (suffix),line,line'ar,prefix removed,10,line'a; line'ar; line'ale; line'ari; alline'ar; line'ament; line'atura; subline'ar; interline'ar; rectiline'ari
@@ -6251,7 +6251,7 @@ elevo,noun,elev -o,elev (base) -o (suffix),elev,elevar,derived from,4,eleva; ele
 elfa,noun,elf -a,elf (base) -a (suffix),elf,elfe,suffix removed,1,elfe
 elfe,noun,elf -e,elf (base) -e (suffix),elf,elfa,suffix removed,1,elfa
 elider,verb,e- lid -er,e- (prefix) lid (base) -er (suffix),lid,lider,prefix removed,2,lider; collider
-eliminar,verb,e- lim -in -ar,e- (prefix) lim (base) -in (suffix) -ar (suffix),lim,liminar,prefix removed,13,lime; límar; límit; límite; sublími; límitar; liminar; limalj'e; sublímar; delimitar; sublimitá; preliminari
+eliminar,verb,e- lim -in -ar,e- (prefix) lim (base) -in (suffix) -ar (suffix),lim,liminar,prefix removed,13,lime; límar; límit; límite; sublím; límitar; liminar; limalj'e; sublímar; delimitar; sublimitá; preliminari
 elimination,noun,elimin -at -i -on,elimin (base) -at (suffix) -i (suffix) -on (suffix),elimin,eliminar,derived from,1,eliminatori
 eliminatori,adj,elimin -at -or -i,elimin (base) -at (suffix) -or (suffix) -i (suffix),elimin,eliminar,derived from,1,elimination
 eliptic,adj,elipt -ic,elipt (base) -ic (suffix),elipt,,,0,
@@ -9522,7 +9522,7 @@ inlacear,verb,in- lace -ar,in- (prefix) lace (base) -ar (suffix),lace,lacear,pre
 inlandan,adj,in- land -an,in- (prefix) land (base) -an (suffix),land,,,2,lande; lande-carte
 ínlegal,adj,ín- leg -al,ín- (prefix) leg (base) -al (suffix),leg,legal,prefix removed,43,leg; lege; alleg; legal; legar; legate; legato; legion; legist; allegar; collega; collego
 ínlegalitá,noun,ín- leg -al -itá,ín- (prefix) leg (base) -al (suffix) -itá (suffix),leg,ínlegal,suffix removed,43,leg; lege; alleg; legal; legar; legate; legato; legion; legist; allegar; collega; collego
-ínlegitimi,adj,ín- leg -i- tim -i,ín- (prefix) leg (base) -i- (linking) tim (base) -i (suffix),leg,legitimi,prefix removed,43,leg; lege; alleg; legal; legar; legate; legato; legion; legist; allegar; collega; collego
+ínlegitim,adj,ín- leg -i- tim,ín- (prefix) leg (base) -i- (linking) tim (base),leg,legitim,prefix removed,43,leg; lege; alleg; legal; legar; legate; legato; legion; legist; allegar; collega; collego
 ínleibil,adj,ín- le -i -bil,ín- (prefix) le (base) -i (suffix) -bil (suffix),le,leibil,prefix removed,17,le; le'er; leíde; letor; leibil; lenitá; letion; letura; relé'ar; letione; malle'ar; trale'er
 ínliceti,adj,ín- lic -et -i,ín- (prefix) lic (base) -et (suffix) -i (suffix),lic,,,7,lic; licer; colicia; delicie; delicati; illiciti; licentie
 ínlimitabil,adj,ín- limit -a -bil,ín- (prefix) limit (base) -a (suffix) -bil (suffix),limit,,,6,limitati; limitativ; limitation; ínlimitati; delimitativ; delimitation
@@ -9969,12 +9969,12 @@ interviewe,noun,interview -e,interview (base) -e (suffix),interview,interviewar,
 íntestati,adj,ín- test -at -i,ín- (prefix) test (base) -at (suffix) -i (suffix),test,,,29,detest; testar; atteste; contest; testage; testate; attestar; detestar; proteste; testante; testicul; contestar
 intestinal,adj,in- test -in -al,in- (prefix) test (base) -in (suffix) -al (suffix),test,intestine,suffix removed,29,detest; testar; atteste; contest; testage; testate; attestar; detestar; proteste; testante; testicul; contestar
 intestine,noun,in- test -in -e,in- (prefix) test (base) -in (suffix) -e (suffix),test,,,29,detest; testar; atteste; contest; testage; testate; attestar; detestar; proteste; testante; testicul; contestar
-intimi,adj,intim -i,intim (base) -i (suffix),intim,,,0,
+intim,adj,intim,intim (base),intim,,,0,
 intimidar,verb,in- tim -id -ar,in- (prefix) tim (base) -id (suffix) -ar (suffix),tim²,,,4,timer; timon; timore; timentar
-intimidati,adj,in- tim -id -at -i,in- (prefix) tim (base) -id (suffix) -at (suffix) -i (suffix),tim,intimidar,derived from,17,time; intimo; timidi; timone; legitimi; maritimi; timidar; intimitá; timiditá; timorosi; legítimar; timidisar
-intimidation,noun,in- tim -id -at -i -on,in- (prefix) tim (base) -id (suffix) -at (suffix) -i (suffix) -on (suffix),tim,intimidar,derived from,17,time; intimo; timidi; timone; legitimi; maritimi; timidar; intimitá; timiditá; timorosi; legítimar; timidisar
-intimitá,noun,in- tim -itá,in- (prefix) tim (base) -itá (suffix),tim,intimi,suffix removed,17,time; intimo; timidi; timone; legitimi; maritimi; timidar; timiditá; timorosi; legítimar; timidisar; ínlegitimi
-intimo,noun,in- tim -o,in- (prefix) tim (base) -o (suffix),tim,intimi,suffix removed,17,time; timidi; timone; legitimi; maritimi; timidar; intimitá; timiditá; timorosi; legítimar; timidisar; ínlegitimi
+intimidati,adj,in- tim -id -at -i,in- (prefix) tim (base) -id (suffix) -at (suffix) -i (suffix),tim,intimidar,derived from,17,time; intimo; timidi; timone; legitim; maritim; timidar; intimitá; timiditá; timorosi; legítimar; timidisar
+intimidation,noun,in- tim -id -at -i -on,in- (prefix) tim (base) -id (suffix) -at (suffix) -i (suffix) -on (suffix),tim,intimidar,derived from,17,time; intimo; timidi; timone; legitim; maritim; timidar; intimitá; timiditá; timorosi; legítimar; timidisar
+intimitá,noun,in- tim -itá,in- (prefix) tim (base) -itá (suffix),tim,intim,suffix removed,17,time; intimo; timidi; timone; legitim; maritim; timidar; timiditá; timorosi; legítimar; timidisar; ínlegitim
+intimo,noun,in- tim -o,in- (prefix) tim (base) -o (suffix),tim,intim,suffix removed,17,time; timidi; timone; legitim; maritim; timidar; intimitá; timiditá; timorosi; legítimar; timidisar; ínlegitim
 intitular,verb,in- tit -ul -ar,in- (prefix) tit (base) -ul (suffix) -ar (suffix),tit,títular,prefix removed,9,titul; entitá; titano; titanic; títular; titulation; hussititism; titul-folie; titul-image
 íntolerabil,adj,ín- tol -er -a -bil,ín- (prefix) tol (base) -er (suffix) -a (suffix) -bil (suffix),tol,tolerabil,prefix removed,5,tole; toler; tolette; Anatolia; anatolian
 íntolerant,adj,ín- toler -ant,ín- (prefix) toler (base) -ant (suffix),toler,tolerant,prefix removed,6,tolerar; tolerant; tolerabil; tolerantie; toleration; íntolerantie
@@ -10600,11 +10600,11 @@ legislativ,adj,legislat -iv,legislat (base) -iv (suffix),legislat,legislater,der
 legislatoro,noun,legislat -or -o,legislat (base) -or (suffix) -o (suffix),legislat,legislater,derived from,3,legislativ; legislation; legislatura
 legislatura,noun,legislat -ura,legislat (base) -ura (suffix),legislat,legislater,derived from,3,legislativ; legislation; legislatoro
 legist,noun,leg -ist,leg (base) -ist (suffix),leg,leg,suffix removed,43,leg; lege; alleg; legal; legar; legate; legato; legion; allegar; collega; collego; delegar
-legitimi,adj,leg -i- tim -i,leg (base) -i- (linking) tim (base) -i (suffix),leg,,,43,leg; lege; alleg; legal; legar; legate; legato; legion; legist; allegar; collega; collego
-legítimar,verb,leg -í- tim -ar,leg (base) -í- (linking) tim (base) -ar (suffix),leg,legitimi,suffix removed,43,leg; lege; alleg; legal; legar; legate; legato; legion; legist; allegar; collega; collego
+legitim,adj,leg -i- tim,leg (base) -i- (linking) tim (base),leg,,,43,leg; lege; alleg; legal; legar; legate; legato; legion; legist; allegar; collega; collego
+legítimar,verb,leg -í- tim -ar,leg (base) -í- (linking) tim (base) -ar (suffix),leg,legitim,suffix removed,43,leg; lege; alleg; legal; legar; legate; legato; legion; legist; allegar; collega; collego
 legitimation-paperes,noun,leg -i- tim -at -i -on + paperes,leg (base) -i- (linking) tim (base) -at (suffix) -i (suffix) -on (suffix) paperes (base),paperes,,,0,
-legitimisar,verb,leg -i- tim -is -ar,leg (base) -i- (linking) tim (base) -is (suffix) -ar (suffix),leg,legitimi,suffix removed,43,leg; lege; alleg; legal; legar; legate; legato; legion; legist; allegar; collega; collego
-legitimitá,noun,leg -i- tim -itá,leg (base) -i- (linking) tim (base) -itá (suffix),leg,legitimi,suffix removed,43,leg; lege; alleg; legal; legar; legate; legato; legion; legist; allegar; collega; collego
+legitimisar,verb,leg -i- tim -is -ar,leg (base) -i- (linking) tim (base) -is (suffix) -ar (suffix),leg,legitim,suffix removed,43,leg; lege; alleg; legal; legar; legate; legato; legion; legist; allegar; collega; collego
+legitimitá,noun,leg -i- tim -itá,leg (base) -i- (linking) tim (base) -itá (suffix),leg,legitim,suffix removed,43,leg; lege; alleg; legal; legar; legate; legato; legion; legist; allegar; collega; collego
 legum,noun,legum,legum (base),legum,,,3,legumero; legúmine; leguminosi
 legumero,noun,legum -er -o,legum (base) -er (suffix) -o (suffix),legum,legum,suffix removed,3,legum; legúmine; leguminosi
 legumes,noun,legumes,legumes (base),legumes,,,0,
@@ -10758,18 +10758,18 @@ ligurian,adj,ligur -ia -n,ligur (base) -ia (suffix) -n (suffix),ligur,,,1,Liguri
 ligustre,noun,ligustr -e,ligustr (base) -e (suffix),ligustr,,,0,
 lil,noun,lil,lil (base),lil,,,0,
 lilie,noun,lil -ie,lil (base) -ie (suffix),lil²,,,0,
-lime,noun,lim -e,lim (base) -e (suffix),lim,,,13,límar; límit; límite; sublími; límitar; liminar; eliminar; limalj'e; sublímar; delimitar; sublimitá; preliminari
+lime,noun,lim -e,lim (base) -e (suffix),lim,,,13,límar; límit; límite; sublím; límitar; liminar; eliminar; limalj'e; sublímar; delimitar; sublimitá; preliminari
 limace,noun,limac -e,limac (base) -e (suffix),limac,,,0,
-limalj'e,noun,lim -alj' -e,lim (base) -alj' (suffix) -e (suffix),lim,lime,suffix removed,13,lime; límar; límit; límite; sublími; límitar; liminar; eliminar; sublímar; delimitar; sublimitá; preliminari
-límar,verb,lím -ar,lím (base) -ar (suffix),lim,lime,suffix removed,13,lime; límit; límite; sublími; límitar; liminar; eliminar; limalj'e; sublímar; delimitar; sublimitá; preliminari
+limalj'e,noun,lim -alj' -e,lim (base) -alj' (suffix) -e (suffix),lim,lime,suffix removed,13,lime; límar; límit; límite; sublím; límitar; liminar; eliminar; sublímar; delimitar; sublimitá; preliminari
+límar,verb,lím -ar,lím (base) -ar (suffix),lim,lime,suffix removed,13,lime; límit; límite; sublím; límitar; liminar; eliminar; limalj'e; sublímar; delimitar; sublimitá; preliminari
 limfatic,adj,limfat -ic,limfat (base) -ic (suffix),limfat,,,0,
-liminar,verb,lim -in -ar,lim (base) -in (suffix) -ar (suffix),lim,lime,suffix removed,13,lime; límar; límit; límite; sublími; límitar; eliminar; limalj'e; sublímar; delimitar; sublimitá; preliminari
-límit,base,lím -it,lím (base) -it (suffix),lim,lime,suffix removed,13,lime; límar; límite; sublími; límitar; liminar; eliminar; limalj'e; sublímar; delimitar; sublimitá; preliminari
-límitar,verb,lím -it -ar,lím (base) -it (suffix) -ar (suffix),lim,límit,suffix removed,13,lime; límar; límit; límite; sublími; liminar; eliminar; limalj'e; sublímar; delimitar; sublimitá; preliminari
+liminar,verb,lim -in -ar,lim (base) -in (suffix) -ar (suffix),lim,lime,suffix removed,13,lime; límar; límit; límite; sublím; límitar; eliminar; limalj'e; sublímar; delimitar; sublimitá; preliminari
+límit,base,lím -it,lím (base) -it (suffix),lim,lime,suffix removed,13,lime; límar; límite; sublím; límitar; liminar; eliminar; limalj'e; sublímar; delimitar; sublimitá; preliminari
+límitar,verb,lím -it -ar,lím (base) -it (suffix) -ar (suffix),lim,límit,suffix removed,13,lime; límar; límit; límite; sublím; liminar; eliminar; limalj'e; sublímar; delimitar; sublimitá; preliminari
 limitati,adj,limit -at -i,limit (base) -at (suffix) -i (suffix),limit,límitar,derived from,6,limitativ; limitation; ínlimitati; delimitativ; ínlimitabil; delimitation
 limitation,noun,limit -at -i -on,limit (base) -at (suffix) -i (suffix) -on (suffix),limit,límitar,derived from,6,limitati; limitativ; ínlimitati; delimitativ; ínlimitabil; delimitation
 limitativ,adj,limit -at -iv,limit (base) -at (suffix) -iv (suffix),limit,límitar,derived from,6,limitati; limitation; ínlimitati; delimitativ; ínlimitabil; delimitation
-límite,noun,lím -it -e,lím (base) -it (suffix) -e (suffix),lim,límitar,derived from,13,lime; límar; límit; sublími; límitar; liminar; eliminar; limalj'e; sublímar; delimitar; sublimitá; preliminari
+límite,noun,lím -it -e,lím (base) -it (suffix) -e (suffix),lim,límitar,derived from,13,lime; límar; límit; sublím; límitar; liminar; eliminar; limalj'e; sublímar; delimitar; sublimitá; preliminari
 limon,noun,lim -on,lim (base) -on (suffix),lim²,,,0,
 limonade,noun,limon -ad -e,limon (base) -ad (suffix) -e (suffix),limon,limon,suffix removed,0,
 limpidi,adj,limp -id -i,limp (base) -id (suffix) -i (suffix),limp,,,0,
@@ -10892,8 +10892,8 @@ lomcovati,adj,lomcov -at -i,lomcov (base) -at (suffix) -i (suffix),lomcov,,,0,
 longui,adj,long -i,long (base) -i (suffix),long,,,12,along; oblongui; longar; elongar; longitá; longore; allongar; prolongar; elongation; long-vivent; prolongation; long-viventie
 long-vivent,adj,long + viv -ent,long (base) viv (base) -ent (suffix),long,,,12,longui; along; oblongui; longar; elongar; longitá; longore; allongar; prolongar; elongation; prolongation; long-viventie
 long-viventie,noun,long + viv -ent -ie,long (base) viv (base) -ent (suffix) -ie (suffix),long,,,12,longui; along; oblongui; longar; elongar; longitá; longore; allongar; prolongar; elongation; long-vivent; prolongation
-longanimi,adj,longanim -i,longanim (base) -i (suffix),longanim,,,1,longanimitá
-longanimitá,noun,longanim -itá,longanim (base) -itá (suffix),longanim,longanimi,suffix removed,1,longanimi
+longanim,adj,longanim,longanim (base),longanim,,,1,longanimitá
+longanimitá,noun,longanim -itá,longanim (base) -itá (suffix),longanim,longanim,suffix removed,1,longanim
 longar,verb,long -ar,long (base) -ar (suffix),long,longui,suffix removed,12,longui; along; oblongui; elongar; longitá; longore; allongar; prolongar; elongation; long-vivent; prolongation; long-viventie
 longitá,noun,long -itá,long (base) -itá (suffix),long,longui,suffix removed,12,longui; along; oblongui; longar; elongar; longore; allongar; prolongar; elongation; long-vivent; prolongation; long-viventie
 longitudinal,adj,longitudin -al,longitudin (base) -al (suffix),longitudin,longitúdine,suffix removed,0,
@@ -11073,8 +11073,8 @@ magistrale,noun,magistr -al -e,magistr (base) -al (suffix) -e (suffix),magistr,m
 magistrato,noun,magistr -at -o,magistr (base) -at (suffix) -o (suffix),magistr,magistro,suffix removed,4,magistro; magistral; magistrale; magistratura
 magistratura,noun,magistr -at -ura,magistr (base) -at (suffix) -ura (suffix),magistr,magistrato,suffix removed,4,magistro; magistral; magistrale; magistrato
 magistro,noun,magistr -o,magistr (base) -o (suffix),magistr,,,4,magistral; magistrale; magistrato; magistratura
-magnanimi,adj,magnanim -i,magnanim (base) -i (suffix),magnanim,,,1,magnanimitá
-magnanimitá,noun,magnanim -itá,magnanim (base) -itá (suffix),magnanim,magnanimi,suffix removed,1,magnanimi
+magnanim,adj,magnanim,magnanim (base),magnanim,,,1,magnanimitá
+magnanimitá,noun,magnanim -itá,magnanim (base) -itá (suffix),magnanim,magnanim,suffix removed,1,magnanim
 magnato,noun,magn -at -o,magn (base) -at (suffix) -o (suffix),magn,,,2,magnete; magnific
 magnesie,noun,magnes -ie,magnes (base) -ie (suffix),magnes,,,0,
 magnesium,noun,magnesium,magnesium (base),magnesium,,,0,
@@ -11302,7 +11302,7 @@ marcir,verb,marc -ir,marc (base) -ir (suffix),marc,marc,suffix removed,15,marc; 
 marciti,adj,marc -it -i,marc (base) -it (suffix) -i (suffix),marc,marcir,derived from,15,marc; marcia; marcar; marcir; marcati; marcidi; demarcar; remarcia; remarcar; postmarca; postmarcia; remarcabil
 marcotte,noun,marcott -e,marcott (base) -e (suffix),marcott,,,0,
 mardíe,noun,mard -íe,mard (base) -íe (suffix),mard,,,0,
-mare,noun,mar -e,mar (base) -e (suffix),mar,,,16,maria; marin; marinar; maritimi; marinade; marinage; marinero; submarin; mare-scum; submarine; mare-undes; maria-balne
+mare,noun,mar -e,mar (base) -e (suffix),mar,,,16,maria; marin; marinar; maritim; marinade; marinage; marinero; submarin; mare-scum; submarine; mare-undes; maria-balne
 mare-anguillo,noun,mar -e + anguill -o,mar (base) -e (suffix) anguill (base) -o (suffix),anguill,,,1,anguill
 mare-creste,noun,mar -e + crest -e,mar (base) -e (suffix) crest (base) -e (suffix),crest,,,1,creste
 mare-scum,noun,mar -e + scum,mar (base) -e (suffix) scum (base),scum,,,4,scum; scumar; scumant; scumosi
@@ -11317,15 +11317,15 @@ márgine,noun,márg -in -e,márg (base) -in (suffix) -e (suffix),marg,,,0,
 margraviatu,noun,margravi -a -t -u,margravi (base) -a (suffix) -t (suffix) -u (suffix),margravi,margravio,suffix removed,2,margravie; margravio
 margravie,noun,margravi -e,margravi (base) -e (suffix),margravi,margravio,suffix removed,2,margravio; margraviatu
 margravio,noun,margravi -o,margravi (base) -o (suffix),margravi,margravie,suffix removed,2,margravie; margraviatu
-maria,noun,mar -ia,mar (base) -ia (suffix),mar,mare,suffix removed,16,mare; marin; marinar; maritimi; marinade; marinage; marinero; submarin; mare-scum; submarine; mare-undes; maria-balne
+maria,noun,mar -ia,mar (base) -ia (suffix),mar,mare,suffix removed,16,mare; marin; marinar; maritim; marinade; marinage; marinero; submarin; mare-scum; submarine; mare-undes; maria-balne
 maria-balne,noun,mar -ia + baln -e,mar (base) -ia (suffix) baln (base) -e (suffix),baln,,,6,balne; balnería; balnuore; balne-cuve; balne-forne; balne-chambre
-marin,noun,mar -in,mar (base) -in (suffix),mar,mare,suffix removed,16,mare; maria; marinar; maritimi; marinade; marinage; marinero; submarin; mare-scum; submarine; mare-undes; maria-balne
-marinade,noun,mar -in -ad -e,mar (base) -in (suffix) -ad (suffix) -e (suffix),mar,marinar,derived from,16,mare; maria; marin; marinar; maritimi; marinage; marinero; submarin; mare-scum; submarine; mare-undes; maria-balne
-marinage,noun,mar -in -age,mar (base) -in (suffix) -age (suffix),mar,marinar,derived from,16,mare; maria; marin; marinar; maritimi; marinade; marinero; submarin; mare-scum; submarine; mare-undes; maria-balne
-marinar,verb,mar -in -ar,mar (base) -in (suffix) -ar (suffix),mar,marin,suffix removed,16,mare; maria; marin; maritimi; marinade; marinage; marinero; submarin; mare-scum; submarine; mare-undes; maria-balne
-marinero,noun,mar -in -er -o,mar (base) -in (suffix) -er (suffix) -o (suffix),mar,marin,suffix removed,16,mare; maria; marin; marinar; maritimi; marinade; marinage; submarin; mare-scum; submarine; mare-undes; maria-balne
-marionette,noun,mar -i -on -ett -e,mar (base) -i (suffix) -on (suffix) -ett (suffix) -e (suffix),mar,maria,suffix removed,16,mare; maria; marin; marinar; maritimi; marinade; marinage; marinero; submarin; mare-scum; submarine; mare-undes
-maritimi,adj,mar -i- tim -i,mar (base) -i- (linking) tim (base) -i (suffix),mar,,,16,mare; maria; marin; marinar; marinade; marinage; marinero; submarin; mare-scum; submarine; mare-undes; maria-balne
+marin,noun,mar -in,mar (base) -in (suffix),mar,mare,suffix removed,16,mare; maria; marinar; maritim; marinade; marinage; marinero; submarin; mare-scum; submarine; mare-undes; maria-balne
+marinade,noun,mar -in -ad -e,mar (base) -in (suffix) -ad (suffix) -e (suffix),mar,marinar,derived from,16,mare; maria; marin; marinar; maritim; marinage; marinero; submarin; mare-scum; submarine; mare-undes; maria-balne
+marinage,noun,mar -in -age,mar (base) -in (suffix) -age (suffix),mar,marinar,derived from,16,mare; maria; marin; marinar; maritim; marinade; marinero; submarin; mare-scum; submarine; mare-undes; maria-balne
+marinar,verb,mar -in -ar,mar (base) -in (suffix) -ar (suffix),mar,marin,suffix removed,16,mare; maria; marin; maritim; marinade; marinage; marinero; submarin; mare-scum; submarine; mare-undes; maria-balne
+marinero,noun,mar -in -er -o,mar (base) -in (suffix) -er (suffix) -o (suffix),mar,marin,suffix removed,16,mare; maria; marin; marinar; maritim; marinade; marinage; submarin; mare-scum; submarine; mare-undes; maria-balne
+marionette,noun,mar -i -on -ett -e,mar (base) -i (suffix) -on (suffix) -ett (suffix) -e (suffix),mar,maria,suffix removed,16,mare; maria; marin; marinar; maritim; marinade; marinage; marinero; submarin; mare-scum; submarine; mare-undes
+maritim,adj,mar -i- tim,mar (base) -i- (linking) tim (base),mar,,,16,mare; maria; marin; marinar; marinade; marinage; marinero; submarin; mare-scum; submarine; mare-undes; maria-balne
 marke,noun,mark -e,mark (base) -e (suffix),mark,,,0,
 marmalade,noun,marm -al -ad -e,marm (base) -al (suffix) -ad (suffix) -e (suffix),marm,,,3,marmite; marmore; marmorin
 marmelade,noun,marmel -ad -e,marmel (base) -ad (suffix) -e (suffix),marmel,,,0,
@@ -13634,7 +13634,7 @@ pentagone,noun,pentag -on -e,pentag (base) -on (suffix) -e (suffix),pentag,,,0,
 pentagramme,noun,pentagramm -e,pentagramm (base) -e (suffix),pentagramm,,,0,
 pentecostal,adj,pentecost -al,pentecost (base) -al (suffix),pentecost,Pentecoste,suffix removed,1,Pentecoste
 Pentecoste,proper,Pentecost -e,Pentecost (base) -e (suffix),pentecost,,,1,pentecostal
-penultimi,adj,pen- ultim -i,pen- (prefix) ultim (base) -i (suffix),ultim,ultimi,prefix removed,3,ultimi; ultimmen; anteultimi
+penultim,adj,pen- ultim,pen- (prefix) ultim (base),ultim,ultim,prefix removed,3,ultim; ultimmen; anteultim
 pe'onie,noun,pe'on -ie,pe'on (base) -ie (suffix),peon,,,0,
 pepite,noun,pep -it -e,pep (base) -it (suffix) -e (suffix),pep,,,0,
 pepsine,noun,peps -in -e,peps (base) -in (suffix) -e (suffix),peps,,,0,
@@ -14588,8 +14588,8 @@ prejudicar,verb,prejud -ic -ar,prejud (base) -ic (suffix) -ar (suffix),prejud,,,
 prejudiciar,verb,pre- judici -ar,pre- (prefix) judici (base) -ar (suffix),judici,prejudicie,suffix removed,4,judiciar; judiciari; judiciosi; judiciario
 prejudicie,noun,prejud -ic -ie,prejud (base) -ic (suffix) -ie (suffix),prejud,prejudiciar,derived from,2,prejudicar; prejudicament
 prelato,noun,pre- lat -o,pre- (prefix) lat (base) -o (suffix),lat,,,18,lat; dilat; latine; latent; látere; oblate; dilatar; adlátere; delation; delatoro; latinism; latinist
-preliminari,adj,pre- lim -in -ari,pre- (prefix) lim (base) -in (suffix) -ari (suffix),lim,,,13,lime; límar; límit; límite; sublími; límitar; liminar; eliminar; limalj'e; sublímar; delimitar; sublimitá
-preliminarie,noun,pre- lim -in -ari -e,pre- (prefix) lim (base) -in (suffix) -ari (suffix) -e (suffix),lim,,,13,lime; límar; límit; límite; sublími; límitar; liminar; eliminar; limalj'e; sublímar; delimitar; sublimitá
+preliminari,adj,pre- lim -in -ari,pre- (prefix) lim (base) -in (suffix) -ari (suffix),lim,,,13,lime; límar; límit; límite; sublím; límitar; liminar; eliminar; limalj'e; sublímar; delimitar; sublimitá
+preliminarie,noun,pre- lim -in -ari -e,pre- (prefix) lim (base) -in (suffix) -ari (suffix) -e (suffix),lim,,,13,lime; límar; límit; límite; sublím; límitar; liminar; eliminar; limalj'e; sublímar; delimitar; sublimitá
 prelude,noun,pre- lud -e,pre- (prefix) lud (base) -e (suffix),lud,preluder,derived from,13,lude; luder; eluder; ludaci; alluder; illuder; ludette; dama-lude; interlude; preluder; lude-corte; lude-terrene
 preluder,verb,pre- lud -er,pre- (prefix) lud (base) -er (suffix),lud,prelude,suffix removed,13,lude; luder; eluder; ludaci; prelude; alluder; illuder; ludette; dama-lude; interlude; lude-corte; lude-terrene
 prematuri,adj,pre- matur -i,pre- (prefix) matur (base) -i (suffix),matur,maturi,prefix removed,4,maturi; maturar; maturitá; ínmaturi
@@ -14713,19 +14713,19 @@ prevosto,noun,pre- vost -o,pre- (prefix) vost (base) -o (suffix),vost,,,1,vost
 pri,preposition,pri,pri (base),pri,,,12,priar; prior; priori; prioritá; propriar; proprietá; appropriar; expropriar; appropriate; appropriation; expropriation; mis'apropriar
 priar,verb,pri -ar,pri (base) -ar (suffix),pri,,,12,pri; prior; priori; prioritá; propriar; proprietá; appropriar; expropriar; appropriate; appropriation; expropriation; mis'apropriar
 price,noun,pr -ic -e,pr (base) -ic (suffix) -e (suffix),pr,pri,suffix removed,5,pre-; profile; prolog; profilar; pre-judicar
-primi,adj,prim -i,prim (base) -i (suffix),prim,,,9,prime; primal; primul; primari; primate; primicie; primitiv; proprimen; prim-ministre
+prim,adj,prim,prim (base),prim,,,9,prime; primal; primul; primari; primate; primicie; primitiv; proprimen; prim-ministre
 prim-ministre,noun,prim + ministr -e,prim (base) ministr (base) -e (suffix),ministr,,,9,ministro; ministrar; administrar; ministrante; ministration; administrativ; administration; maladministrar; administratoro
-primal,adj,prim -al,prim (base) -al (suffix),prim,primi,suffix removed,9,primi; prime; primul; primari; primate; primicie; primitiv; proprimen; prim-ministre
-primari,adj,prim -ari,prim (base) -ari (suffix),prim,primi,suffix removed,9,primi; prime; primal; primul; primate; primicie; primitiv; proprimen; prim-ministre
-primate,noun,prim -at -e,prim (base) -at (suffix) -e (suffix),prim,primi,suffix removed,9,primi; prime; primal; primul; primari; primicie; primitiv; proprimen; prim-ministre
-prime,noun,prim -e,prim (base) -e (suffix),prim,primi,suffix removed,9,primi; primal; primul; primari; primate; primicie; primitiv; proprimen; prim-ministre
+primal,adj,prim -al,prim (base) -al (suffix),prim,prim,suffix removed,9,prim; prime; primul; primari; primate; primicie; primitiv; proprimen; prim-ministre
+primari,adj,prim -ari,prim (base) -ari (suffix),prim,prim,suffix removed,9,prim; prime; primal; primul; primate; primicie; primitiv; proprimen; prim-ministre
+primate,noun,prim -at -e,prim (base) -at (suffix) -e (suffix),prim,prim,suffix removed,9,prim; prime; primal; primul; primari; primicie; primitiv; proprimen; prim-ministre
+prime,noun,prim -e,prim (base) -e (suffix),prim,prim,suffix removed,9,prim; primal; primul; primari; primate; primicie; primitiv; proprimen; prim-ministre
 primeval,adj,primev -al,primev (base) -al (suffix),primev,,,0,
-primicie,noun,prim -ic -ie,prim (base) -ic (suffix) -ie (suffix),prim,primi,suffix removed,9,primi; prime; primal; primul; primari; primate; primitiv; proprimen; prim-ministre
-primitiv,adj,prim -it -iv,prim (base) -it (suffix) -iv (suffix),prim,primi,suffix removed,9,primi; prime; primal; primul; primari; primate; primicie; proprimen; prim-ministre
+primicie,noun,prim -ic -ie,prim (base) -ic (suffix) -ie (suffix),prim,prim,suffix removed,9,prim; prime; primal; primul; primari; primate; primitiv; proprimen; prim-ministre
+primitiv,adj,prim -it -iv,prim (base) -it (suffix) -iv (suffix),prim,prim,suffix removed,9,prim; prime; primal; primul; primari; primate; primicie; proprimen; prim-ministre
 primogeniti,adj,primogen -it -i,primogen (base) -it (suffix) -i (suffix),primogen,,,0,
 primogenitura,noun,primogenit -ura,primogenit (base) -ura (suffix),primogenit,primogeniti,suffix removed,0,
 primordial,adj,primord -i -al,primord (base) -i (suffix) -al (suffix),primord,,,0,
-primul,adj,prim -ul,prim (base) -ul (suffix),prim,primi,suffix removed,9,primi; prime; primal; primari; primate; primicie; primitiv; proprimen; prim-ministre
+primul,adj,prim -ul,prim (base) -ul (suffix),prim,prim,suffix removed,9,prim; prime; primal; primari; primate; primicie; primitiv; proprimen; prim-ministre
 prinçe-consorte,noun,prinç -e + con- sort -e,prinç (base) -e (suffix) con- (prefix) sort (base) -e (suffix),princ,,,3,prinço; princesc; princessa
 princeal,adj,prince -al,prince (base) -al (suffix),prince,,,0,
 princesc,adj,princ -esc,princ (base) -esc (suffix),princ,prinço,suffix removed,3,prinço; princessa; prinçe-consorte
@@ -14942,7 +14942,7 @@ propri,adj,propri,propri (base),propri,,,0,
 propriar,verb,pro- pri -ar,pro- (prefix) pri (base) -ar (suffix),pri,proprimen,suffix removed,12,pri; priar; prior; priori; prioritá; proprietá; appropriar; expropriar; appropriate; appropriation; expropriation; mis'apropriar
 proprietá,noun,pro- pri -etá,pro- (prefix) pri (base) -etá (suffix),pri,propriar,suffix removed,12,pri; priar; prior; priori; prioritá; propriar; appropriar; expropriar; appropriate; appropriation; expropriation; mis'apropriar
 proprietario,noun,propriet -ari -o,propriet (base) -ari (suffix) -o (suffix),propriet,proprietá,suffix removed,0,
-proprimen,adv,pro- prim -e -n,pro- (prefix) prim (base) -e (suffix) -n (suffix),prim,,,9,primi; prime; primal; primul; primari; primate; primicie; primitiv; prim-ministre
+proprimen,adv,pro- prim -e -n,pro- (prefix) prim (base) -e (suffix) -n (suffix),prim,,,9,prim; prime; primal; primul; primari; primate; primicie; primitiv; prim-ministre
 propuls,base,pro- puls,pro- (prefix) puls (base),puls,pulse,prefix removed,20,pulse; pulsar; pulser; impulse; repulse; expulser; impulser; impulsiv; repulsiv; repulser; expulsion; repulsori
 propulser,verb,pro- puls -er,pro- (prefix) puls (base) -er (suffix),puls,propuls,suffix removed,20,pulse; pulsar; pulser; impulse; propuls; repulse; expulser; impulser; impulsiv; repulsiv; repulser; expulsion
 propulseti,adj,pro- puls -et -i,pro- (prefix) puls (base) -et (suffix) -i (suffix),puls,propuls,suffix removed,20,pulse; pulsar; pulser; impulse; propuls; repulse; expulser; impulser; impulsiv; repulsiv; repulser; expulsion
@@ -15034,10 +15034,10 @@ provocar,verb,pro- voc -ar,pro- (prefix) voc (base) -ar (suffix),voc,provoc,suff
 provocation,noun,pro- voc -at -i -on,pro- (prefix) voc (base) -at (suffix) -i (suffix) -on (suffix),voc,provocar,derived from,35,voc; voce; invoc; vocia; vocal; vocar; evocar; provoc; univoqui; vocale; vocosi; advocar
 provocatoro,noun,pro- voc -at -or -o,pro- (prefix) voc (base) -at (suffix) -or (suffix) -o (suffix),voc,provocar,derived from,35,voc; voce; invoc; vocia; vocal; vocar; evocar; provoc; univoqui; vocale; vocosi; advocar
 proxeneto,noun,pro- xen -et -o,pro- (prefix) xen (base) -et (suffix) -o (suffix),xen,,,3,xeno; xenone; xeno-
-proximi,adj,proxim -i,proxim (base) -i (suffix),proxim,,,7,proximo; proximar; proximitá; approximar; approximativ; approximation; aproximativmen
-proximar,verb,proxim -ar,proxim (base) -ar (suffix),proxim,proximi,suffix removed,7,proximi; proximo; proximitá; approximar; approximativ; approximation; aproximativmen
-proximitá,noun,proxim -itá,proxim (base) -itá (suffix),proxim,proximi,suffix removed,7,proximi; proximo; proximar; approximar; approximativ; approximation; aproximativmen
-proximo,noun,proxim -o,proxim (base) -o (suffix),proxim,proximi,suffix removed,7,proximi; proximar; proximitá; approximar; approximativ; approximation; aproximativmen
+proxim,adj,proxim,proxim (base),proxim,,,7,proximo; proximar; proximitá; approximar; approximativ; approximation; aproximativmen
+proximar,verb,proxim -ar,proxim (base) -ar (suffix),proxim,proxim,suffix removed,7,proxim; proximo; proximitá; approximar; approximativ; approximation; aproximativmen
+proximitá,noun,proxim -itá,proxim (base) -itá (suffix),proxim,proxim,suffix removed,7,proxim; proximo; proximar; approximar; approximativ; approximation; aproximativmen
+proximo,noun,proxim -o,proxim (base) -o (suffix),proxim,proxim,suffix removed,7,proxim; proximar; proximitá; approximar; approximativ; approximation; aproximativmen
 prudi,adj,prud -i,prud (base) -i (suffix),prud,,,4,pruda; prudentar; prudentie; ínprudent
 pruda,noun,prud -a,prud (base) -a (suffix),prud,prudi,suffix removed,4,prudi; prudentar; prudentie; ínprudent
 prudent,adj,prud -ent,prud (base) -ent (suffix),prud²,,,0,
@@ -15201,8 +15201,8 @@ purpurin,adj,purpur -in,purpur (base) -in (suffix),purpur,púrpuri,suffix remove
 purulent,adj,pur -ul -ent,pur (base) -ul (suffix) -ent (suffix),pur²,,,3,puritá; puresse; puristic
 purulentie,noun,pur -ul -ent -ie,pur (base) -ul (suffix) -ent (suffix) -ie (suffix),pur,purulent,suffix removed,17,puri; puré; purar; ínpuri; appurar; depurar; purific; suppure; inpuritá; puritano; suppurar; depurativ
 puse,noun,pus -e,pus (base) -e (suffix),pus²,,,0,
-pusilanimi,adj,pusilanim -i,pusilanim (base) -i (suffix),pusilanim,,,1,pusilanimitá
-pusilanimitá,noun,pusilanim -itá,pusilanim (base) -itá (suffix),pusilanim,pusilanimi,suffix removed,1,pusilanimi
+pusilanim,adj,pusilanim,pusilanim (base),pusilanim,,,1,pusilanimitá
+pusilanimitá,noun,pusilanim -itá,pusilanim (base) -itá (suffix),pusilanim,pusilanim,suffix removed,1,pusilanim
 pusse,noun,puss -e,puss (base) -e (suffix),puss,pussar,derived from,6,pussar; pussade; repussar; cude-pussar; interpussar; pussa'-carrette
 pussa'-carrette,noun,puss -a' + carr -ett -e,puss (base) -a' (suffix) carr (base) -ett (suffix) -e (suffix),puss,pussar,derived from,6,pusse; pussar; pussade; repussar; cude-pussar; interpussar
 pussade,noun,puss -ad -e,puss (base) -ad (suffix) -e (suffix),puss,pussar,derived from,6,pusse; pussar; repussar; cude-pussar; interpussar; pussa'-carrette
@@ -18071,14 +18071,14 @@ sublev,base,sub- lev,sub- (prefix) lev (base),lev,lev,prefix removed,19,lev; lev
 sublevar,verb,sub- lev -ar,sub- (prefix) lev (base) -ar (suffix),lev,sublev,suffix removed,19,lev; levi; levar; levul; elevar; levere; levitá; sublev; levabil; levette; levulon; levuore
 sublevation,noun,sub- lev -at -i -on,sub- (prefix) lev (base) -at (suffix) -i (suffix) -on (suffix),lev,sublevar,derived from,19,lev; levi; levar; levul; elevar; levere; levitá; sublev; levabil; levette; levulon; levuore
 sublim,verb,sublim,sublim (base),sublim,,,0,
-sublími,adj,sub- lím -i,sub- (prefix) lím (base) -i (suffix),lim,lime,prefix removed,13,lime; límar; límit; límite; límitar; liminar; eliminar; limalj'e; sublímar; delimitar; sublimitá; preliminari
-sublímar,verb,sub- lím -ar,sub- (prefix) lím (base) -ar (suffix),lim,sublim,suffix removed,13,lime; límar; límit; límite; sublími; límitar; liminar; eliminar; limalj'e; delimitar; sublimitá; preliminari
-sublimitá,noun,sub- lim -itá,sub- (prefix) lim (base) -itá (suffix),lim,sublímar,derived from,13,lime; límar; límit; límite; sublími; límitar; liminar; eliminar; limalj'e; sublímar; delimitar; preliminari
+sublím,adj,sub- lím,sub- (prefix) lím (base),lim,lime,prefix removed,13,lime; límar; límit; límite; límitar; liminar; eliminar; limalj'e; sublímar; delimitar; sublimitá; preliminari
+sublímar,verb,sub- lím -ar,sub- (prefix) lím (base) -ar (suffix),lim,sublim,suffix removed,13,lime; límar; límit; límite; sublím; límitar; liminar; eliminar; limalj'e; delimitar; sublimitá; preliminari
+sublimitá,noun,sub- lim -itá,sub- (prefix) lim (base) -itá (suffix),lim,sublímar,derived from,13,lime; límar; límit; límite; sublím; límitar; liminar; eliminar; limalj'e; sublímar; delimitar; preliminari
 subline'ar,verb,sub- line' -ar,sub- (prefix) line' (base) -ar (suffix),line,line'ar,prefix removed,10,line'a; line'ar; line'ale; line'ari; alline'ar; deline'ar; line'ament; line'atura; interline'ar; rectiline'ari
 sublocatario,noun,sub- locat -ari -o,sub- (prefix) locat (base) -ari (suffix) -o (suffix),locat,locatario,prefix removed,1,locatario
 sublocation,noun,sub- loc -at -i -on,sub- (prefix) loc (base) -at (suffix) -i (suffix) -on (suffix),loc,,,17,loce; local; locar; locale; omniloqui; collocar; dislocar; localitá; mislocar; elocution; localisar; allocution
-submarin,adj,sub- mar -in,sub- (prefix) mar (base) -in (suffix),mar,marin,prefix removed,16,mare; maria; marin; marinar; maritimi; marinade; marinage; marinero; mare-scum; submarine; mare-undes; maria-balne
-submarine,noun,sub- mar -in -e,sub- (prefix) mar (base) -in (suffix) -e (suffix),mar,submarin,suffix removed,16,mare; maria; marin; marinar; maritimi; marinade; marinage; marinero; submarin; mare-scum; mare-undes; maria-balne
+submarin,adj,sub- mar -in,sub- (prefix) mar (base) -in (suffix),mar,marin,prefix removed,16,mare; maria; marin; marinar; maritim; marinade; marinage; marinero; mare-scum; submarine; mare-undes; maria-balne
+submarine,noun,sub- mar -in -e,sub- (prefix) mar (base) -in (suffix) -e (suffix),mar,submarin,suffix removed,16,mare; maria; marin; marinar; maritim; marinade; marinage; marinero; submarin; mare-scum; mare-undes; maria-balne
 submastro,noun,sub- mastr -o,sub- (prefix) mastr (base) -o (suffix),mastr,mastro,prefix removed,8,mastro; mastrie; mastratu; mastressa; mastrisar; mastre-ovre; stall-mastro; cárcere-mastro
 submerge,noun,submerg -e,submerg (base) -e (suffix),submerg,,,0,
 submerser,verb,sub- mers -er,sub- (prefix) mers (base) -er (suffix),mers,merser,prefix removed,9,mers; mersí; merser; emerser; emersion; inmerser; inmersion; inmersibil; submersion
@@ -18925,23 +18925,23 @@ tigra,noun,tigr -a,tigr (base) -a (suffix),tigr,tigro,suffix removed,1,tigro
 tigro,noun,tigr -o,tigr (base) -o (suffix),tigr,tigra,suffix removed,1,tigra
 til,preposition,til,til (base),til,,,2,etile; subtilitá
 tilie,noun,til -ie,til (base) -ie (suffix),til²,,,0,
-time,noun,tim -e,tim (base) -e (suffix),tim,,,17,intimo; timidi; timone; legitimi; maritimi; timidar; intimitá; timiditá; timorosi; legítimar; timidisar; ínlegitimi
+time,noun,tim -e,tim (base) -e (suffix),tim,,,17,intimo; timidi; timone; legitim; maritim; timidar; intimitá; timiditá; timorosi; legítimar; timidisar; ínlegitim
 timbale,noun,timb -al -e,timb (base) -al (suffix) -e (suffix),timb,,,0,
 timbalero,noun,timbal -er -o,timbal (base) -er (suffix) -o (suffix),timbal,timbale,suffix removed,0,
 timbre,noun,timbr -e,timbr (base) -e (suffix),timbr,,,0,
 timendi,adj,timend -i,timend (base) -i (suffix),timend,,,0,
 timentar,verb,tim -ent -ar,tim (base) -ent (suffix) -ar (suffix),tim²,,,4,timer; timon; timore; intimidar
 timer,verb,tim -er,tim (base) -er (suffix),tim²,,,4,timon; timore; timentar; intimidar
-timidar,verb,tim -id -ar,tim (base) -id (suffix) -ar (suffix),tim,timidi,suffix removed,17,time; intimo; timidi; timone; legitimi; maritimi; intimitá; timiditá; timorosi; legítimar; timidisar; ínlegitimi
-timidi,adj,tim -id -i,tim (base) -id (suffix) -i (suffix),tim,timidar,suffix removed,17,time; intimo; timone; legitimi; maritimi; timidar; intimitá; timiditá; timorosi; legítimar; timidisar; ínlegitimi
-timidisar,verb,tim -id -is -ar,tim (base) -id (suffix) -is (suffix) -ar (suffix),tim,timidi,suffix removed,17,time; intimo; timidi; timone; legitimi; maritimi; timidar; intimitá; timiditá; timorosi; legítimar; ínlegitimi
-timiditá,noun,tim -id -itá,tim (base) -id (suffix) -itá (suffix),tim,timidi,suffix removed,17,time; intimo; timidi; timone; legitimi; maritimi; timidar; intimitá; timorosi; legítimar; timidisar; ínlegitimi
+timidar,verb,tim -id -ar,tim (base) -id (suffix) -ar (suffix),tim,timidi,suffix removed,17,time; intimo; timidi; timone; legitim; maritim; intimitá; timiditá; timorosi; legítimar; timidisar; ínlegitim
+timidi,adj,tim -id -i,tim (base) -id (suffix) -i (suffix),tim,timidar,suffix removed,17,time; intimo; timone; legitim; maritim; timidar; intimitá; timiditá; timorosi; legítimar; timidisar; ínlegitim
+timidisar,verb,tim -id -is -ar,tim (base) -id (suffix) -is (suffix) -ar (suffix),tim,timidi,suffix removed,17,time; intimo; timidi; timone; legitim; maritim; timidar; intimitá; timiditá; timorosi; legítimar; ínlegitim
+timiditá,noun,tim -id -itá,tim (base) -id (suffix) -itá (suffix),tim,timidi,suffix removed,17,time; intimo; timidi; timone; legitim; maritim; timidar; intimitá; timorosi; legítimar; timidisar; ínlegitim
 timon,noun,tim -on,tim (base) -on (suffix),tim²,,,4,timer; timore; timentar; intimidar
 timonage,noun,timon -age,timon (base) -age (suffix),timon,timon,suffix removed,1,timonero
-timone,noun,tim -on -e,tim (base) -on (suffix) -e (suffix),tim,timon,suffix removed,17,time; intimo; timidi; legitimi; maritimi; timidar; intimitá; timiditá; timorosi; legítimar; timidisar; ínlegitimi
+timone,noun,tim -on -e,tim (base) -on (suffix) -e (suffix),tim,timon,suffix removed,17,time; intimo; timidi; legitim; maritim; timidar; intimitá; timiditá; timorosi; legítimar; timidisar; ínlegitim
 timonero,noun,timon -er -o,timon (base) -er (suffix) -o (suffix),timon,timon,suffix removed,1,timonage
 timore,noun,tim -or -e,tim (base) -or (suffix) -e (suffix),tim²,,,4,timer; timon; timentar; intimidar
-timorosi,adj,tim -or -os -i,tim (base) -or (suffix) -os (suffix) -i (suffix),tim,timore,suffix removed,17,time; intimo; timidi; timone; legitimi; maritimi; timidar; intimitá; timiditá; legítimar; timidisar; ínlegitimi
+timorosi,adj,tim -or -os -i,tim (base) -or (suffix) -os (suffix) -i (suffix),tim,timore,suffix removed,17,time; intimo; timidi; timone; legitim; maritim; timidar; intimitá; timiditá; legítimar; timidisar; ínlegitim
 tinctura,noun,tinct -ura,tinct (base) -ura (suffix),tinct,,,0,
 tindre,noun,tindr -e,tindr (base) -e (suffix),tindr,,,0,
 tine,noun,tin -e,tin (base) -e (suffix),tin,tiner,suffix removed,11,tiner; pertiner; continual; pertinaci; pertinent; abstinento; continente; impertinent; pertinentie; íncontinent; impertinentie
@@ -19243,7 +19243,7 @@ translucidi,adj,trans- luc -id -i,trans- (prefix) luc (base) -id (suffix) -i (su
 transluciditá,noun,trans- luc -id -itá,trans- (prefix) luc (base) -id (suffix) -itá (suffix),luc,translucidi,suffix removed,14,luce; lucer; lucent; lucidi; lucidar; elucidar; lucement; luciditá; tralucent; lucette'ar; tralucentie; translucidi
 transmanuar,verb,trans- manu -ar,trans- (prefix) manu (base) -ar (suffix),manu,manuar,prefix removed,12,manue; manuar; manuade; manuale; manuette; manuabil; manue-catene; manue-ferres; manue-articul; manue-tualj'e; manue-pression; transmanuation
 transmanuation,noun,trans- manu -at -i -on,trans- (prefix) manu (base) -at (suffix) -i (suffix) -on (suffix),manu,transmanuar,derived from,12,manue; manuar; manuade; manuale; manuette; manuabil; manue-catene; transmanuar; manue-ferres; manue-articul; manue-tualj'e; manue-pression
-transmarin,adj,trans- mar -in,trans- (prefix) mar (base) -in (suffix),mar,marin,prefix removed,16,mare; maria; marin; marinar; maritimi; marinade; marinage; marinero; submarin; mare-scum; submarine; mare-undes
+transmarin,adj,trans- mar -in,trans- (prefix) mar (base) -in (suffix),mar,marin,prefix removed,16,mare; maria; marin; marinar; maritim; marinade; marinage; marinero; submarin; mare-scum; submarine; mare-undes
 transmiss,base,trans- miss,trans- (prefix) miss (base),miss,miss,prefix removed,46,miss; emiss; misser; missile; remiss; emisser; missage; mission; premisse; submiss; permisse; admisser
 transmisser,verb,trans- miss -er,trans- (prefix) miss (base) -er (suffix),miss,transmiss,suffix removed,46,miss; emiss; misser; missile; remiss; emisser; missage; mission; premisse; submiss; permisse; admisser
 transmission,noun,trans- miss -i -on,trans- (prefix) miss (base) -i (suffix) -on (suffix),miss,transmiss,suffix removed,46,miss; emiss; misser; missile; remiss; emisser; missage; mission; premisse; submiss; permisse; admisser
@@ -19600,8 +19600,8 @@ ulm,noun,ulm,ulm (base),ulm,,,0,
 ulne,noun,uln -e,uln (base) -e (suffix),uln,,,0,
 ulo,noun,ul -o,ul (base) -o (suffix),ul,ular,suffix removed,5,ular; ulul; ulade; ulular; ululade
 ulteriori,adj,ulteri -or -i,ulteri (base) -or (suffix) -i (suffix),ulteri,,,0,
-ultimi,adj,ultim -i,ultim (base) -i (suffix),ultim,,,3,penultimi; ultimmen; anteultimi
-ultimmen,adv,ultim -men,ultim (base) -men (suffix),ultim,ultimi,suffix removed,3,ultimi; penultimi; anteultimi
+ultim,adj,ultim,ultim (base),ultim,,,3,penultim; ultimmen; anteultim
+ultimmen,adv,ultim -men,ultim (base) -men (suffix),ultim,ultim,suffix removed,3,ultim; penultim; anteultim
 ultra,preposition,ultr -a,ultr (base) -a (suffix),ultr,,,1,ultra-
 ultra-,prefix,ultr -a +,ultr (base) -a (suffix),ultr,,,1,ultra
 ultrahoral,adj,ultra- hor -al,ultra- (prefix) hor (base) -al (suffix),hor,horal,prefix removed,8,hore; hora; horal; horoscope; demí-hore; hore-tabelle; horologiero; quarte-hore
@@ -19616,8 +19616,8 @@ umbre,noun,umbr -e,umbr (base) -e (suffix),umbr,,,0,
 un,article,un,un (base),un,,,13,Unit; uni-; unic; unir; union; unité; reunir; reunion; unionar; unition; dés'unir; dés'union
 una,pronoun,una,una (base),una,,,0,
 unaltru,noun,unaltru,unaltru (base),unaltru,,,0,
-unanimi,adj,unanim -i,unanim (base) -i (suffix),unanim,,,1,unanimitá
-unanimitá,noun,unanim -itá,unanim (base) -itá (suffix),unanim,unanimi,suffix removed,1,unanimi
+unanim,adj,unanim,unanim (base),unanim,,,1,unanimitá
+unanimitá,noun,unanim -itá,unanim (base) -itá (suffix),unanim,unanim,suffix removed,1,unanim
 unannuon,noun,unannu -on,unannu (base) -on (suffix),unannu,,,0,
 uncie,noun,unc -ie,unc (base) -ie (suffix),unc,,,0,
 uncter,verb,unct -er,unct (base) -er (suffix),unct,,,1,unction

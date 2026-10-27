@@ -14,8 +14,6 @@ agresti (2.438)	agrest	agresti	adj
 alerti (2.438)	alert	alerti	adj	
 alti (2.438)	alt	alti	adj	
 angusti (2.438)	angust	angusti	adj	
-anonimi (2.438)	anonim	anonimi	adj	
-anteultimi (2.438)	anteultim	anteultimi	adj	
 apti (2.438)	apt	apti	adj	
 astuti (2.438)	astut	astuti	adj	
 avversi (2.438)	avvers	avversi	adj	merged into existing avversi
@@ -118,23 +116,18 @@ inprecisi (2.438)	inprecis	inprecisi	adj
 intacti (2.438)	intact	intacti	adj	
 intensi (2.438)	intens	intensi	adj	
 interni (2.438)	intern	interni	adj	
-intimi (2.438)	intim	intimi	adj	
 inversi (2.438)	invers	inversi	adj	merged into existing inversi
 júveni (2.438)	júven	júveni	adj	
 largui (2.438)	larg	largui	adj	
 laxi (2.438)	lax	laxi	adj	
-legitimi (2.438)	legitim	legitimi	adj	
 lenti (2.438)	lent	lenti	adj	
 linsiformi (2.438)	linsiform	linsiformi	adj	
 longui (2.438)	long	longui	adj	
-longanimi (2.438)	longanim	longanimi	adj	
 lontani (2.438)	lontan	lontani	adj	
 luniformi (2.438)	luniform	luniformi	adj	
-magnanimi (2.438)	magnanim	magnanimi	adj	
 mali (2.438)	mal	mali	adj	
 malsani (2.438)	malsan	malsani	adj	
 manifesti (2.438)	manifest	manifesti	adj	
-maritimi (2.438)	maritim	maritimi	adj	
 miaperti (2.438)	miapert	miaperti	adj	
 mildi (2.438)	mild	mildi	adj	
 moderni (2.438)	modern	moderni	adj	
@@ -161,7 +154,6 @@ oxytoni (2.438)	oxyton	oxytoni	adj
 pansuti (2.438)	pansut	pansuti	adj	
 paralleli (2.438)	parallel	paralleli	adj	
 paterni (2.438)	patern	paterni	adj	
-penultimi (2.438)	penultim	penultimi	adj	
 perplexi (2.438)	perplex	perplexi	adj	
 perversi (2.438)	pervers	perversi	adj	merged into existing perversi
 pleni (2.438)	plen	pleni	adj	
@@ -169,14 +161,11 @@ plumpi (2.438)	plump	plumpi	adj
 polaqui (2.438)	polac	polaqui	adj	
 polyglotti (2.438)	polyglott	polyglotti	adj	
 precisi (2.438)	precis	precisi	adj	merged into existing precisi
-primi (2.438)	prim	primi	adj	
 profani (2.438)	profan	profani	adj	
 profundi (2.438)	profund	profundi	adj	
 prolixi (2.438)	prolix	prolixi	adj	
 prompti (2.438)	prompt	prompti	adj	
-proximi (2.438)	proxim	proximi	adj	
 prudi (2.438)	prud	prudi	adj	
-pusilanimi (2.438)	pusilanim	pusilanimi	adj	
 quadriformi (2.438)	quadriform	quadriformi	adj	
 quitti (2.438)	quitt	quitti	adj	
 rauqui (2.438)	rauc	rauqui	adj	
@@ -212,7 +201,6 @@ stulti (2.438)	stult	stulti	adj
 stupendi (2.438)	stupend	stupendi	adj	
 subalterni (2.438)	subaltern	subalterni	adj	
 subjecti (2.438)	subject	subjecti	adj	
-sublími (2.438)	sublím	sublími	adj	
 superbi (2.438)	superb	superbi	adj	
 superpleni (2.438)	superplen	superpleni	adj	
 supremi (2.438)	suprem	supremi	adj	
@@ -231,9 +219,7 @@ tricorni (2.438)	tricorn	tricorni	adj
 tristi (2.438)	trist	tristi	adj	
 tubiformi (2.438)	tubiform	tubiformi	adj	
 turki (2.438)	turk	turki	adj	
-ultimi (2.438)	ultim	ultimi	adj	
 ultramoderni (2.438)	ultramodern	ultramoderni	adj	
-unanimi (2.438)	unanim	unanimi	adj	
 unguentuti (2.438)	unguentut	unguentuti	adj	
 univoqui (2.438)	univoc	univoqui	adj	
 vagui (2.438)	vag	vagui	adj	
@@ -267,7 +253,6 @@ yuni (2.438)	yun	yuni	adj
 ínfirmi (2.438)	ínfirm	ínfirmi	adj	
 ínformi (2.438)	ínform	ínformi	adj	merged into existing ínformi
 ínjusti (2.438)	ínjust	ínjusti	adj	
-ínlegitimi (2.438)	ínlegitim	ínlegitimi	adj	
 ínperfecti (2.438)	ínperfect	ínperfecti	adj	
 ínprofundi (2.438)	ínprofund	ínprofundi	adj	
 ínresoluti (2.438)	ínresolut	ínresoluti	adj	

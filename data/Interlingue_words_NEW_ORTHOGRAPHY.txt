@@ -1111,8 +1111,8 @@ annullar
 annunciar
 annuncie
 anode
+anonim
 anonime
-anonimi
 anorake
 anorectic
 anse
@@ -1141,7 +1141,7 @@ anteparole
 anteque
 antere
 anteriori
-anteultimi
+anteultim
 anthropo-
 anthropofago
 anthropologie
@@ -9742,7 +9742,7 @@ interviewar
 interviewe
 intestinal
 intestine
-intimi
+intim
 intimidar
 intimidati
 intimidation
@@ -10327,8 +10327,8 @@ legislativ
 legislatoro
 legislatura
 legist
+legitim
 legitimation-paperes
-legitimi
 legitimisar
 legitimitá
 legum
@@ -10593,7 +10593,7 @@ lombardic
 lomcovati
 long-vivent
 long-viventie
-longanimi
+longanim
 longanimitá
 longar
 longitudinal
@@ -10781,7 +10781,7 @@ magistrale
 magistrato
 magistratura
 magistro
-magnanimi
+magnanim
 magnanimitá
 magnato
 magnesie
@@ -11031,7 +11031,7 @@ marinage
 marinar
 marinero
 marionette
-maritimi
+maritim
 marke
 marmalade
 marmelade
@@ -13260,7 +13260,7 @@ pensosi
 pentagone
 pentagramme
 pentecostal
-penultimi
+penultim
 pepite
 pepsine
 per
@@ -14315,13 +14315,13 @@ prevosto
 pri
 priar
 price
+prim
 prim-ministre
 primal
 primari
 primate
 prime
 primeval
-primi
 primicie
 primitiv
 primogeniti
@@ -14630,8 +14630,8 @@ provocar
 provocation
 provocatoro
 proxeneto
+proxim
 proximar
-proximi
 proximitá
 proximo
 pruda
@@ -14797,7 +14797,7 @@ purulent
 purulentie
 puré
 puse
-pusilanimi
+pusilanim
 pusilanimitá
 pussa'-carrette
 pussade
@@ -17653,8 +17653,8 @@ sublimitá
 subline'ar
 sublocatario
 sublocation
+sublím
 sublímar
-sublími
 submarin
 submarine
 submastro
@@ -19166,7 +19166,7 @@ ulm
 ulne
 ulo
 ulteriori
-ultimi
+ultim
 ultimmen
 ultra
 ultra-
@@ -19182,7 +19182,7 @@ umbre
 un
 una
 unaltru
-unanimi
+unanim
 unanimitá
 unannuon
 uncie
@@ -20386,7 +20386,7 @@ zóbol
 ínjustitá
 ínlegal
 ínlegalitá
-ínlegitimi
+ínlegitim
 ínleibil
 ínliceti
 ínlimitabil
