@@ -5285,4 +5285,4 @@ As in Interlingua §53 (Io pote non visitar le), an infinitive can be negated: n
 
 ### 2.434 3rd-singular pronoun follows the noun's ending (B4)
 
-Unlike Interlingua §58, where the pronoun follows sex, a 3rd-singular pronoun for an animal or a person of unknown sex follows the ending of its noun: -o → el / -lo / ello, -a → ella / -la / ella, -e or bare → it / -le / elle: li cavallo … el; li cane … it; li person … it. No new pronoun is coined; the "any gender" row keeps only su. Grammar 9.1 and Appendix A.7 updated.
+Unlike Interlingua §58, where the pronoun follows sex, a 3rd-singular pronoun for an animal or a person of unknown sex follows its noun: -o or a consonant ending counts as male → el / -lo / ello; -a, or a noun female by its meaning → ella / -la / ella; -e → it / -le / elle: li cavallo … el; li person … el; li vacce … ella; li cane … it. No new pronoun is coined; the "any gender" row keeps only su. Grammar 9.1 and Appendix A.7 updated.

@@ -131,7 +131,7 @@ Scope: gdi.txt lines 1452–2374 (pronouns, verb, questions, sequence of tenses,
   1. Fill the gap with one invariant singular form for all cases, parallel to ils standing apart (e.g. a new *eli*: nominative, accusative and objective *eli*, genitive *su*). This is a new coinage and needs a collision check.
   2. The pronoun follows the noun's own ending: -o noun → el/-lo/ello, -a → ella, -e or bare → it. An unknown-sex animal is then el (cavallo → el).
   3. Use el / -lo / ello as the default for unknown sex, as IA does.
-- **Ruled: 2 (Grammar 9.1, Notes 2.434).**
+- **Ruled: 2, with consonant nouns male and female nouns female (Grammar 9.1, Notes 2.434).**
 
 **B5.** **Impersonal sentences without a subject**
 
