@@ -358,6 +358,8 @@ The indefinite on ("one, people") also has only the nominative, with se as its r
 
 **10.3 An adverbial prepositional phrase may also open the clause, before the subject, with a different semantic force than the post-verbal position.** Besides the post-verbal position of 10.2, an adverbial prepositional phrase may instead stand at the very start of the clause, before the subject: ad me, el da' li libre (roughly "to me, he gives the book," the recipient framed as the point of the clause) beside el da' ad me li libre (10.2's plain "he gives the book to me"). These are the only two positions where a prepositional phrase reads as adverbial, modifying the verb or the clause as a whole; between the subject and the verb, or after the direct object, the same kind of phrase is instead read as adjectival, modifying the adjacent noun phrase rather than the clause (10.5).
 
+**10.3a Absolute constructions: con + a noun phrase, first in the clause.** A circumstance stated as a noun phrase with a participle ("his sword drawn", "the work done") is a prepositional phrase with con, the participle standing after the noun as a descriptor in -i (2.6, 7.1). It opens the clause, in the position of 10.3: Con su spade tirati, el partit ("His sword drawn, he left"); Con li libre cludeti, el sortit ("With the book closed, he went out"). A bare noun phrase without con is not used in this sense.
+
 **10.4 In an intransitive clause, the two adverbial positions are before the subject or after the verb.** With no direct object for the post-verbal slot of 10.2 to precede, that slot simply falls at the end of the clause instead; the clause-initial position of 10.3 remains available exactly as before.
 
 **10.5 A prepositional phrase between the subject and the verb, or after the object, is read as an adjectival modifier of that noun phrase, not as an adverbial.** Placed immediately after the subject, a prepositional phrase attaches to the subject as a modifier rather than to the clause; placed immediately after the object -- at the very end of the clause, following 10.2's position -- it attaches to the object the same way. In both cases it functions like an adjective on the noun phrase, not like an adverb on the verb: position alone disambiguates, the same kind of prepositional phrase reading as adverbial in the two positions of 10.2/10.3 and as adjectival in these other two.
@@ -817,6 +819,7 @@ After a preposition New Interlingue follows Interlingua: object form for the 1st
 | stacked descriptors | free | each narrows the set before it (7.3) |
 | clause | SVO; object pronouns before or after the verb | SVO; adverbial prepositional phrase before the object or clause-initial (10.2, 10.3) |
 | "to" | a | ad (8.1); a marks the infinitive |
+| absolute construction | bare noun phrase or con (Su spada tirate, ille …) | con + noun phrase + -i participle, first in the clause: Con su spade tirati, el … (10.3a) |
 | duration, distance | bare noun phrase allowed (attende un minuta) | always a preposition: attende' pro un minute (10.2a) |
 
 ### A.9 Summary

@@ -5254,3 +5254,7 @@ Unlike Interlingua §47(a), §51 (Le rivo curre murmurante; Le sol brilla clar e
 ### 2.426 Duration and distance always take a preposition (A73)
 
 Unlike Interlingua §48 (Io irea a pede un millia; Que ille attende un minuta), a length of time or a distance is always a prepositional phrase, so that a bare noun phrase after the verb is always the object (10.1, 10.2): el attende' pro un minute (not el attende' un minute, "he awaits a minute"); yo marchat pro tri kilometres; el dormit durant un hore. Grammar 10.2a (new) and Appendix A.8 updated.
+
+### 2.427 Absolute constructions: con + noun phrase, first in the clause (A74)
+
+Unlike Interlingua §48 (Su spada tirate, ille se precipitava …), an absolute construction always takes con, with the participle as an -i descriptor after the noun (2.6), and opens the clause like an adverbial prepositional phrase (10.3): Con su spade tirati, el partit; Con li libre cludeti, el sortit. A bare absolute noun phrase is not used. Grammar 10.3a (new) and Appendix A.8 updated.
