@@ -5294,3 +5294,7 @@ Following 2.434, a noun ending in a consonant is read as male. A noun that is no
 ### 2.436 Bare -in nouns take -ine; calmi/calm example removed (B4)
 
 The remaining nouns in bare -in take -ine, as 5.5 already requires: fibrine, latine, magazine, nucleine, pianine, veline. The other bare -in headwords tagged as nouns are left as they are: most are adjectives of the 5.5 type (canin, marin, salin, sanguin, uterin, lanin, petrin, taurin and similar), lupin and nectarin are plants, and the -ine form of bovin, ursin, vaccin and vermin is already another word. Grammar 3.5 and 3.7 drop calmi/calm as an example, since the noun is now calme (2.435) and no longer coincides with the adjective.
+
+### 2.437 Nouns listed as bare roots take -e (B4)
+
+Some nouns were held in the word list only as bare roots. Where no -e noun already existed beside the root, the noun takes -e under 2.435: ballote, carne, costume, crystalle, flamme, seme, signe, tinte, tresse; the compounds follow (carne-clove, carne-mosce, carne-suc, capille-tresse). Roots that already have their -e noun (terr beside terre, let beside lette) and verb roots are unchanged. Grammar C3 updated.

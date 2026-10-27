@@ -908,7 +908,7 @@ antiqui,adj,antiqu -i,antiqu (base) -i (suffix),antiqu,antiquar,derived from,7,a
 antiquitá,noun,antiqu -itá,antiqu (base) -itá (suffix),antiqu,antiquar,derived from,7,antiqu; antiqui; antiquar; antiquati; antiquario; antiqualj'e; antiquariatu
 antirrhinum,noun,antirrhinum,antirrhinum (base),antirrhinum,,,0,
 antirrine,noun,antirr -in -e,antirr (base) -in (suffix) -e (suffix),antirr,,,0,
-anti'semite,noun,anti- sem -it -e,anti- (prefix) sem (base) -it (suffix) -e (suffix),sem,semite,prefix removed,10,sem; semar; semi-; semade; semero; semite; dissemar; semanale; semation; seminarie
+anti'semite,noun,anti- sem -it -e,anti- (prefix) sem (base) -it (suffix) -e (suffix),sem,semite,prefix removed,10,seme; semar; semi-; semade; semero; semite; dissemar; semanale; semation; seminarie
 anti'semitic,adj,anti- semit -ic,anti- (prefix) semit (base) -ic (suffix),semit,anti'semite,suffix removed,2,semitic; anti'semitism
 anti'semitism,noun,anti'- semit -ism,anti'- (prefix) semit (base) -ism (suffix),semit,anti'semite,suffix removed,2,semitic; anti'semitic
 anti'septic,adj,anti- sept -ic,anti- (prefix) sept (base) -ic (suffix),sept,septic,prefix removed,3,septic; septette; tran'septe
@@ -1271,8 +1271,8 @@ asserteti,adj,as- sert -et -i,as- (prefix) sert (base) -et (suffix) -i (suffix),
 assertion,noun,as- sert -i -on,as- (prefix) sert (base) -i (suffix) -on (suffix),sert,asserter,derived from,16,desert; insert; serter; deserte; asserter; deserter; desserte; inserter; asserteti; desertion; desertoro; dissertar
 assidui,adj,assidu -i,assidu (base) -i (suffix),assidu,,,1,assiduitá
 assiduitá,noun,assidu -itá,assidu (base) -itá (suffix),assidu,assidui,suffix removed,1,assidui
-assignar,verb,as- sign -ar,as- (prefix) sign (base) -ar (suffix),sign,signar,prefix removed,28,sign; insigne; signar; consign; signale; designar; resignar; signalar; signific; consignar; signatura; consignati
-assignation,noun,as- sign -at -i -on,as- (prefix) sign (base) -at (suffix) -i (suffix) -on (suffix),sign,assignar,derived from,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
+assignar,verb,as- sign -ar,as- (prefix) sign (base) -ar (suffix),sign,signar,prefix removed,28,signe; insigne; signar; consign; signale; designar; resignar; signalar; signific; consignar; signatura; consignati
+assignation,noun,as- sign -at -i -on,as- (prefix) sign (base) -at (suffix) -i (suffix) -on (suffix),sign,assignar,derived from,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
 assimilar,verb,assim -il -ar,assim (base) -il (suffix) -ar (suffix),assim,,,0,
 assimilation,noun,assimil -at -i -on,assimil (base) -at (suffix) -i (suffix) -on (suffix),assimil,assimilar,derived from,0,
 assises,noun,assises,assises (base),assises,,,0,
@@ -1609,9 +1609,9 @@ ballette,noun,ball -ett -e,ball (base) -ett (suffix) -e (suffix),ball,ball,suffi
 ballistic,adj,ball -ist -ic,ball (base) -ist (suffix) -ic (suffix),ball,ball,suffix removed,12,ball; balle; ballar; ballade; balladic; ballette; inballar; inballage; ballet-scene; ballisticia; inballatoro; gymnastic-ball
 ballisticia,noun,ball -ist -ic -ia,ball (base) -ist (suffix) -ic (suffix) -ia (suffix),ball,ballistic,suffix removed,12,ball; balle; ballar; ballade; balladic; ballette; inballar; ballistic; inballage; ballet-scene; inballatoro; gymnastic-ball
 ballone,noun,ball -on -e,ball (base) -on (suffix) -e (suffix),ball²,,,0,
-ballot,base,ballot,ballot (base),ballot,,,2,ballotar; ballotation
-ballotar,verb,ballot -ar,ballot (base) -ar (suffix),ballot,ballot,suffix removed,2,ballot; ballotation
-ballotation,noun,ballot -at -i -on,ballot (base) -at (suffix) -i (suffix) -on (suffix),ballot,ballotar,suffix removed,2,ballot; ballotar
+ballote,noun,ballot -e,ballot (base) -e (suffix),ballot,,,2,ballotar; ballotation
+ballotar,verb,ballot -ar,ballot (base) -ar (suffix),ballot,ballote,suffix removed,2,ballote; ballotation
+ballotation,noun,ballot -at -i -on,ballot (base) -at (suffix) -i (suffix) -on (suffix),ballot,ballotar,suffix removed,2,ballote; ballotar
 balne,noun,baln -e,baln (base) -e (suffix),baln,,,6,balnería; balnuore; balne-cuve; balne-forne; maria-balne; balne-chambre
 balne-chambre,noun,baln -e + chambr -e,baln (base) -e (suffix) chambr (base) -e (suffix),chambr,balne'ar,derived from,9,chambre; chambrera; chambrette; antechambre; lette-chambre; classe-chambre; manja'-chambre; chambre-luatoro; dorme-chambrette
 balne-cuve,noun,baln -e + cuv -e,baln (base) -e (suffix) cuv (base) -e (suffix),baln,balne'ar,derived from,6,balne; balnería; balnuore; balne-forne; maria-balne; balne-chambre
@@ -2555,11 +2555,11 @@ capacitá,noun,cap -ac -itá,cap (base) -ac (suffix) -itá (suffix),cap,capac,su
 cape,noun,cap -e,cap (base) -e (suffix),cap,Cap,suffix removed,30,Cap; capo; decap; capaci; capelle; capitele; caporal; decapar; capitar; cap-bande; capacitá; caporalo
 capelle,noun,cap -ell -e,cap (base) -ell (suffix) -e (suffix),cap,Cap,suffix removed,30,Cap; cape; capo; decap; capaci; capitele; caporal; decapar; capitar; cap-bande; capacitá; caporalo
 capellmastro,noun,capellmastr -o,capellmastr (base) -o (suffix),capellmastr,,,0,
-capille,noun,capill -e,capill (base) -e (suffix),capill,,,4,capillar; capillari; capillatura; capille-tress
-capille-tress,noun,capill -e + tress,capill (base) -e (suffix) tress (base),capill,,,4,capille; capillar; capillari; capillatura
-capillar,verb,capill -ar,capill (base) -ar (suffix),capill,capille,suffix removed,4,capille; capillari; capillatura; capille-tress
-capillari,adj,capill -ari,capill (base) -ari (suffix),capill,capille,suffix removed,4,capille; capillar; capillatura; capille-tress
-capillatura,noun,capill -at -ura,capill (base) -at (suffix) -ura (suffix),capill,capillar,suffix removed,4,capille; capillar; capillari; capille-tress
+capille,noun,capill -e,capill (base) -e (suffix),capill,,,4,capillar; capillari; capillatura; capille-tresse
+capille-tresse,noun,capill -e + tress -e,capill (base) -e (suffix) tress (base) -e (suffix),capill,,,4,capille; capillar; capillari; capillatura
+capillar,verb,capill -ar,capill (base) -ar (suffix),capill,capille,suffix removed,4,capille; capillari; capillatura; capille-tresse
+capillari,adj,capill -ari,capill (base) -ari (suffix),capill,capille,suffix removed,4,capille; capillar; capillatura; capille-tresse
+capillatura,noun,capill -at -ura,capill (base) -at (suffix) -ura (suffix),capill,capillar,suffix removed,4,capille; capillar; capillari; capille-tresse
 capillut,adj,capillut,capillut (base),capillut,,,0,
 capir,verb,cap -ir,cap (base) -ir (suffix),cap²,,,1,capabil
 capistrape,noun,capistrap -e,capistrap (base) -e (suffix),capistrap,,,0,
@@ -2671,20 +2671,20 @@ carissim,adj,car -iss -im,car (base) -iss (suffix) -im (suffix),car,caro,suffix 
 caritá,noun,car -itá,car (base) -itá (suffix),car,caro,suffix removed,11,cari; cara; caro; dicar; caress; caremar; incarar; caressar; carissim; precaritá; caricatura
 carline,noun,carl -in -e,carl (base) -in (suffix) -e (suffix),carl,,,0,
 carmesin,adj,carmes -in,carmes (base) -in (suffix),carmes,,,0,
-carn,base,carn,carn (base),carn,,,17,carnal; carnar; carnage; carnero; carn-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati; carn-clove
-carn-clove,noun,carn + clov -e,carn (base) clov (base) -e (suffix),carn,,,17,carn; carnal; carnar; carnage; carnero; carn-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati
-carn-mosce,noun,carn + mosc -e,carn (base) mosc (base) -e (suffix),carn,,,17,carn; carnal; carnar; carnage; carnero; carn-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati
-carn-suc,noun,carn + suc,carn (base) suc (base),carn,,,17,carn; carnal; carnar; carnage; carnero; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati; carn-clove
-carnage,noun,carn -age,carn (base) -age (suffix),carn,carn,suffix removed,17,carn; carnal; carnar; carnero; carn-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati; carn-clove
-carnal,adj,carn -al,carn (base) -al (suffix),carn,carn,suffix removed,17,carn; carnar; carnage; carnero; carn-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati; carn-clove
-carnalj'e,noun,carn -alj' -e,carn (base) -alj' (suffix) -e (suffix),carn,carn,suffix removed,17,carn; carnal; carnar; carnage; carnero; carn-suc; carnivor; incarnar; carnation; carnivori; incarnati; carn-clove
-carnar,verb,carn -ar,carn (base) -ar (suffix),carn,carn,suffix removed,17,carn; carnal; carnage; carnero; carn-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati; carn-clove
-carnation,noun,carn -at -i -on,carn (base) -at (suffix) -i (suffix) -on (suffix),carn,carnar,suffix removed,17,carn; carnal; carnar; carnage; carnero; carn-suc; carnivor; incarnar; carnalj'e; carnivori; incarnati; carn-clove
-carnero,noun,carn -er -o,carn (base) -er (suffix) -o (suffix),carn,carn,suffix removed,17,carn; carnal; carnar; carnage; carn-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati; carn-clove
+carne,noun,carn -e,carn (base) -e (suffix),carn,,,17,carnal; carnar; carnage; carnero; carne-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati; carne-clove
+carne-clove,noun,carn -e + clov -e,carn (base) -e (suffix) clov (base) -e (suffix),carn,,,17,carne; carnal; carnar; carnage; carnero; carne-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati
+carne-mosce,noun,carn -e + mosc -e,carn (base) -e (suffix) mosc (base) -e (suffix),carn,,,17,carne; carnal; carnar; carnage; carnero; carne-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati
+carne-suc,noun,carn -e + suc,carn (base) -e (suffix) suc (base),carn,,,17,carne; carnal; carnar; carnage; carnero; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati; carne-clove
+carnage,noun,carn -age,carn (base) -age (suffix),carn,carne,suffix removed,17,carne; carnal; carnar; carnero; carne-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati; carne-clove
+carnal,adj,carn -al,carn (base) -al (suffix),carn,carne,suffix removed,17,carne; carnar; carnage; carnero; carne-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati; carne-clove
+carnalj'e,noun,carn -alj' -e,carn (base) -alj' (suffix) -e (suffix),carn,carne,suffix removed,17,carne; carnal; carnar; carnage; carnero; carne-suc; carnivor; incarnar; carnation; carnivori; incarnati; carne-clove
+carnar,verb,carn -ar,carn (base) -ar (suffix),carn,carne,suffix removed,17,carne; carnal; carnage; carnero; carne-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati; carne-clove
+carnation,noun,carn -at -i -on,carn (base) -at (suffix) -i (suffix) -on (suffix),carn,carnar,suffix removed,17,carne; carnal; carnar; carnage; carnero; carne-suc; carnivor; incarnar; carnalj'e; carnivori; incarnati; carne-clove
+carnero,noun,carn -er -o,carn (base) -er (suffix) -o (suffix),carn,carne,suffix removed,17,carne; carnal; carnar; carnage; carne-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati; carne-clove
 carnevale,noun,carnev -al -e,carnev (base) -al (suffix) -e (suffix),carnev,,,0,
 carnevalesc,adj,carneval -esc,carneval (base) -esc (suffix),carneval,carnevale,suffix removed,0,
-carnivor,noun,carn -i- vor,carn (base) -i- (linking) vor (base),carn,,,17,carn; carnal; carnar; carnage; carnero; carn-suc; incarnar; carnalj'e; carnation; carnivori; incarnati; carn-clove
-carnivori,adj,carn -i- vor -i,carn (base) -i- (linking) vor (base) -i (suffix),carn,carnivor,suffix removed,17,carn; carnal; carnar; carnage; carnero; carn-suc; carnivor; incarnar; carnalj'e; carnation; incarnati; carn-clove
+carnivor,noun,carn -i- vor,carn (base) -i- (linking) vor (base),carn,,,17,carne; carnal; carnar; carnage; carnero; carne-suc; incarnar; carnalj'e; carnation; carnivori; incarnati; carne-clove
+carnivori,adj,carn -i- vor -i,carn (base) -i- (linking) vor (base) -i (suffix),carn,carnivor,suffix removed,17,carne; carnal; carnar; carnage; carnero; carne-suc; carnivor; incarnar; carnalj'e; carnation; incarnati; carne-clove
 carnut,adj,carnut,carnut (base),carnut,,,0,
 caro,noun,car -o,car (base) -o (suffix),car,cari,suffix removed,11,cari; cara; dicar; caress; caritá; caremar; incarar; caressar; carissim; precaritá; caricatura
 carosse,noun,caross -e,caross (base) -e (suffix),caross,,,0,
@@ -3370,11 +3370,11 @@ clocia,noun,cloc -ia,cloc (base) -ia (suffix),cloc,,,0,
 cloppe,noun,clopp -e,clopp (base) -e (suffix),clopp,,,0,
 closete,noun,cl -os -et -e,cl (base) -os (suffix) -et (suffix) -e (suffix),cl,,,2,clane; clive
 clostre,noun,clostr -e,clostr (base) -e (suffix),clostr,,,0,
-clov,base,clov,clov (base),clov,,,6,clove; clovar; clovette; clovettar; carn-clove; hufe-clove
-clovar,verb,clov -ar,clov (base) -ar (suffix),clov,clov,suffix removed,6,clov; clove; clovette; clovettar; carn-clove; hufe-clove
-clove,noun,clov -e,clov (base) -e (suffix),clov,clovar,derived from,6,clov; clovar; clovette; clovettar; carn-clove; hufe-clove
-clovettar,verb,clov -ett -ar,clov (base) -ett (suffix) -ar (suffix),clov,clovette,suffix removed,6,clov; clove; clovar; clovette; carn-clove; hufe-clove
-clovette,noun,clov -ett -e,clov (base) -ett (suffix) -e (suffix),clov,clovettar,derived from,6,clov; clove; clovar; clovettar; carn-clove; hufe-clove
+clov,base,clov,clov (base),clov,,,6,clove; clovar; clovette; clovettar; carne-clove; hufe-clove
+clovar,verb,clov -ar,clov (base) -ar (suffix),clov,clov,suffix removed,6,clov; clove; clovette; clovettar; carne-clove; hufe-clove
+clove,noun,clov -e,clov (base) -e (suffix),clov,clovar,derived from,6,clov; clovar; clovette; clovettar; carne-clove; hufe-clove
+clovettar,verb,clov -ett -ar,clov (base) -ett (suffix) -ar (suffix),clov,clovette,suffix removed,6,clov; clove; clovar; clovette; carne-clove; hufe-clove
+clovette,noun,clov -ett -e,clov (base) -ett (suffix) -e (suffix),clov,clovettar,derived from,6,clov; clove; clovar; clovettar; carne-clove; hufe-clove
 clowno,noun,clown -o,clown (base) -o (suffix),clown,,,0,
 clube,noun,club -e,club (base) -e (suffix),club,,,0,
 clude'-bolte,noun,clud -e' + bolt -e,clud (base) -e' (suffix) bolt (base) -e (suffix),clud,cluder,derived from,9,cluder; cludeti; excluder; includer; recluder; secluder; adcluder; concluder; includete
@@ -3972,13 +3972,13 @@ considerabil,adj,con- sid -er -a -bil,con- (prefix) sid (base) -er (suffix) -a (
 considerant,preposition,con- sider -ant,con- (prefix) sider (base) -ant (suffix),sider,considerar,suffix removed,6,sider; sideral; siderar; considerar; consideration; ínconsiderati
 considerar,verb,con- sider -ar,con- (prefix) sider (base) -ar (suffix),sider,siderar,prefix removed,6,sider; sideral; siderar; considerant; consideration; ínconsiderati
 consideration,noun,con- sider -at -i -on,con- (prefix) sider (base) -at (suffix) -i (suffix) -on (suffix),sider,considerar,derived from,6,sider; sideral; siderar; considerar; considerant; ínconsiderati
-consign,base,con- sign,con- (prefix) sign (base),sign,sign,prefix removed,28,sign; insigne; signar; signale; assignar; designar; resignar; signalar; signific; consignar; signatura; consignati
-consignament,noun,con- sign -a -ment,con- (prefix) sign (base) -a (suffix) -ment (suffix),sign,consign,suffix removed,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
-consignar,verb,con- sign -ar,con- (prefix) sign (base) -ar (suffix),sign,consign,suffix removed,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; signatura; consignati
+consign,base,con- sign,con- (prefix) sign (base),sign,signe,prefix removed,28,signe; insigne; signar; signale; assignar; designar; resignar; signalar; signific; consignar; signatura; consignati
+consignament,noun,con- sign -a -ment,con- (prefix) sign (base) -a (suffix) -ment (suffix),sign,consign,suffix removed,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
+consignar,verb,con- sign -ar,con- (prefix) sign (base) -ar (suffix),sign,consign,suffix removed,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; signatura; consignati
 consignatario,noun,con- signat -ari -o,con- (prefix) signat (base) -ari (suffix) -o (suffix),signat,consignar,suffix removed,1,signatario
-consignati,adj,con- sign -at -i,con- (prefix) sign (base) -at (suffix) -i (suffix),sign,consignar,derived from,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
-consignation,noun,con- sign -at -i -on,con- (prefix) sign (base) -at (suffix) -i (suffix) -on (suffix),sign,consignar,derived from,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
-consignatoro,noun,con- sign -at -or -o,con- (prefix) sign (base) -at (suffix) -or (suffix) -o (suffix),sign,consignar,derived from,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
+consignati,adj,con- sign -at -i,con- (prefix) sign (base) -at (suffix) -i (suffix),sign,consignar,derived from,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
+consignation,noun,con- sign -at -i -on,con- (prefix) sign (base) -at (suffix) -i (suffix) -on (suffix),sign,consignar,derived from,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
+consignatoro,noun,con- sign -at -or -o,con- (prefix) sign (base) -at (suffix) -or (suffix) -o (suffix),sign,consignar,derived from,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
 consili,base,con- sil -i,con- (prefix) sil (base) -i (suffix),sil,siliar,prefix removed,11,sil; silic; silice; silicia; silicic; consilie; silentie; silicate; sílicose; silicosi; natrium-silicate
 consiliar,verb,con- sili -ar,con- (prefix) sili (base) -ar (suffix),sili,consilie,suffix removed,6,siliar; resilient; consiliero; consiliatoro; désconsiliar; ínconsiliabil
 consiliatoro,noun,con- sili -at -or -o,con- (prefix) sili (base) -at (suffix) -or (suffix) -o (suffix),sili,consiliar,derived from,6,siliar; consiliar; resilient; consiliero; désconsiliar; ínconsiliabil
@@ -4359,9 +4359,9 @@ costa,noun,co- st -a,co- (prefix) st (base) -a (suffix),st,cost,suffix removed,8
 costal,adj,co- st -al,co- (prefix) st (base) -al (suffix),st,cost,suffix removed,88,star; státe; costa; coste; reste; stale; stant; state; costate; distar; preste; restar
 costate,noun,co- st -at -e,co- (prefix) st (base) -at (suffix) -e (suffix),st,cost,suffix removed,88,star; státe; costa; coste; reste; stale; stant; state; costal; distar; preste; restar
 coste,noun,co- st -e,co- (prefix) st (base) -e (suffix),st,cost,suffix removed,88,star; státe; costa; reste; stale; stant; state; costal; costate; distar; preste; restar
-costum,base,costum,costum (base),costum,,,2,costumar; costumati
-costumar,verb,costum -ar,costum (base) -ar (suffix),costum,costum,suffix removed,2,costum; costumati
-costumati,adj,costum -at -i,costum (base) -at (suffix) -i (suffix),costum,costumar,suffix removed,2,costum; costumar
+costume,noun,costum -e,costum (base) -e (suffix),costum,,,2,costumar; costumati
+costumar,verb,costum -ar,costum (base) -ar (suffix),costum,costume,suffix removed,2,costume; costumati
+costumati,adj,costum -at -i,costum (base) -at (suffix) -i (suffix),costum,costumar,suffix removed,2,costume; costumar
 cotangente,noun,co- tang -ent -e,co- (prefix) tang (base) -ent (suffix) -e (suffix),tang,tangente,prefix removed,6,tanger; tangage; tangential; íntangibil; subtangente; intangibilitá
 coteríe,noun,coter -íe,coter (base) -íe (suffix),coter,,,0,
 cotis,base,cot -is,cot (base) -is (suffix),cot,co'er,suffix removed,6,cotisar; tricote; abricote; cotisation; tricotería; tricote-agulj'e
@@ -4565,10 +4565,10 @@ crustar,verb,crust -ar,crust (base) -ar (suffix),crust,crust,suffix removed,6,cr
 cruste,noun,crust -e,crust (base) -e (suffix),crust,crust,suffix removed,6,crust; crustar; Procruste; incrustar; incrustati; incrustation
 crypte,noun,crypt -e,crypt (base) -e (suffix),crypt,,,1,cryptographie
 cryptographie,noun,crypt -o- graph -ie,crypt (base) -o- (linking) graph (base) -ie (suffix),crypt,,,1,crypte
-crystall,base,crystall,crystall (base),crystall,,,2,crystallin; crystallisar
+crystalle,noun,crystall -e,crystall (base) -e (suffix),crystall,,,2,crystallin; crystallisar
 crystalleríe,noun,crystaller -íe,crystaller (base) -íe (suffix),crystaller,,,0,
-crystallin,adj,crystall -in,crystall (base) -in (suffix),crystall,crystall,suffix removed,2,crystall; crystallisar
-crystallisar,verb,crystall -is -ar,crystall (base) -is (suffix) -ar (suffix),crystall,crystall,suffix removed,2,crystall; crystallin
+crystallin,adj,crystall -in,crystall (base) -in (suffix),crystall,crystalle,suffix removed,2,crystalle; crystallisar
+crystallisar,verb,crystall -is -ar,crystall (base) -is (suffix) -ar (suffix),crystall,crystalle,suffix removed,2,crystalle; crystallin
 cub,noun,cub,cub (base),cub,,,6,Cube; cubar; cubic; cubatura; concubina; concubinage
 cubar,verb,cub -ar,cub (base) -ar (suffix),cub,cub,suffix removed,6,cub; Cube; cubic; cubatura; concubina; concubinage
 cubatura,noun,cub -at -ura,cub (base) -at (suffix) -ura (suffix),cub,cubar,suffix removed,6,cub; Cube; cubar; cubic; concubina; concubinage
@@ -5351,9 +5351,9 @@ déshonorar,verb,déshon -or -ar,déshon (base) -or (suffix) -ar (suffix),deshon
 déshonoration,noun,déshon -or -at -i -on,déshon (base) -or (suffix) -at (suffix) -i (suffix) -on (suffix),deshon,déshonorar,derived from,3,déshonore; déshonorar; déshonorabil
 déshonore,noun,déshon -or -e,déshon (base) -or (suffix) -e (suffix),deshon,déshonorar,derived from,3,déshonorar; déshonorabil; déshonoration
 de'siccate,noun,de'- sicc -at -e,de'- (prefix) sicc (base) -at (suffix) -e (suffix),sicc,,,7,sicc; siccar; siccati; siccitá; siccore; exsiccati; siccation
-designabil,adj,de- sign -a -bil,de- (prefix) sign (base) -a (suffix) -bil (suffix),sign,designar,suffix removed,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
-designar,verb,de- sign -ar,de- (prefix) sign (base) -ar (suffix),sign,signar,prefix removed,28,sign; insigne; signar; consign; signale; assignar; resignar; signalar; signific; consignar; signatura; consignati
-designation,noun,de- sign -at -i -on,de- (prefix) sign (base) -at (suffix) -i (suffix) -on (suffix),sign,designar,suffix removed,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
+designabil,adj,de- sign -a -bil,de- (prefix) sign (base) -a (suffix) -bil (suffix),sign,designar,suffix removed,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
+designar,verb,de- sign -ar,de- (prefix) sign (base) -ar (suffix),sign,signar,prefix removed,28,signe; insigne; signar; consign; signale; assignar; resignar; signalar; signific; consignar; signatura; consignati
+designation,noun,de- sign -at -i -on,de- (prefix) sign (base) -at (suffix) -i (suffix) -on (suffix),sign,designar,suffix removed,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
 dés'illusion,noun,dés- il- lus -i -on,dés- (prefix) il- (prefix) lus (base) -i (suffix) -on (suffix),lus,illusion,prefix removed,11,Lusat; lusoro; illusiv; allusion; illusion; illusori; lusionar; collusion; illusionar; illusionist; dés'illusionar
 dés'illusionar,verb,dés- il- lus -i -on -ar,dés- (prefix) il- (prefix) lus (base) -i (suffix) -on (suffix) -ar (suffix),lus,dés'illusion,suffix removed,11,Lusat; lusoro; illusiv; allusion; illusion; illusori; lusionar; collusion; illusionar; illusionist; dés'illusion
 dés'inbarcar,verb,dés- in- barc -ar,dés- (prefix) in- (prefix) barc (base) -ar (suffix),barc,inbarcar,prefix removed,7,barcia; debarc; barcar; debarcar; inbarcar; debarcatoria; dés'inbarcation
@@ -5760,7 +5760,7 @@ disrupter,verb,dis- rupt -er,dis- (prefix) rupt (base) -er (suffix),rupt,rupter,
 dissect,base,dis- sect,dis- (prefix) sect (base),sect,sect,prefix removed,23,sect; secte; secter; sectano; sectant; sectari; section; sectore; sectura; sectario; bi'secter; dissecter
 dissecter,verb,dis- sect -er,dis- (prefix) sect (base) -er (suffix),sect,dissect,suffix removed,23,sect; secte; secter; dissect; sectano; sectant; sectari; section; sectore; sectura; sectario; bi'secter
 dissection,noun,dis- sect -i -on,dis- (prefix) sect (base) -i (suffix) -on (suffix),sect,dissecter,derived from,23,sect; secte; secter; dissect; sectano; sectant; sectari; section; sectore; sectura; sectario; bi'secter
-dissemar,verb,dis- sem -ar,dis- (prefix) sem (base) -ar (suffix),sem,semar,prefix removed,10,sem; semar; semi-; semade; semero; semite; semanale; semation; seminarie; anti'semite
+dissemar,verb,dis- sem -ar,dis- (prefix) sem (base) -ar (suffix),sem,semar,prefix removed,10,seme; semar; semi-; semade; semero; semite; semanale; semation; seminarie; anti'semite
 dissension,noun,dis- sens -i -on,dis- (prefix) sens (base) -i (suffix) -on (suffix),sens,,,13,sense; senser; sensar; sensual; nónsense; sensibil; sensitiv; sensation; ínsensati; sensualism; sensualitá; ínsensibil
 dissertar,verb,dis- sert -ar,dis- (prefix) sert (base) -ar (suffix),sert,,,16,desert; insert; serter; deserte; asserter; deserter; desserte; inserter; asserteti; assertion; desertion; desertoro
 dissertation,noun,dis- sert -at -i -on,dis- (prefix) sert (base) -at (suffix) -i (suffix) -on (suffix),sert,dissertar,derived from,16,desert; insert; serter; deserte; asserter; deserter; desserte; inserter; asserteti; assertion; desertion; desertoro
@@ -7428,12 +7428,12 @@ flagg,noun,flagg,flagg (base),flagg,,,1,flagga-drape
 flagga-drape,noun,flagg -a + drap -e,flagg (base) -a (suffix) drap (base) -e (suffix),flagg,,,1,flagg
 flagrant,adj,flagr -ant,flagr (base) -ant (suffix),flagr,flagrar,derived from,1,flagrar
 flagrar,verb,flagr -ar,flagr (base) -ar (suffix),flagr,,,1,flagrant
-flamm,base,flamm,flamm (base),flamm,,,9,inflamm; flammar; flammant; inflammar; flammettar; inflammabil; inflammette; inflammation; inflammatori
-flammant,adj,flamm -ant,flamm (base) -ant (suffix),flamm,flamm,suffix removed,9,flamm; inflamm; flammar; inflammar; flammettar; inflammabil; inflammette; inflammation; inflammatori
-flammar,verb,flamm -ar,flamm (base) -ar (suffix),flamm,flamm,suffix removed,9,flamm; inflamm; flammant; inflammar; flammettar; inflammabil; inflammette; inflammation; inflammatori
+flamme,noun,flamm -e,flamm (base) -e (suffix),flamm,,,9,inflamm; flammar; flammant; inflammar; flammettar; inflammabil; inflammette; inflammation; inflammatori
+flammant,adj,flamm -ant,flamm (base) -ant (suffix),flamm,flamme,suffix removed,9,flamme; inflamm; flammar; inflammar; flammettar; inflammabil; inflammette; inflammation; inflammatori
+flammar,verb,flamm -ar,flamm (base) -ar (suffix),flamm,flamme,suffix removed,9,flamme; inflamm; flammant; inflammar; flammettar; inflammabil; inflammette; inflammation; inflammatori
 flamme'ant,adj,flamme' -ant,flamme' (base) -ant (suffix),flamme,flamme'ar,derived from,1,flamme'ar
 flamme'ar,verb,flamme' -ar,flamme' (base) -ar (suffix),flamme,,,1,flamme'ant
-flammettar,verb,flamm -ett -ar,flamm (base) -ett (suffix) -ar (suffix),flamm,flamm,suffix removed,9,flamm; inflamm; flammar; flammant; inflammar; inflammabil; inflammette; inflammation; inflammatori
+flammettar,verb,flamm -ett -ar,flamm (base) -ett (suffix) -ar (suffix),flamm,flamme,suffix removed,9,flamme; inflamm; flammar; flammant; inflammar; inflammabil; inflammette; inflammation; inflammatori
 flanade,noun,fl -an -ad -e,fl (base) -an (suffix) -ad (suffix) -e (suffix),fl,flanar,derived from,23,flor; flade; deflar; deflor; flanar; floral; florar; inflar; sufflé; florete; floridi; inflati
 flanar,verb,fl -an -ar,fl (base) -an (suffix) -ar (suffix),fl,flar,suffix removed,23,flor; flade; deflar; deflor; floral; florar; inflar; sufflé; flanade; florete; floridi; inflati
 flanc,noun,flanc,flanc (base),flanc,,,0,
@@ -8771,7 +8771,7 @@ hube,noun,hub -e,hub (base) -e (suffix),hub,,,0,
 huddle,noun,huddl -e,huddl (base) -e (suffix),huddl,,,0,
 hue,noun,hu -e,hu (base) -e (suffix),hu,,,0,
 hufe,noun,huf -e,huf (base) -e (suffix),huf,,,3,hufe-clove; hufe-ferre; hufe-forjero
-hufe-clove,noun,huf -e + clov -e,huf (base) -e (suffix) clov (base) -e (suffix),clov,,,6,clov; clove; clovar; clovette; clovettar; carn-clove
+hufe-clove,noun,huf -e + clov -e,huf (base) -e (suffix) clov (base) -e (suffix),clov,,,6,clov; clove; clovar; clovette; clovettar; carne-clove
 hufe-ferre,noun,huf -e + ferr -e,huf (base) -e (suffix) ferr (base) -e (suffix),ferr,,,14,ferre; ferrar; ferric; ferrin; ferrage; ferrosi; ferrofil; ferréría; ferratura; ferre-fil; ferre-betone; foj'e-ferre
 hufe-forjero,noun,huf -e + forj -er -o,huf (base) -e (suffix) forj (base) -er (suffix) -o (suffix),forj,,,6,forjar; forjati; forjero; forjería; forjettar; ferre-forjero
 hulke,noun,hulk -e,hulk (base) -e (suffix),hulk,,,0,
@@ -9084,9 +9084,9 @@ incantatori,adj,in- cant -at -or -i,in- (prefix) cant (base) -at (suffix) -or (s
 incarar,verb,in- car -ar,in- (prefix) car (base) -ar (suffix),car,,,11,cari; cara; caro; dicar; caress; caritá; caremar; caressar; carissim; precaritá; caricatura
 incarcerar,verb,in- carcer -ar,in- (prefix) carcer (base) -ar (suffix),carcer,carcerar,prefix removed,5,cárcere; carcerar; carcerero; incarceration; cárcere-mastro
 incarceration,noun,in- carcer -at -i -on,in- (prefix) carcer (base) -at (suffix) -i (suffix) -on (suffix),carcer,incarcerar,derived from,5,cárcere; carcerar; carcerero; incarcerar; cárcere-mastro
-incarnar,verb,in- carn -ar,in- (prefix) carn (base) -ar (suffix),carn,carnar,prefix removed,17,carn; carnal; carnar; carnage; carnero; carn-suc; carnivor; carnalj'e; carnation; carnivori; incarnati; carn-clove
-incarnati,adj,in- carn -at -i,in- (prefix) carn (base) -at (suffix) -i (suffix),carn,incarnar,derived from,17,carn; carnal; carnar; carnage; carnero; carn-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; carn-clove
-incarnation,noun,in- carn -at -i -on,in- (prefix) carn (base) -at (suffix) -i (suffix) -on (suffix),carn,incarnar,derived from,17,carn; carnal; carnar; carnage; carnero; carn-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati
+incarnar,verb,in- carn -ar,in- (prefix) carn (base) -ar (suffix),carn,carnar,prefix removed,17,carne; carnal; carnar; carnage; carnero; carne-suc; carnivor; carnalj'e; carnation; carnivori; incarnati; carne-clove
+incarnati,adj,in- carn -at -i,in- (prefix) carn (base) -at (suffix) -i (suffix),carn,incarnar,derived from,17,carne; carnal; carnar; carnage; carnero; carne-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; carne-clove
+incarnation,noun,in- carn -at -i -on,in- (prefix) carn (base) -at (suffix) -i (suffix) -on (suffix),carn,incarnar,derived from,17,carne; carnal; carnar; carnage; carnero; carne-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati
 incassar,verb,in- cass -ar,in- (prefix) cass (base) -ar (suffix),cass,cassar,prefix removed,6,cass; cassar; cassin; cassone; cassero; cassation
 incatarrhati,adj,in- catarrh -at -i,in- (prefix) catarrh (base) -at (suffix) -i (suffix),catarrh,,,2,catarrhe; fene-catarrhe
 incatenar,verb,in- caten -ar,in- (prefix) caten (base) -ar (suffix),caten,catenar,prefix removed,5,catene; catenar; concatenar; catene-anelle; manue-catene
@@ -9283,7 +9283,7 @@ indignation,noun,in- dign -at -i -on,in- (prefix) dign (base) -at (suffix) -i (s
 índisputabil,adj,ín- dis- put -a -bil,ín- (prefix) dis- (prefix) put (base) -a (suffix) -bil (suffix),put,,,25,pute; deput; pútor; putar; disput; putore; deputar; dispute; imputar; putativ; reputar; computar
 índissolubil,adj,ín- dis- solu -bil,ín- (prefix) dis- (prefix) solu (base) -bil (suffix),solu,,,17,solu; absolu; resolu; soluer; solubil; absoluer; solution; resoluer; solutive; dissoluer; ínsolubil; resolueti
 índistinctibil,adj,ín- di- stinct -i -bil,ín- (prefix) di- (prefix) stinct (base) -i (suffix) -bil (suffix),stinct,,,9,distinct; ex'tinct; stincter; instincte; distinctiv; ex'tincter; instinctiv; distincteti; ex'tinction
-índistint,adj,ín- dis- tint,ín- (prefix) dis- (prefix) tint (base),tint,,,9,tint; tinter; tintoro; tintori; tintura; tintería; tintinar; tintinade; tintinette
+índistint,adj,ín- dis- tint,ín- (prefix) dis- (prefix) tint (base),tint,,,9,tinte; tinter; tintoro; tintori; tintura; tintería; tintinar; tintinade; tintinette
 índividibil,adj,ín- div -id -i -bil,ín- (prefix) div (base) -id (suffix) -i (suffix) -bil (suffix),div,dividibil,prefix removed,11,divi; divane; divin; divinar; divinitá; division; addivinar; divinatoro; divinatori; individual; addivination
 individual,adj,in- div -id -u -al,in- (prefix) div (base) -id (suffix) -u (suffix) -al (suffix),div,individuo,suffix removed,11,divi; divane; divin; divinar; divinitá; division; addivinar; divinatoro; divinatori; índividibil; addivination
 individualist,noun,in- di- vid -u -al -ist,in- (prefix) di- (prefix) vid (base) -u (suffix) -al (suffix) -ist (suffix),vid,individual,suffix removed,17,vide; vider; videt; vidual; invidie; vidibil; previder; provider; divideti; dividibil; supervider; vidibilitá
@@ -9414,12 +9414,12 @@ infirmera,noun,in- firm -er -a,in- (prefix) firm (base) -er (suffix) -a (suffix)
 ínfirmero,noun,ín- firm -er -o,ín- (prefix) firm (base) -er (suffix) -o (suffix),firm,infirmera,suffix removed,14,firme; firmi; firmar; ínfirm; firmitá; affirmar; confirmar; firmament; firmation; infirmera; infirmitá; affirmativ
 infirmitá,noun,in- firm -itá,in- (prefix) firm (base) -itá (suffix),firm,ínfirm,suffix removed,14,firme; firmi; firmar; ínfirm; firmitá; affirmar; confirmar; firmament; firmation; infirmera; ínfirmero; affirmativ
 infl,base,infl,infl (base),infl,,,0,
-inflamm,base,in- flamm,in- (prefix) flamm (base),flamm,flamm,prefix removed,9,flamm; flammar; flammant; inflammar; flammettar; inflammabil; inflammette; inflammation; inflammatori
-inflammabil,adj,in- flamm -a -bil,in- (prefix) flamm (base) -a (suffix) -bil (suffix),flamm,inflammar,derived from,9,flamm; inflamm; flammar; flammant; inflammar; flammettar; inflammette; inflammation; inflammatori
-inflammar,verb,in- flamm -ar,in- (prefix) flamm (base) -ar (suffix),flamm,inflamm,suffix removed,9,flamm; inflamm; flammar; flammant; flammettar; inflammabil; inflammette; inflammation; inflammatori
-inflammation,noun,in- flamm -at -i -on,in- (prefix) flamm (base) -at (suffix) -i (suffix) -on (suffix),flamm,inflammar,derived from,9,flamm; inflamm; flammar; flammant; inflammar; flammettar; inflammabil; inflammette; inflammatori
-inflammatori,adj,in- flamm -at -or -i,in- (prefix) flamm (base) -at (suffix) -or (suffix) -i (suffix),flamm,inflammar,derived from,9,flamm; inflamm; flammar; flammant; inflammar; flammettar; inflammabil; inflammette; inflammation
-inflammette,noun,in- flamm -ett -e,in- (prefix) flamm (base) -ett (suffix) -e (suffix),flamm,inflammar,derived from,9,flamm; inflamm; flammar; flammant; inflammar; flammettar; inflammabil; inflammation; inflammatori
+inflamm,base,in- flamm,in- (prefix) flamm (base),flamm,flamme,prefix removed,9,flamme; flammar; flammant; inflammar; flammettar; inflammabil; inflammette; inflammation; inflammatori
+inflammabil,adj,in- flamm -a -bil,in- (prefix) flamm (base) -a (suffix) -bil (suffix),flamm,inflammar,derived from,9,flamme; inflamm; flammar; flammant; inflammar; flammettar; inflammette; inflammation; inflammatori
+inflammar,verb,in- flamm -ar,in- (prefix) flamm (base) -ar (suffix),flamm,inflamm,suffix removed,9,flamme; inflamm; flammar; flammant; flammettar; inflammabil; inflammette; inflammation; inflammatori
+inflammation,noun,in- flamm -at -i -on,in- (prefix) flamm (base) -at (suffix) -i (suffix) -on (suffix),flamm,inflammar,derived from,9,flamme; inflamm; flammar; flammant; inflammar; flammettar; inflammabil; inflammette; inflammatori
+inflammatori,adj,in- flamm -at -or -i,in- (prefix) flamm (base) -at (suffix) -or (suffix) -i (suffix),flamm,inflammar,derived from,9,flamme; inflamm; flammar; flammant; inflammar; flammettar; inflammabil; inflammette; inflammation
+inflammette,noun,in- flamm -ett -e,in- (prefix) flamm (base) -ett (suffix) -e (suffix),flamm,inflammar,derived from,9,flamme; inflamm; flammar; flammant; inflammar; flammettar; inflammabil; inflammation; inflammatori
 inflar,verb,in- fl -ar,in- (prefix) fl (base) -ar (suffix),fl,infl,suffix removed,23,flor; flade; deflar; deflor; flanar; floral; florar; sufflé; flanade; florete; floridi; inflati
 inflati,adj,in- fl -at -i,in- (prefix) fl (base) -at (suffix) -i (suffix),fl,inflar,derived from,23,flor; flade; deflar; deflor; flanar; floral; florar; inflar; sufflé; flanade; florete; floridi
 inflation,noun,in- fl -at -i -on,in- (prefix) fl (base) -at (suffix) -i (suffix) -on (suffix),fl,inflar,derived from,23,flor; flade; deflar; deflor; flanar; floral; florar; inflar; sufflé; flanade; florete; floridi
@@ -9728,10 +9728,10 @@ insidiar,verb,in- sidi -ar,in- (prefix) sidi (base) -ar (suffix),sidi,insidie,su
 insidie,noun,in- sid -ie,in- (prefix) sid (base) -ie (suffix),sid,insidiar,derived from,14,presid; sídere; resider; consider; dissider; presider; resident; subsidie; dissident; residento; presidento; residentie
 insidiosi,adj,in- sidi -os -i,in- (prefix) sidi (base) -os (suffix) -i (suffix),sidi,insidiar,derived from,3,sidiar; insidiar; subsidiar
 insidiosimen,adv,insidios -i- men,insidios (base) -i- (linking) men (base),insidios,insidiar,derived from,0,
-insigne,noun,in- sign -e,in- (prefix) sign (base) -e (suffix),sign,sign,prefix removed,28,sign; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura; consignati
+insigne,noun,in- sign -e,in- (prefix) sign (base) -e (suffix),sign,signe,prefix removed,28,signe; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura; consignati
 insignes,noun,insignes,insignes (base),insignes,,,0,
-ínsignificant,adj,ín- sign -i -fic -ant,ín- (prefix) sign (base) -i (suffix) -fic (suffix) -ant (suffix),sign,insigne,suffix removed,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
-ínsignificantie,noun,ín- sign -i -fic -ant -ie,ín- (prefix) sign (base) -i (suffix) -fic (suffix) -ant (suffix) -ie (suffix),sign,ínsignificant,suffix removed,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
+ínsignificant,adj,ín- sign -i -fic -ant,ín- (prefix) sign (base) -i (suffix) -fic (suffix) -ant (suffix),sign,insigne,suffix removed,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
+ínsignificantie,noun,ín- sign -i -fic -ant -ie,ín- (prefix) sign (base) -i (suffix) -fic (suffix) -ant (suffix) -ie (suffix),sign,ínsignificant,suffix removed,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
 ínsimetric,adj,ín- simetric,ín- (prefix) simetric (base),simetric,simetric,prefix removed,1,á'simetric
 ínsinceri,adj,ín- sincer -i,ín- (prefix) sincer (base) -i (suffix),sincer,sinceri,prefix removed,2,sinceri; sinceritá
 insinu,base,in- sinu,in- (prefix) sinu (base),sinu,sinue,prefix removed,7,sinue; sinuar; sinuitá; sinuosi; insinuar; sinuositá; insinuation
@@ -12113,9 +12113,9 @@ morúe,noun,morú -e,morú (base) -e (suffix),moru,,,0,
 mosaic,adj,mosa -ic,mosa (base) -ic (suffix),mosa,,,2,mosáicia; mosaicar
 mosaicar,verb,mosa -ic -ar,mosa (base) -ic (suffix) -ar (suffix),mosa,mosaic,suffix removed,2,mosaic; mosáicia
 mosáicia,noun,mosá -ic -ia,mosá (base) -ic (suffix) -ia (suffix),mosa,mosaicar,derived from,2,mosaic; mosaicar
-mosc,noun,mosc,mosc (base),mosc,,,3,mosce; moscalj'e; carn-mosce
-moscalj'e,noun,mosc -alj' -e,mosc (base) -alj' (suffix) -e (suffix),mosc,mosc,suffix removed,3,mosc; mosce; carn-mosce
-mosce,noun,mosc -e,mosc (base) -e (suffix),mosc,mosc,suffix removed,3,mosc; moscalj'e; carn-mosce
+mosc,noun,mosc,mosc (base),mosc,,,3,mosce; moscalj'e; carne-mosce
+moscalj'e,noun,mosc -alj' -e,mosc (base) -alj' (suffix) -e (suffix),mosc,mosc,suffix removed,3,mosc; mosce; carne-mosce
+mosce,noun,mosc -e,mosc (base) -e (suffix),mosc,mosc,suffix removed,3,mosc; moscalj'e; carne-mosce
 Moscve,proper,Moscv -e,Moscv (base) -e (suffix),moscv,,,0,
 mosquito,noun,mosquit -o,mosquit (base) -o (suffix),mosquit,,,1,para'-mosquite
 mosse,noun,moss -e,moss (base) -e (suffix),moss,,,1,mossosi
@@ -14658,7 +14658,7 @@ presidential,adj,pres -id -ent -i -al,pres (base) -id (suffix) -ent (suffix) -i 
 presidentie,noun,pres -id -ent -ie,pres (base) -id (suffix) -ent (suffix) -ie (suffix),pres,presider,derived from,1,presidential
 presidento,noun,pre- sid -ent -o,pre- (prefix) sid (base) -ent (suffix) -o (suffix),sid,presider,derived from,14,presid; sídere; insidie; resider; consider; dissider; presider; resident; subsidie; dissident; residento; residentie
 presider,verb,pre- sid -er,pre- (prefix) sid (base) -er (suffix),sid,presid,suffix removed,14,presid; sídere; insidie; resider; consider; dissider; resident; subsidie; dissident; residento; presidento; residentie
-pre'signar,verb,pre'- sign -ar,pre'- (prefix) sign (base) -ar (suffix),sign,signar,prefix removed,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
+pre'signar,verb,pre'- sign -ar,pre'- (prefix) sign (base) -ar (suffix),sign,signar,prefix removed,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
 press,base,press,press (base),press,,,43,oppress; presser; repress; pression; pressura; depresser; depressiv; expresser; expressiv; impresser; impressiv; oppresser
 presse-papere,noun,press -e + pap -er -e,press (base) -e (suffix) pap (base) -er (suffix) -e (suffix),press,presser,derived from,43,press; oppress; presser; repress; pression; pressura; depresser; depressiv; expresser; expressiv; impresser; impressiv
 presser,verb,press -er,press (base) -er (suffix),press,press,suffix removed,43,press; oppress; repress; pression; pressura; depresser; depressiv; expresser; expressiv; impresser; impressiv; oppresser
@@ -15821,9 +15821,9 @@ regulativ,adj,regul -at -iv,regul (base) -at (suffix) -iv (suffix),regul,régula
 rehabilitar,verb,reh -a -bil -it -ar,reh (base) -a (suffix) -bil (suffix) -it (suffix) -ar (suffix),reh,,,0,
 rehabilitation,noun,re- habilit -at -i -on,re- (prefix) habilit (base) -at (suffix) -i (suffix) -on (suffix),habilit,rehabilitar,derived from,0,
 reimburse,noun,re- im- burs -e,re- (prefix) im- (prefix) burs (base) -e (suffix),burs,,,2,burse; bursero
-reincarnar,verb,re- in- carn -ar,re- (prefix) in- (prefix) carn (base) -ar (suffix),carn,incarnar,prefix removed,17,carn; carnal; carnar; carnage; carnero; carn-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati
-reincarnate,noun,re- in- carn -at -e,re- (prefix) in- (prefix) carn (base) -at (suffix) -e (suffix),carn,reincarnar,derived from,17,carn; carnal; carnar; carnage; carnero; carn-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati
-reincarnation,noun,re- in- carn -at -i -on,re- (prefix) in- (prefix) carn (base) -at (suffix) -i (suffix) -on (suffix),carn,reincarnar,derived from,17,carn; carnal; carnar; carnage; carnero; carn-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati
+reincarnar,verb,re- in- carn -ar,re- (prefix) in- (prefix) carn (base) -ar (suffix),carn,incarnar,prefix removed,17,carne; carnal; carnar; carnage; carnero; carne-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati
+reincarnate,noun,re- in- carn -at -e,re- (prefix) in- (prefix) carn (base) -at (suffix) -e (suffix),carn,reincarnar,derived from,17,carne; carnal; carnar; carnage; carnero; carne-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati
+reincarnation,noun,re- in- carn -at -i -on,re- (prefix) in- (prefix) carn (base) -at (suffix) -i (suffix) -on (suffix),carn,reincarnar,derived from,17,carne; carnal; carnar; carnage; carnero; carne-suc; carnivor; incarnar; carnalj'e; carnation; carnivori; incarnati
 reinstallar,verb,re- in- stall -ar,re- (prefix) in- (prefix) stall (base) -ar (suffix),stall,installar,prefix removed,11,stalle; install; stallar; installar; bove-stalle; swino-stalle; installation; installatoro; stall-garçon; stall-mastro; stalle-servitoro
 reinstituer,verb,re- in- stitu -er,re- (prefix) in- (prefix) stitu (base) -er (suffix),stitu,instituer,prefix removed,22,institu; stituer; constitu; substitu; destituer; instituer; restituer; constituer; destitubil; restitutiv; prostituer; substituer
 reitro,noun,reitr -o,reitr (base) -o (suffix),reitr,,,0,
@@ -16050,8 +16050,8 @@ residento,noun,re- sid -ent -o,re- (prefix) sid (base) -ent (suffix) -o (suffix)
 resider,verb,re- sid -er,re- (prefix) sid (base) -er (suffix),sid,sider,prefix removed,14,presid; sídere; insidie; consider; dissider; presider; resident; subsidie; dissident; residento; presidento; residentie
 residue,noun,residu -e,residu (base) -e (suffix),residu,resider,derived from,0,
 residuese,noun,residues -e,residues (base) -e (suffix),residues,resider,derived from,0,
-resignar,verb,re- sign -ar,re- (prefix) sign (base) -ar (suffix),sign,signar,prefix removed,28,sign; insigne; signar; consign; signale; assignar; designar; signalar; signific; consignar; signatura; consignati
-resignation,noun,re- sign -at -i -on,re- (prefix) sign (base) -at (suffix) -i (suffix) -on (suffix),sign,resignar,suffix removed,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
+resignar,verb,re- sign -ar,re- (prefix) sign (base) -ar (suffix),sign,signar,prefix removed,28,signe; insigne; signar; consign; signale; assignar; designar; signalar; signific; consignar; signatura; consignati
+resignation,noun,re- sign -at -i -on,re- (prefix) sign (base) -at (suffix) -i (suffix) -on (suffix),sign,resignar,suffix removed,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
 resilient,adj,re- sili -ent,re- (prefix) sili (base) -ent (suffix),sili,,,6,siliar; consiliar; consiliero; consiliatoro; désconsiliar; ínconsiliabil
 resine,noun,re- sin -e,re- (prefix) sin (base) -e (suffix),sin,,,7,sin; dessine; dessinar; dessinuore; de'sinentie; dessination; dessinatoro
 resinosi,adj,resin -os -i,resin (base) -os (suffix) -i (suffix),resin,resine,suffix removed,0,
@@ -17060,27 +17060,27 @@ self-conscient,adj,self + con- sci -ent,self (base) con- (prefix) sci (base) -en
 self-mortation,noun,self + mort -at -i -on,self (base) mort (base) -at (suffix) -i (suffix) -on (suffix),self,,,8,self; self-; selfic; self-assertiv; self-conscient; self-satisfati; self-confidentie; self-comprendibil
 self-satisfati,adj,self + satisf -at -i,self (base) satisf (base) -at (suffix) -i (suffix),satisf,,,8,satisf; satisfe; satisfar; satisfant; satisfati; de'satisfar; satisfation; satisfatori
 selfic,adj,self -ic,self (base) -ic (suffix),self,self,suffix removed,8,self; self-; self-assertiv; self-conscient; self-mortation; self-satisfati; self-confidentie; self-comprendibil
-sem,base,sem,sem (base),sem,,,10,semar; semi-; semade; semero; semite; dissemar; semanale; semation; seminarie; anti'semite
-semade,noun,sem -ad -e,sem (base) -ad (suffix) -e (suffix),sem,sem,suffix removed,10,sem; semar; semi-; semero; semite; dissemar; semanale; semation; seminarie; anti'semite
+seme,noun,sem -e,sem (base) -e (suffix),sem,,,10,semar; semi-; semade; semero; semite; dissemar; semanale; semation; seminarie; anti'semite
+semade,noun,sem -ad -e,sem (base) -ad (suffix) -e (suffix),sem,seme,suffix removed,10,seme; semar; semi-; semero; semite; dissemar; semanale; semation; seminarie; anti'semite
 semanal,adj,seman -al,seman (base) -al (suffix),seman,semane,suffix removed,1,semane
-semanale,noun,sem -an -al -e,sem (base) -an (suffix) -al (suffix) -e (suffix),sem,semanal,suffix removed,10,sem; semar; semi-; semade; semero; semite; dissemar; semation; seminarie; anti'semite
+semanale,noun,sem -an -al -e,sem (base) -an (suffix) -al (suffix) -e (suffix),sem,semanal,suffix removed,10,seme; semar; semi-; semade; semero; semite; dissemar; semation; seminarie; anti'semite
 semane,noun,seman -e,seman (base) -e (suffix),seman,,,1,semanal
 semaphore,noun,semaph -or -e,semaph (base) -or (suffix) -e (suffix),semaph,,,0,
-semar,verb,sem -ar,sem (base) -ar (suffix),sem,sem,suffix removed,10,sem; semi-; semade; semero; semite; dissemar; semanale; semation; seminarie; anti'semite
-semation,noun,sem -at -i -on,sem (base) -at (suffix) -i (suffix) -on (suffix),sem,semar,suffix removed,10,sem; semar; semi-; semade; semero; semite; dissemar; semanale; seminarie; anti'semite
+semar,verb,sem -ar,sem (base) -ar (suffix),sem,seme,suffix removed,10,seme; semi-; semade; semero; semite; dissemar; semanale; semation; seminarie; anti'semite
+semation,noun,sem -at -i -on,sem (base) -at (suffix) -i (suffix) -on (suffix),sem,semar,suffix removed,10,seme; semar; semi-; semade; semero; semite; dissemar; semanale; seminarie; anti'semite
 semble,noun,sembl -e,sembl (base) -e (suffix),sembl,,,6,semblar; assemblé; semblant; assemblar; semblantie; re'semblantie
 semblant,adj,sembl -ant,sembl (base) -ant (suffix),sembl,semblar,derived from,6,semble; semblar; assemblé; assemblar; semblantie; re'semblantie
 semblantie,noun,sembl -ant -ie,sembl (base) -ant (suffix) -ie (suffix),sembl,semblar,derived from,6,semble; semblar; assemblé; semblant; assemblar; re'semblantie
 semblar,verb,sembl -ar,sembl (base) -ar (suffix),sembl,semble,suffix removed,6,semble; assemblé; semblant; assemblar; semblantie; re'semblantie
 semeríe,noun,semer -íe,semer (base) -íe (suffix),semer,semero,suffix removed,0,
-semero,noun,sem -er -o,sem (base) -er (suffix) -o (suffix),sem,sem,suffix removed,10,sem; semar; semi-; semade; semite; dissemar; semanale; semation; seminarie; anti'semite
+semero,noun,sem -er -o,sem (base) -er (suffix) -o (suffix),sem,seme,suffix removed,10,seme; semar; semi-; semade; semite; dissemar; semanale; semation; seminarie; anti'semite
 semestral,adj,semestr -al,semestr (base) -al (suffix),semestr,semestre,suffix removed,1,semestre
 semestre,noun,semestr -e,semestr (base) -e (suffix),semestr,,,1,semestral
 semi,adj,sem -i,sem (base) -i (suffix),sem²,,,0,
-semi-,prefix,sem -i +,sem (base) -i (suffix),sem,sem,suffix removed,10,sem; semar; semade; semero; semite; dissemar; semanale; semation; seminarie; anti'semite
-seminarie,noun,sem -in -ari -e,sem (base) -in (suffix) -ari (suffix) -e (suffix),sem,sem,suffix removed,10,sem; semar; semi-; semade; semero; semite; dissemar; semanale; semation; anti'semite
+semi-,prefix,sem -i +,sem (base) -i (suffix),sem,seme,suffix removed,10,seme; semar; semade; semero; semite; dissemar; semanale; semation; seminarie; anti'semite
+seminarie,noun,sem -in -ari -e,sem (base) -in (suffix) -ari (suffix) -e (suffix),sem,seme,suffix removed,10,seme; semar; semi-; semade; semero; semite; dissemar; semanale; semation; anti'semite
 seminarist,noun,seminar -ist,seminar (base) -ist (suffix),seminar,,,0,
-semite,noun,sem -it -e,sem (base) -it (suffix) -e (suffix),sem,sem,suffix removed,10,sem; semar; semi-; semade; semero; dissemar; semanale; semation; seminarie; anti'semite
+semite,noun,sem -it -e,sem (base) -it (suffix) -e (suffix),sem,seme,suffix removed,10,seme; semar; semi-; semade; semero; dissemar; semanale; semation; seminarie; anti'semite
 semitic,adj,semit -ic,semit (base) -ic (suffix),semit,semite,suffix removed,2,anti'semitic; anti'semitism
 semole,noun,semol -e,semol (base) -e (suffix),semol,,,0,
 sempre,adv,sempr -e,sempr (base) -e (suffix),sempr,,,0,
@@ -17284,19 +17284,19 @@ sigille,noun,sigill -e,sigill (base) -e (suffix),sigill,sigillar,derived from,3,
 sigille-cire,noun,sigill -e + cir -e,sigill (base) -e (suffix) cir (base) -e (suffix),sigill,sigillar,derived from,3,sigille; sigillar; sigillation
 sigillar,verb,sigill -ar,sigill (base) -ar (suffix),sigill,sigille,suffix removed,3,sigille; sigille-cire; sigillation
 sigillation,noun,sigill -at -i -on,sigill (base) -at (suffix) -i (suffix) -on (suffix),sigill,sigillar,derived from,3,sigille; sigillar; sigille-cire
-sign,base,sign,sign (base),sign,,,28,insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura; consignati
-signalar,verb,sign -al -ar,sign (base) -al (suffix) -ar (suffix),sign,signale,suffix removed,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signific; consignar; signatura; consignati
-signale,noun,sign -al -e,sign (base) -al (suffix) -e (suffix),sign,signalar,derived from,28,sign; insigne; signar; consign; assignar; designar; resignar; signalar; signific; consignar; signatura; consignati
-signalisar,verb,sign -al -is -ar,sign (base) -al (suffix) -is (suffix) -ar (suffix),sign,signale,suffix removed,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
-signalisation,noun,sign -al -is -at -i -on,sign (base) -al (suffix) -is (suffix) -at (suffix) -i (suffix) -on (suffix),sign,signalisar,derived from,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
-signar,verb,sign -ar,sign (base) -ar (suffix),sign,sign,suffix removed,28,sign; insigne; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura; consignati
+signe,noun,sign -e,sign (base) -e (suffix),sign,,,28,insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura; consignati
+signalar,verb,sign -al -ar,sign (base) -al (suffix) -ar (suffix),sign,signale,suffix removed,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signific; consignar; signatura; consignati
+signale,noun,sign -al -e,sign (base) -al (suffix) -e (suffix),sign,signalar,derived from,28,signe; insigne; signar; consign; assignar; designar; resignar; signalar; signific; consignar; signatura; consignati
+signalisar,verb,sign -al -is -ar,sign (base) -al (suffix) -is (suffix) -ar (suffix),sign,signale,suffix removed,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
+signalisation,noun,sign -al -is -at -i -on,sign (base) -al (suffix) -is (suffix) -at (suffix) -i (suffix) -on (suffix),sign,signalisar,derived from,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
+signar,verb,sign -ar,sign (base) -ar (suffix),sign,signe,suffix removed,28,signe; insigne; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura; consignati
 signatario,noun,signat -ari -o,signat (base) -ari (suffix) -o (suffix),signat,signar,derived from,1,consignatario
-signatura,noun,sign -at -ura,sign (base) -at (suffix) -ura (suffix),sign,signar,derived from,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; consignati
-signific,base,sign -i -fic,sign (base) -i (suffix) -fic (suffix),sign,signar,derived from,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; consignar; signatura; consignati
-significant,adj,sign -i -fic -ant,sign (base) -i (suffix) -fic (suffix) -ant (suffix),sign,significar,derived from,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
-significar,verb,sign -i -fic -ar,sign (base) -i (suffix) -fic (suffix) -ar (suffix),sign,signific,suffix removed,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
-signification,noun,sign -i -fic -at -i -on,sign (base) -i (suffix) -fic (suffix) -at (suffix) -i (suffix) -on (suffix),sign,significar,derived from,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
-significativ,adj,sign -i -fic -at -iv,sign (base) -i (suffix) -fic (suffix) -at (suffix) -iv (suffix),sign,significar,derived from,28,sign; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
+signatura,noun,sign -at -ura,sign (base) -at (suffix) -ura (suffix),sign,signar,derived from,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; consignati
+signific,base,sign -i -fic,sign (base) -i (suffix) -fic (suffix),sign,signar,derived from,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; consignar; signatura; consignati
+significant,adj,sign -i -fic -ant,sign (base) -i (suffix) -fic (suffix) -ant (suffix),sign,significar,derived from,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
+significar,verb,sign -i -fic -ar,sign (base) -i (suffix) -fic (suffix) -ar (suffix),sign,signific,suffix removed,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
+signification,noun,sign -i -fic -at -i -on,sign (base) -i (suffix) -fic (suffix) -at (suffix) -i (suffix) -on (suffix),sign,significar,derived from,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
+significativ,adj,sign -i -fic -at -iv,sign (base) -i (suffix) -fic (suffix) -at (suffix) -iv (suffix),sign,significar,derived from,28,signe; insigne; signar; consign; signale; assignar; designar; resignar; signalar; signific; consignar; signatura
 sil,noun,sil,sil (base),sil,,,11,silic; silice; consili; silicia; silicic; consilie; silentie; silicate; sílicose; silicosi; natrium-silicate
 silent,adj,sil -ent,sil (base) -ent (suffix),sil²,,,0,
 silentiar,verb,silenti -ar,silenti (base) -ar (suffix),silenti,silentie,suffix removed,1,silentiosi
@@ -18172,8 +18172,8 @@ subversiv,adj,sub- vers -iv,sub- (prefix) vers (base) -iv (suffix),vers,subverte
 subverter,verb,sub- vert -er,sub- (prefix) vert (base) -er (suffix),vert,verter,prefix removed,17,verter; coverte; vertice; advertir; inverter; reverter; vertical; avverter; converter; covertura; perverter; verticale
 subveste,noun,sub- vest -e,sub- (prefix) vest (base) -e (suffix),vest,veste,prefix removed,22,véste; veste; invest; vestir; vestone; travest; vestage; vestiti; devestir; investir; vestiere; travestie
 subvestimentes,noun,sub- vestimentes,sub- (prefix) vestimentes (base),vestimentes,vestimentes,prefix removed,2,vestimentes; nocte-vestimentes
-suc-bonbone,noun,suc + bon- bon -e,suc (base) bon- (prefix) bon (base) -e (suffix),suc,,,5,sucant; sucosi; sucette; carn-suc; sangui'suco
-sucant,adj,suc -ant,suc (base) -ant (suffix),suc,,,5,sucosi; sucette; carn-suc; suc-bonbone; sangui'suco
+suc-bonbone,noun,suc + bon- bon -e,suc (base) bon- (prefix) bon (base) -e (suffix),suc,,,5,sucant; sucosi; sucette; carne-suc; sangui'suco
+sucant,adj,suc -ant,suc (base) -ant (suffix),suc,,,5,sucosi; sucette; carne-suc; suc-bonbone; sangui'suco
 succ,noun,succ,succ (base),succ,,,2,succore; déssuccesser
 succeder,verb,suc- ced -er,suc- (prefix) ced (base) -er (suffix),ced,ceder,prefix removed,22,ceder; cedaci; acceder; deceder; exceder; precede; procede; receder; conceder; decedeti; excedent; preceder
 success,noun,suc- cess,suc- (prefix) cess (base),cess,ceder,prefix removed,34,access; cessar; decess; excess; cesser; abscess; cession; process; excessiv; processe; accessori; cessation
@@ -18189,12 +18189,12 @@ succurrer,verb,suc- curr -er,suc- (prefix) curr (base) -er (suffix),curr,currer,
 succursale,noun,suc- curs -al -e,suc- (prefix) curs (base) -al (suffix) -e (suffix),curs,succurrer,suffix removed,18,curs; curse; cursiv; cursar; cursion; cursori; excurse; recurse; cursive; concurse; discurse; percurse
 succusse,noun,suc- cuss -e,suc- (prefix) cuss (base) -e (suffix),cuss,cusser,prefix removed,17,cussin; cusser; cussine; percuss; discusser; percusser; repercuss; succusser; cussinette; discussion; percussion; cap-cussine
 succusser,verb,suc- cuss -er,suc- (prefix) cuss (base) -er (suffix),cuss,succusse,suffix removed,17,cussin; cusser; cussine; succusse; percuss; discusser; percusser; repercuss; cussinette; discussion; percussion; cap-cussine
-sucette,noun,suc -ett -e,suc (base) -ett (suffix) -e (suffix),suc,,,5,sucant; sucosi; carn-suc; suc-bonbone; sangui'suco
+sucette,noun,suc -ett -e,suc (base) -ett (suffix) -e (suffix),suc,,,5,sucant; sucosi; carne-suc; suc-bonbone; sangui'suco
 suciar,verb,suci -ar,suci (base) -ar (suffix),suci,sucie,suffix removed,2,sucie; ínsuciant
 sucie,noun,suci -e,suci (base) -e (suffix),suci,suciar,derived from,2,suciar; ínsuciant
 suckar,verb,suck -ar,suck (base) -ar (suffix),suck,,,2,suckon; insuckar
 suckon,noun,suck -on,suck (base) -on (suffix),suck,suckar,derived from,2,suckar; insuckar
-sucosi,adj,suc -os -i,suc (base) -os (suffix) -i (suffix),suc,,,5,sucant; sucette; carn-suc; suc-bonbone; sangui'suco
+sucosi,adj,suc -os -i,suc (base) -os (suffix) -i (suffix),suc,,,5,sucant; sucette; carne-suc; suc-bonbone; sangui'suco
 sucrage,noun,sucr -age,sucr (base) -age (suffix),sucr,sucrar,derived from,7,sucre; sucrar; sucrero; sucrosi; sucrería; sucriera; sucriere
 sucrar,verb,sucr -ar,sucr (base) -ar (suffix),sucr,sucre,suffix removed,7,sucre; sucrero; sucrage; sucrosi; sucrería; sucriera; sucriere
 sucre,noun,sucr -e,sucr (base) -e (suffix),sucr,sucrar,suffix removed,7,sucrar; sucrero; sucrage; sucrosi; sucrería; sucriera; sucriere
@@ -18966,17 +18966,17 @@ tine'a,noun,tine' -a,tine' (base) -a (suffix),tine,,,0,
 tiner,verb,tin -er,tin (base) -er (suffix),tin,tine,suffix removed,11,tine; pertiner; continual; pertinaci; pertinent; abstinento; continente; impertinent; pertinentie; íncontinent; impertinentie
 tinge,noun,ting -e,ting (base) -e (suffix),ting,tinger,suffix removed,4,tinger; attinger; attingement; contingente
 tinger,verb,ting -er,ting (base) -er (suffix),ting,tinge,suffix removed,4,tinge; attinger; attingement; contingente
-tint,base,tint,tint (base),tint,,,9,tinter; tintoro; tintori; tintura; tintería; tintinar; tintinade; índistint; tintinette
-tinter,verb,tint -er,tint (base) -er (suffix),tint,tint,suffix removed,9,tint; tintoro; tintori; tintura; tintería; tintinar; tintinade; índistint; tintinette
-tintería,noun,tint -er -ía,tint (base) -er (suffix) -ía (suffix),tint,tinter,derived from,9,tint; tinter; tintoro; tintori; tintura; tintinar; tintinade; índistint; tintinette
+tinte,noun,tint -e,tint (base) -e (suffix),tint,,,9,tinter; tintoro; tintori; tintura; tintería; tintinar; tintinade; índistint; tintinette
+tinter,verb,tint -er,tint (base) -er (suffix),tint,tinte,suffix removed,9,tinte; tintoro; tintori; tintura; tintería; tintinar; tintinade; índistint; tintinette
+tintería,noun,tint -er -ía,tint (base) -er (suffix) -ía (suffix),tint,tinter,derived from,9,tinte; tinter; tintoro; tintori; tintura; tintinar; tintinade; índistint; tintinette
 tinteríe,noun,tinterí -e,tinterí (base) -e (suffix),tinteri,tinter,derived from,0,
-tintinade,noun,tint -in -ad -e,tint (base) -in (suffix) -ad (suffix) -e (suffix),tint,tintinar,derived from,9,tint; tinter; tintoro; tintori; tintura; tintería; tintinar; índistint; tintinette
-tintinar,verb,tint -in -ar,tint (base) -in (suffix) -ar (suffix),tint,tint,suffix removed,9,tint; tinter; tintoro; tintori; tintura; tintería; tintinade; índistint; tintinette
-tintinette,noun,tint -in -ett -e,tint (base) -in (suffix) -ett (suffix) -e (suffix),tint,tintinar,derived from,9,tint; tinter; tintoro; tintori; tintura; tintería; tintinar; tintinade; índistint
+tintinade,noun,tint -in -ad -e,tint (base) -in (suffix) -ad (suffix) -e (suffix),tint,tintinar,derived from,9,tinte; tinter; tintoro; tintori; tintura; tintería; tintinar; índistint; tintinette
+tintinar,verb,tint -in -ar,tint (base) -in (suffix) -ar (suffix),tint,tinte,suffix removed,9,tinte; tinter; tintoro; tintori; tintura; tintería; tintinade; índistint; tintinette
+tintinette,noun,tint -in -ett -e,tint (base) -in (suffix) -ett (suffix) -e (suffix),tint,tintinar,derived from,9,tinte; tinter; tintoro; tintori; tintura; tintería; tintinar; tintinade; índistint
 tintinnar,verb,tintinn -ar,tintinn (base) -ar (suffix),tintinn,,,0,
-tintori,adj,tint -or -i,tint (base) -or (suffix) -i (suffix),tint,tinter,derived from,9,tint; tinter; tintoro; tintura; tintería; tintinar; tintinade; índistint; tintinette
-tintoro,noun,tint -or -o,tint (base) -or (suffix) -o (suffix),tint,tinter,derived from,9,tint; tinter; tintori; tintura; tintería; tintinar; tintinade; índistint; tintinette
-tintura,noun,tint -ura,tint (base) -ura (suffix),tint,tinter,derived from,9,tint; tinter; tintoro; tintori; tintería; tintinar; tintinade; índistint; tintinette
+tintori,adj,tint -or -i,tint (base) -or (suffix) -i (suffix),tint,tinter,derived from,9,tinte; tinter; tintoro; tintura; tintería; tintinar; tintinade; índistint; tintinette
+tintoro,noun,tint -or -o,tint (base) -or (suffix) -o (suffix),tint,tinter,derived from,9,tinte; tinter; tintori; tintura; tintería; tintinar; tintinade; índistint; tintinette
+tintura,noun,tint -ura,tint (base) -ura (suffix),tint,tinter,derived from,9,tinte; tinter; tintoro; tintori; tintería; tintinar; tintinade; índistint; tintinette
 tinuar,verb,tinu -ar,tinu (base) -ar (suffix),tinu,,,5,continui; continuar; continuitá; decontinuar; continuation
 tipp,base,tipp,tipp (base),tipp,,,1,tippar
 tippar,verb,tipp -ar,tipp (base) -ar (suffix),tipp,tipp,suffix removed,1,tipp
@@ -19344,9 +19344,9 @@ trepidation,noun,trep -id -at -i -on,trep (base) -id (suffix) -at (suffix) -i (s
 trepinj'ar,verb,trep -inj' ar,trep (base) -inj' (suffix) ar (base),trep,,,3,trepanar; trepidar; trepidation
 tresore,noun,tres -or -e,tres (base) -or (suffix) -e (suffix),tres,,,1,tresorero
 tresorero,noun,tres -or -er -o,tres (base) -or (suffix) -er (suffix) -o (suffix),tres,tresore,suffix removed,1,tresore
-tress,base,tress,tress (base),tress,,,3,tressar; tressage; capille-tress
-tressage,noun,tress -age,tress (base) -age (suffix),tress,tressar,derived from,3,tress; tressar; capille-tress
-tressar,verb,tress -ar,tress (base) -ar (suffix),tress,tress,suffix removed,3,tress; tressage; capille-tress
+tresse,noun,tress -e,tress (base) -e (suffix),tress,,,3,tressar; tressage; capille-tresse
+tressage,noun,tress -age,tress (base) -age (suffix),tress,tressar,derived from,3,tresse; tressar; capille-tresse
+tressar,verb,tress -ar,tress (base) -ar (suffix),tress,tresse,suffix removed,3,tresse; tressage; capille-tresse
 trestale,noun,trest -al -e,trest (base) -al (suffix) -e (suffix),trest,,,0,
 tri,adj,tri,tri (base),tri,,,10,atri; trio; triade; triant; trianti; deci-tri; tri-esim; detriment; detrimentar; triant-esim
 tri-esim,adj,tri + esim,tri (base) esim (base),esim,,,18,du-esim; nin-esim; ott-esim; six-esim; une-esim; cent-esim; deci-esim; quar-esim; quin-esim; sett-esim; duant-esim; ninant-esim

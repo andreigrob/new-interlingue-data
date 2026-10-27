@@ -592,14 +592,14 @@ Not suffixes: -ifer, -ivor, -logie, -graphie, and similar endings are bound root
 
 **C1. Free words are joined with a hyphen. Each part is a whole word with its own word-class ending.** The hyphen ends a word, so the endings of 11.7 still stand at the end of each word. The first part's ending shows how it relates to the second:
 
-- a noun: carn-clove, bove-stalle, aque-tube, cape-dolore, pede-via;
+- a noun: carne-clove, bove-stalle, aque-tube, cape-dolore, pede-via;
 - a person or animal: cavallo-curríde, infanto-jardine, swino-stalle;
 - an adjective, bare: its -i is dropped before the hyphen, unless it is needed for pronunciation after a consonant + r (rub-brun, clar-videntie; but nigri-yelb, dextri-extremistic; bel-filio, bon-mote, gris-brun, plat-pisce);
 - a verb, in the present with its apostrophe: porta'-voce, tira'-corke, gratta'-ciel, para'-pluvie, scri'-machine, face'-né'cos. This is the '- join of 9.1 (vide'-lo). A verb + noun compound names the thing that does the action to the object: porta'-voce "carries the voice". A bare stem is not used, since port-voce could be read as porte "door" + voce.
 
 **C2. A compound with a linking vowel is one word.** -o- goes after a Greek element and -i- after a Latin one (11.7): psych-o-logie, cosm-o-gonie, hydr-o-fobie, aerodynamic, microcosme, silv-i-cultura, ed-i-fic-ar.
 
-**C3. The plural goes on the last part only:** porta'-voces, carn-cloves. A singular compound has a singular noun, even where Interlingua or Romance put a plural inside: un tira'-corke, du tira'-corkes; un para'-pluvie, du para'-pluvies; un porta'-strumpe. A compound is a plural-only headword only where 5.8's Romance test makes it one (garda'-ocules).
+**C3. The plural goes on the last part only:** porta'-voces, carne-cloves. A singular compound has a singular noun, even where Interlingua or Romance put a plural inside: un tira'-corke, du tira'-corkes; un para'-pluvie, du para'-pluvies; un porta'-strumpe. A compound is a plural-only headword only where 5.8's Romance test makes it one (garda'-ocules).
 
 **C4. The hyphen is the only way to write a compound of free words.** porta'-voce, not portavoce; para'-vente, not paravente.
 

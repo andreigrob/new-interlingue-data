@@ -1813,9 +1813,9 @@ ballette
 ballistic
 ballisticia
 ballone
-ballot
 ballotar
 ballotation
+ballote
 balne
 balne'ar
 balne'ari
@@ -2725,7 +2725,7 @@ capillar
 capillari
 capillatura
 capille
-capille-tress
+capille-tresse
 capillut
 capir
 capistrape
@@ -2830,15 +2830,15 @@ carissim
 caritá
 carline
 carmesin
-carn
-carn-clove
-carn-mosce
-carn-suc
 carnage
 carnal
 carnalj'e
 carnar
 carnation
+carne
+carne-clove
+carne-mosce
+carne-suc
 carnero
 carnevale
 carnevalesc
@@ -4483,9 +4483,9 @@ costa
 costal
 costate
 coste
-costum
 costumar
 costumati
+costume
 cotangente
 coteríe
 cotis
@@ -4681,7 +4681,7 @@ crustar
 cruste
 crypte
 cryptographie
-crystall
+crystalle
 crystalleríe
 crystallin
 crystallisar
@@ -7545,9 +7545,9 @@ flagg
 flagga-drape
 flagrant
 flagrar
-flamm
 flammant
 flammar
+flamme
 flamme'ant
 flamme'ar
 flammettar
@@ -16664,7 +16664,6 @@ self-conscient
 self-mortation
 self-satisfati
 selfic
-sem
 semade
 semanal
 semanale
@@ -16676,6 +16675,7 @@ semblant
 semblantie
 semblar
 semble
+seme
 semero
 semeríe
 semestral
@@ -16879,7 +16879,6 @@ sigillar
 sigillation
 sigille
 sigille-cire
-sign
 signalar
 signale
 signalisar
@@ -16887,6 +16886,7 @@ signalisation
 signar
 signatario
 signatura
+signe
 signific
 significant
 significar
@@ -18528,7 +18528,7 @@ tine'a
 tiner
 tinge
 tinger
-tint
+tinte
 tinter
 tintería
 tinteríe
@@ -18892,9 +18892,9 @@ trepidation
 trepinj'ar
 tresore
 tresorero
-tress
 tressage
 tressar
+tresse
 trestale
 tri
 tri-esim
